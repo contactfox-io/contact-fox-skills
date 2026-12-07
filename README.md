@@ -27,7 +27,7 @@ descriptions, as it does with any file you give it.
 **Easiest: paste this to your agent**
 
 ```
-Install this skill for me: https://github.com/777asd-png/contact-fox-skills/tree/main/skills/pick-contacts
+Install this skill for me: https://github.com/contactfox-io/contact-fox-skills/tree/main/skills/pick-contacts
 Copy the whole folder, with scripts and references, into my skills folder.
 ```
 
@@ -36,32 +36,32 @@ Then start a new session and ask for your contacts.
 **Claude Code**
 
 ```
-/plugin marketplace add 777asd-png/contact-fox-skills
+/plugin marketplace add contactfox-io/contact-fox-skills
 /plugin install contact-fox@contact-fox-skills
 ```
 
 **Claude.ai and the Claude desktop app**
 
-1. Download [pick-contacts.zip](https://github.com/777asd-png/contact-fox-skills/raw/main/pick-contacts.zip).
+1. Download [pick-contacts.zip](https://github.com/contactfox-io/contact-fox-skills/raw/main/pick-contacts.zip).
 2. Open Customize > Skills > + > Create skill > Upload a skill. Choose the zip.
 3. "Code execution and file creation" must be on in Settings > Capabilities.
 
 **Codex**
 
 ```
-$skill-installer install https://github.com/777asd-png/contact-fox-skills/tree/main/skills/pick-contacts
+$skill-installer install https://github.com/contactfox-io/contact-fox-skills/tree/main/skills/pick-contacts
 ```
 
 **Gemini CLI**
 
 ```
-gemini skills install https://github.com/777asd-png/contact-fox-skills.git --path skills/pick-contacts
+gemini skills install https://github.com/contactfox-io/contact-fox-skills.git --path skills/pick-contacts
 ```
 
 **GitHub CLI (Copilot, Cursor and more)**
 
 ```
-gh skill install 777asd-png/contact-fox-skills pick-contacts
+gh skill install contactfox-io/contact-fox-skills pick-contacts
 ```
 
 **Any other agent:** copy the folder `skills/pick-contacts` to `~/.agents/skills/pick-contacts`.
