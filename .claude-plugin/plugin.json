@@ -1,0 +1,7 @@
+{
+  "name": "contact-fox",
+  "version": "1.0.0",
+  "description": "Pick the right people from a long contact list: guided questions, then a shortlist with reasons.",
+  "author": { "name": "Contact Fox" },
+  "license": "MIT"
+}

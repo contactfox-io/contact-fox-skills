@@ -1,0 +1,12 @@
+{
+  "name": "contact-fox-skills",
+  "owner": { "name": "Contact Fox" },
+  "description": "Skills for people who work with contact lists from company websites.",
+  "plugins": [
+    {
+      "name": "contact-fox",
+      "source": "./",
+      "description": "Pick the right people from a long contact list: guided questions, then a shortlist with reasons."
+    }
+  ]
+}

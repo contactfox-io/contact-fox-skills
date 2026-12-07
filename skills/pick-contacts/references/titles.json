@@ -1,0 +1,1033 @@
+{
+ "en": {
+  "name": "English",
+  "words": {
+   "it": ["=ai", "=bi", "=cdo", "=cio", "=crm", "=cto", "=data", "=dba", "=erp", "=ict", "=ios", "=it", "=sap", "=sre", "=ui", "=ux", "=web", "analytics", "android", "application", "artificial intelligence", "automation engineer", "back end", "backend", "business continuity", "business intelligence", "business process", "chief information", "cloud", "computer operator", "computer scientist", "computing", "data admin", "data analy", "data architect", "data center", "data centre", "data engineer", "data manager", "data officer", "data processing", "data scien", "database", "developer", "devops", "digital develop", "digital director", "digital manager", "digital officer", "digital transform", "digitali", "disaster recovery", "embedded", "enterprise architect", "firmware", "front end", "frontend", "full stack", "fullstack", "hacker", "head of digital", "help desk", "helpdesk", "information manage", "information officer", "information system", "infrastructure", "integration architect", "integration spec", "integrator", "intelligent system", "it architect", "it support", "knowledge engineer", "machine learning", "network", "platform engineer", "product owner", "programmer", "programming", "qa engineer", "scrum", "service desk", "site reliability", "software", "solution architect", "solutions architect", "sysadmin", "sysops", "system admin", "system architect", "system engineer", "system specialist", "systems admin", "systems analyst", "systems engineer", "systems specialist", "tech support", "technical architect", "technical director", "technical support", "technolog", "telecom", "test engineer", "tester", "web dev", "web master", "web project", "webmast", "webmaster"],
+   "security": ["=ciso", "=cso", "=dpo", "=grc", "=iam", "=isms", "=soc", "access control", "business continuity", "chief risk", "cyber", "data protection", "encryption", "forensic", "fraud", "gdpr", "hacker", "identity and access", "incident response", "information assurance", "infosec", "penetration", "pentest", "privacy", "risk manager", "security", "threat", "vulnerab"],
+   "sales": ["=bd", "=bdr", "=cbdo", "=cbo", "=cco", "=cro", "=gtm", "=sdr", "=sdrs", "account", "area manager", "bid manager", "broker", "business develop", "business director", "channel", "channel manager", "client executive", "client manager", "client officer", "client partner", "client relation", "client service", "commercial", "consumer relation", "corporate development", "customer executive", "customer relation", "customer service", "customer success", "estate agent", "estimator", "export", "insurance agent", "lead gen", "leadgen", "market manager", "new business", "outbound", "partnership", "pre-sale", "presale", "promoter", "regional manager", "relationship manager", "reseller", "revenue", "revops", "sales", "shop assistant", "telecall", "teleselling"],
+   "marketing": ["=ads", "=cmo", "=pr", "=sea", "=sem", "=seo", "advertis", "art director", "backlink", "brand", "campaign", "communication", "community", "content", "copywrit", "creative", "customer experience", "demand gen", "digital strateg", "e-commerce", "ecommerce", "event manager", "event market", "graphic design", "growth", "guest relations", "inbound", "market analyst", "market research", "marketeer", "marketer", "marketing", "martech", "media", "paid social", "performance market", "press", "product and service", "product manager", "products manager", "programmatic", "promotion", "public affairs", "public information", "public relation", "publicist", "publicity", "spokes", "sponsorship", "translator", "ux research", "web editor"],
+   "hr": ["=chro", "=cpo", "=hr", "=l&d", "=people", "benefits", "business coach", "career advis", "career coach", "career guidance", "careers advis", "chief people", "compensation", "corporate training", "education manager", "employee", "employer brand", "employment agent", "head of people", "headhunt", "hr business", "human capital", "human resource", "job placement", "labor relations", "labour", "learning and development", "occupational health", "organisational development", "organizational development", "payroll", "people & culture", "people and culture", "people operations", "people ops", "people partner", "personnel", "recruit", "staff development", "staffing", "talent", "trainer", "training and development", "training develop", "training manager", "training specialist", "workforce"],
+   "finance": ["=cfo", "=m&a", "=tax", "accountant", "accounting", "accounts assistant", "accounts clerk", "actuar", "audit", "bank manager", "banker", "billing", "book-keep", "bookkeep", "budget", "bursar", "cashier", "chief risk", "claims", "collections", "comptroller", "controller", "corporate risk", "credit analyst", "debt", "economist", "examiner", "financ", "fp&a", "funding", "insurance broker", "investor", "invoice", "loan", "money manager", "mortgage", "payable", "payroll", "receivable", "risk manager", "sales support", "tax advis", "treasur", "trust officer", "underwrit", "venture capital"],
+   "operations": ["=coo", "=ehs", "=hse", "=lean", "=process", "=qhse", "buyer", "buying", "continuous improvement", "demand planner", "dispatcher", "distribution", "facilit", "factory", "field service", "fleet manager", "freight", "fulfil", "industrial engineer", "inventory", "lean manager", "logistic", "maintenance", "manufactur", "materials", "operating officer", "operational", "operations", "plant", "port coordinator", "process engineer", "process improvement", "process manager", "procure", "production", "purchas", "quality", "scheduler", "shipping", "site manager", "site superintend", "sourcing", "store coordinator", "supplier", "supply chain", "supply planner", "transport", "vendor manage", "warehouse", "works manager"],
+   "legal": ["=dpo", "=gc", "=law", "advocate", "attorney", "bailiff", "barrister", "clerk of court", "company secretary", "compliance", "conveyanc", "coroner", "corporate secretary", "counsel", "data protection", "dispute", "human rights", "judge", "judicial", "jurist", "lawyer", "legal", "litigation", "magistrate", "mediator", "notary", "ombudsman", "privacy", "probate", "prosecutor", "regulatory affairs", "solicitor", "trademark", "whistleblow"],
+   "top": ["=ceo", "=cfo", "=cio", "=cmo", "=coo", "=cto", "=gm", "=md", "=principal", "administrative director", "board chair", "board member", "business manager", "chair of the board", "chairman", "chairperson", "chairwoman", "chief executive", "chief officer", "chief operating", "country head", "country manager", "director general", "entrepreneur", "executive chair", "executive director", "founder", "founding partner", "general director", "general manager", "head of company", "head of the company", "managing director", "managing member", "managing partner", "operations manager", "owner", "president", "proprietor", "representative director", "senior partner"]
+  },
+  "levels": {
+   "top": ["CEO", "Chief Executive Officer", "Managing Director", "Owner", "Founder", "Co-Founder", "President", "General Manager", "Managing Partner"],
+   "leader": ["Director", "Head of", "Vice President", "VP", "Chief Financial Officer", "CTO", "CMO", "COO", "Senior Director", "Executive Director", "Department Head"],
+   "manager": ["Manager", "Team Lead", "Team Leader", "Supervisor", "Lead", "Project Manager", "Group Manager", "Foreman"],
+   "specialist": ["Specialist", "Analyst", "Engineer", "Developer", "Consultant", "Advisor", "Associate", "Coordinator", "Officer", "Executive", "Assistant", "Representative", "Product Owner"]
+  },
+  "traps": [
+   "Vice President: in US banks and large firms it is a mid-level rank held by many people, not a top leader.",
+   "Director (US/UK): can mean a department head, but also a board director who is not an employee (non-executive director).",
+   "Partner: owner of a law, consulting or audit firm, or just a business partner or a senior consultant; names no department.",
+   "Executive (Account Executive, Sales Executive): a normal specialist, not a company executive.",
+   "Associate / Principal: junior in banks and law firms (Associate), but Principal can be senior or a school head.",
+   "Head of: usually a department leader, but in small firms it is one person with no team.",
+   "Chairman / Board Member / Non-executive Director: sits on the board, does not run daily work.",
+   "Controller: a finance role (accounting head), not a person who controls staff; Air traffic controller is not finance.",
+   "Engineer: any technical field (civil, process, software); names no area alone.",
+   "Company Secretary: a legal and governance officer, not an office assistant.",
+   "Compliance / Risk: can be finance, legal or security, depending on the firm.",
+   "Account Manager: usually sales or client service, in ad agencies it is project and client handling."
+  ]
+ },
+ "de": {
+  "name": "German",
+  "words": {
+   "it": ["=cio", "=cto", "=edv", "=ikt", "=it", "=ki", "=sap", "anwendungsbetreuer", "chief information", "cloud", "data scientist", "datenanalyst", "datenbank", "dateningenieur", "datenintegration", "datenverarbeitung", "datenzentr", "devops", "digitalisierung", "entwickler", "helpdesk", "informatik", "interface-design", "it-betreuer", "it-leiter", "it-service", "künstliche intelligenz", "netzwerk", "programmierer", "rechenzentr", "softwareentwickl", "suchmaschinenopt", "support-techniker", "systemadmin", "systemintegrat", "technische leiter", "technischer leiter", "technologie", "telekommunikation", "web-content", "web-design", "webdesign", "webentwickl"],
+   "security": ["=ciso", "=dpo", "=dsb", "=isb", "business continuity", "chief information security", "cyber-sicherheit", "cybersecurity", "cybersicherheit", "datenschutz", "informationssicherheit", "iso 27001", "it-grundschutz", "it-sicherheit", "itsicherheit", "krisenmanagement", "notfallmanagement", "penetrationstest", "risikomanage", "sicherheitsanalyst", "sicherheitsarchitekt", "sicherheitsbeauftragte"],
+   "sales": ["=bdr", "=sdr", "akquise", "akquisiteur", "außendienst", "business develop", "customer success", "fachberater", "gebietsleiter", "geschäftsentwicklung", "geschäftsfeldentwickl", "großkunden", "handelsagent", "handelsvertret", "innendienst", "kaufmannische leiter", "kaufmannischer leiter", "key account", "kundenberat", "kundenbetreu", "kundenbeziehung", "kundendienst", "kundenerfahrung", "kundenerlebnis", "kundenmanagement", "kundenservice", "relations manager", "relationship", "strategieberat", "verkauf", "vertrieb"],
+   "marketing": ["=pr", "=pr-", "anzeigen", "brand", "community-manage", "content", "event", "fundraising", "kampagne", "kommunikation", "kundenerfahrung", "kundenerlebnis", "markenmanage", "marketing", "medienreferent", "presse", "produktmanage", "public relations", "public-relations", "redakteur", "redaktion", "social media", "sponsoring", "texter", "vermarkt", "werbe", "werbung", "öffentlichkeitsarbeit"],
+   "hr": ["=hr", "=hr-", "arbeitssicherheit", "arbeitsvermittl", "aus- und weiter", "ausbildungsleiter", "ausbildungsverantwortlich", "berufsberat", "betriebsrat", "einstellungsberat", "entgeltabrechnung", "fachkräfte", "gehalt", "human resources", "human-resource", "humanressourcen", "karrierecoach", "lohn", "mitarbeiterbetreuung", "mitarbeiterentwicklung", "personal", "recruit", "rekrutier", "schulungsleiter", "talent", "weiterbildung"],
+   "finance": ["=cfo", "anlageberat", "bankkaufm", "betriebswirt", "bilanz", "buchfuhr", "buchhalt", "controll", "debitor", "fibu", "finanz", "jahresabschluss", "kalkulation", "kassenwart", "kaufmann", "kostenrechn", "kreditberat", "kreditor", "kämmerer", "lohn", "rechnungsprüf", "rechnungswesen", "revision", "revisor", "risikokapital", "risikomanager", "schatzmeister", "steuer", "treasury", "treuhand", "venture", "vermögensberat", "vermögensverwalt", "versicherungsmakler", "wirtschaftsingenieur", "wirtschaftspruf"],
+   "operations": ["=coo", "anlagenführ", "arbeitsvorbereit", "bauleiter", "beschaffung", "betriebsführer", "betriebsingenieur", "betriebsleit", "betriebsmanag", "betriebstechni", "disponent", "disposition", "einkauf", "facility", "fahrdienstleit", "fertigung", "flughafen", "fuhrpark", "führungskraft bei bau", "haustechnik", "industrieingenieur", "instandhalt", "lager", "logistik", "luftverkehr", "materialwirtschaft", "meister", "montageleit", "operativ", "produktion", "projektkoordin", "projektleit", "projektmanag", "projektmitarbeit", "prozessmanage", "qualitätsbeauftragt", "qualitätsleit", "qualitätsmanage", "qualitätsprüf", "qualitätssicher", "schichtleiter", "supply chain", "supply-chain", "technische leitung", "technischer leiter", "transportleit", "verfahrenstechn", "verkehrskoordin", "verkehrsplan", "versand", "wartung", "werkleiter", "werksleit", "wirtschaftsingenieur"],
+   "legal": ["=gc", "anwalt", "bürgerbeauftrag", "compliance", "datenschutz", "datenschutzbeauftragt", "geldwäschebeauftragte", "gerichts", "hinweisgeber", "jurist", "justiziar", "notar", "ombuds", "patent", "recht", "syndikus", "vertragsmanage"],
+   "top": ["=ceo", "=gf", "=md", "aufsichtsrat", "betriebsleit", "eigentümer", "firmenchef", "generalbevollmächtigt", "generaldirektor", "geschäftsführ", "geschäftsleitung", "gesellschafter", "gesetzlicher vertreter", "gründer", "inhaber", "managing partner", "president", "prokurist", "senior partner", "unternehmensleit", "unternehmer", "verwaltungsrat", "vorsitzende", "vorstand"]
+  },
+  "levels": {
+   "top": ["Geschäftsführer", "Geschäftsführerin", "Geschäftsführender Gesellschafter", "Inhaber", "Inhaberin", "Vorstandsvorsitzender", "Vorstand", "Generaldirektor", "Gründer"],
+   "leader": ["Bereichsleiter", "Bereichsleiterin", "Abteilungsleiter", "Abteilungsleiterin", "Direktor", "Director", "Head of", "Leiter", "Leiterin", "Hauptabteilungsleiter", "Prokurist", "Vertriebsleiter", "Werksleiter"],
+   "manager": ["Teamleiter", "Teamleiterin", "Gruppenleiter", "Gruppenleiterin", "Schichtleiter", "Projektleiter", "Projektleiterin", "Manager", "Managerin", "Meister", "Vorarbeiter", "Stellvertretender Leiter"],
+   "specialist": ["Sachbearbeiter", "Sachbearbeiterin", "Referent", "Referentin", "Berater", "Beraterin", "Spezialist", "Fachkraft", "Mitarbeiter", "Mitarbeiterin", "Entwickler", "Techniker", "Assistent", "Assistenz"]
+  },
+  "traps": [
+   "Prokurist: holds commercial power of attorney, often a senior leader, but the title names no department.",
+   "Geschäftsführer (GF): managing director of a GmbH, top level. The Impressum prints the name as the legal representative. Assistenz der Geschäftsführung is an assistant.",
+   "Vorstand: management board of an AG, top level. In an association (Verein) it is often a volunteer board.",
+   "Aufsichtsrat / Verwaltungsrat: supervisory board, not daily management. Beirat is an advisory board.",
+   "Leiter / Leitung alone names no area; 'Leiter' of a team can be a small role, 'Abteilungsleiter' is a department head.",
+   "Datenschutzbeauftragter (DSB): data protection officer, often an external person or a side role, not security or IT leader; may be legal or compliance.",
+   "Handelsvertreter: independent sales agent, not employee. Chef/Chefin: informal boss, also 'Chefredakteur' (editor in chief, not CEO) and 'Chefarzt' (chief physician).",
+   "Inhaber in Impressum can be a sole trader (Einzelunternehmer) with no staff. Verantwortlicher nach Presserecht (V.i.S.d.P.) names a press-law person, often not the CEO.",
+   "Meister: master craftsman or shop-floor foreman, not a senior leader. Direktor can mean school head or bank branch head.",
+   "Berater: consultant, can be any area; 'Kundenberater' is sales or service, 'Unternehmensberater' is consulting, not sales."
+  ]
+ },
+ "fr": {
+  "name": "French (France, Belgium, Switzerland, Canada/Quebec)",
+  "words": {
+   "it": ["=cto", "=dba", "=devops", "=dsi", "=ia", "=rsi", "=si", "=ti", "=tic", "administrateur système", "analyste d'affaires", "analyste fonctionnel", "analyste programmeur", "analyste-programmeur", "applicati", "architecte cloud", "architecte d'entreprise", "architecte si", "architecte solution", "architecte technique", "architecture d'entreprise", "business analyst", "chef de projet digital", "chef de projet it", "chef de projet si", "chef de projet web", "data engineer", "data scientist", "data warehouse", "directeur digital", "directeur technique", "directrice technique", "donnees", "développeur", "développeuse", "hacker", "help desk", "helpdesk", "informati", "ingénieur cloud", "ingénieur système", "intelligence artificielle", "intégrateur", "logiciel", "numerique", "pirate", "product owner", "qa engineer", "reseau", "responsable digital", "responsable infrastructure", "responsable technique", "scrum master", "service d'aide aux utilisateurs", "solutions architect", "support technique", "systemes", "technologi", "transformation digitale", "webmaster"],
+   "security": ["=ciso", "=dpd", "=dpo", "=rssi", "=soc", "=ssi", "analyste soc", "cyber", "délégué à la protection", "gdpr", "pentest", "privacy", "protection des données", "responsable des données", "responsable sécurité", "rgpd", "risques informatiques", "securite applicative", "securite informati", "securite numerique", "spécialiste en sécurité", "sécurité de l'information", "sécurité des réseaux", "sécurité des si", "sécurité des systèmes", "sécurité si", "test d'intrusion", "traitement des données", "vie privée"],
+   "sales": ["=bdr", "=sdr", "account executive", "account manager", "apporteur d'affaires", "business developer", "business development", "chargé d'affaires", "chargé de clientèle", "chargé de développement", "chargée d'affaires", "chargée de clientèle", "chef de clientèle", "commercial", "conseiller en énergie", "consultant en énergie", "courtier", "customer success", "de compte", "directeur conseil", "directeur de clientèle", "directrice conseil", "directrice de clientèle", "du revenu", "développement des affaires", "grands comptes", "ingénieur d'affaires", "ingénieure d'affaires", "key account", "promoteur", "prospection", "relation client", "représentant", "revenue", "sales", "teleprospect", "télémarketing", "vendeur", "vendeuse", "vente"],
+   "marketing": ["=crm", "=sea", "=sem", "=seo", "attaché de presse", "brand", "chef de marché", "chef de produit", "cheffe de produit", "commercialisation", "communicant", "communication", "community", "content manager", "contenu", "copywriter", "de marque", "demand gen", "directeur artistique", "directrice artistique", "e-commerce", "ecommerce", "fidélisation", "growth", "marketing", "marque employeur", "media planner", "mercatique", "médias sociaux", "paid media", "planneur", "publicit", "relationniste", "relations externes", "relations presse", "relations publiques", "responsable des parutions", "rédacteur", "rédactrice", "réseaux sociaux", "social media", "trafic manager", "éditorial", "événement"],
+   "hr": ["=drh", "=formation", "=hr", "=qvt", "=rh", "=rrh", "business partner rh", "capital humain", "carrière", "chargé de mission rh", "chargé rh", "chargée rh", "chasseur de têtes", "chasseuse de têtes", "compétences", "conseiller d'orientation", "conseiller en insertion", "coordonnateur de formation", "culture d'entreprise", "dotation", "développement rh", "emploi", "formateur", "formatrice", "gestionnaire rh", "gpec", "orientation professionnelle", "paie", "partenaire rh", "paye", "people & culture", "people and culture", "personnel", "qualité de vie au travail", "recrutement", "recruteur", "recruteuse", "relations de travail", "relations sociales", "responsable formation", "responsable pédagogique", "ressources humaines", "référent handicap", "référente handicap", "talent", "travail temporaire"],
+   "finance": ["=cfo", "=daf", "=raf", "actuaire", "analyste crédit", "audit interne", "banquier", "commissaire aux comptes", "comptab", "comptes clients", "comptes fournisseurs", "conseiller en placement", "consolidation", "controller", "contrôle de gestion", "contrôleur de gestion", "courtier en assurance", "facturation", "finance", "financi", "fiscal", "gestion de patrimoine", "gestionnaire de patrimoine", "investissement", "investisseur", "paiement", "recouvrement", "responsable paie", "risque", "teneur de livres", "tenue de livres", "trésor", "verificateur", "économique"],
+   "operations": ["=coo", "=hse", "=qhse", "=sst", "=usine", "achats", "acheteur", "acheteuse", "amélioration continue", "approvisionn", "chantier", "chef d'atelier", "chef d'équipe", "conducteur de travaux", "directeur d'usine", "directeur de site", "entrepos", "entrepôt", "environnement", "exploitation", "expédition", "fabrication", "flotte", "gestionnaire de stock", "industrialisation", "ingénieur industriel", "ingénieure industrielle", "logisticien", "logistique", "maintenance", "méthodes", "opérations", "ordonnancement", "planification", "production", "qualité", "responsable de site", "supply chain", "sécurité au travail"],
+   "legal": ["avocat", "compliance", "conformité", "contentieux", "contract manager", "contrats", "data protection officer", "de publication", "directeur de la publication", "directrice de la publication", "en droit", "greffier", "huissier", "juge", "juridi", "juriste", "jury", "legal", "magistrat", "médecin légiste", "médiat", "notaire", "parutions", "propriété intellectuelle", "protection des donn", "responsable de la publication", "réglementaire", "secrétaire général", "traitement des donn", "tribunal", "éditeur du site"],
+   "top": ["=ceo", "=dg", "=dg ", "=dga", "=p-dg", "=pdg", "administrateur délégué", "administrateur général", "administratrice", "artisan", "associé", "chargé d'affaires", "chef d'agence", "chef d'entreprise", "commerçant", "directeur d'agence", "directeur d'entreprise", "directeur exécutif", "directeur général", "directrice d'agence", "directrice d'entreprise", "directrice exécutive", "directrice générale", "dirigeant", "exploitant", "fondateur", "fondatrice", "founder", "gérant", "maire", "managing director", "managing partner", "membre du directoire", "owner", "patron", "propriétaire", "président", "representant unique", "représentant légal", "responsable commercial"]
+  },
+  "levels": {
+   "top": ["Président-directeur général (PDG)", "Directeur général", "Directrice générale", "Gérant", "Gérante", "Fondateur", "Fondatrice", "Président", "Présidente", "Dirigeant", "Associé gérant", "Chef d'entreprise", "Administrateur délégué (Belgique)", "Président et chef de la direction (Québec)", "Propriétaire", "Patron"],
+   "leader": ["Directeur", "Directrice", "Directeur général adjoint", "Directeur des opérations", "Directeur commercial", "Directrice marketing", "Vice-président (Québec)", "Vice-présidente", "Directeur de département", "Directeur de division", "Responsable de direction", "Head of", "Chef de service (Belgique)", "Directeur de site"],
+   "manager": ["Responsable", "Responsable d'équipe", "Chef de projet", "Cheffe de projet", "Chef d'équipe", "Chef de service", "Gestionnaire (Québec)", "Superviseur", "Superviseuse", "Coordinateur", "Coordinatrice", "Chef de groupe", "Team leader", "Chef de produit", "Gérant de magasin"],
+   "specialist": ["Chargé de", "Chargée de", "Assistant", "Assistante", "Conseiller", "Conseillère", "Analyste", "Technicien", "Technicienne", "Consultant", "Consultante", "Ingénieur", "Spécialiste", "Agent", "Développeur", "Gestionnaire (Québec, spécialiste)", "Attaché", "Coordonnateur", "Responsable (Québec, spécialiste)"]
+  },
+  "traps": [
+   "Directeur de la publication / Directrice de la publication: legal-notice role printed on sites (mentions légales). Usually the company head or president, not a media job.",
+   "Responsable de la publication / Éditeur du site / Hébergeur: legal-notice or hosting lines, not real job roles; the person is often the owner.",
+   "Gérant / Gérante: legal manager of an SARL/SRL, often the owner-operator. In a shop, 'gérant de magasin' is only a store manager. In Quebec 'gestionnaire' is a manager at any level.",
+   "Président / Présidente: head of an SAS, of a board or of an association. Not always the day-to-day CEO. Président du conseil (chair) differs from Président-directeur général.",
+   "Associé / Associée and Partner: co-owner or partner of a firm (law, consulting). Not a junior; no area is named.",
+   "Chargé de ... / Chargée de ...: means 'in charge of' but is a specialist level (chargé de communication), not a leader. Chargé d'affaires is a sales/project role.",
+   "Responsable: means lead or head, but ranges from team lead to department head. Rank depends on the rest of the title. Directeur is higher; Directeur adjoint is a deputy.",
+   "Administrateur: board member (Belgium and France) or system administrator (IT). In Belgium 'administrateur délégué' is the managing director. Conseil d'administration is a board.",
+   "Commissaire: 'commissaire aux comptes' is a statutory auditor (finance), not police or a director. Secrétaire général is a top administrative leader, not a secretary.",
+   "Directeur / Directrice financier: in Quebec 'dirigeant principal des finances' is CFO. 'Assistant(e) de direction' is an executive assistant, not a director. 'Cadre' only means salaried manager grade."
+  ]
+ },
+ "es": {
+  "name": "Spanish (Spain, Latin America)",
+  "words": {
+   "it": ["=cio", "=cto", "=dba", "=devops", "=ia", "=ti", "=tic", "=tics", "administrador de bases", "analista de continuidad", "analista de negocio de tic", "aplicaciones", "arquitecto cloud", "arquitecto de soluciones", "arquitectura empresarial", "asistencia de tic", "asistencia tecnica", "auditor de tic", "backend", "big data", "ciberseg", "datos", "desarrollador", "frontend", "full stack", "fullstack", "help desk", "informacion", "informatic", "infraestructura", "inteligencia artificial", "jefe de proyecto de tic", "jefe de proyecto ti", "jefe de proyectos ti", "mesa de ayuda", "probador", "product owner", "programador", "recuperación de desastres", "redes", "scrum master", "sistemas", "software", "soporte de tic", "soporte técnico", "tecnolog", "telecomunicaciones", "transformación digital", "técnico de tic", "webmaster"],
+   "security": ["=ciso", "=dpd", "=dpo", "=rgpd", "=rssi", "=soc", "analista de seguridad", "ciberseguridad", "cumplimiento normativo", "cyber", "delegado de protección", "gdpr", "hacking ético", "oficial de seguridad", "pentest", "privacidad", "protección de datos", "responsable de seguridad", "riesgos tecnológicos", "seguridad de la información", "seguridad de redes", "seguridad de sistemas", "seguridad digital", "seguridad informática", "seguridad lógica", "seguridad ti"],
+   "sales": ["=bdr", "=sdr", "account executive", "account manager", "agente de seguros", "alianzas", "animación turística", "business developer", "business development", "captación", "comercial", "comercio", "consultor de energía", "consultor sobre energías", "consultora sobre energías", "contratación turística", "cuentas clave", "customer success", "de cuentas", "desarrollo de negocio", "director de cuenta", "directora de cuenta", "franquicias", "grandes cuentas", "key account", "negocio", "organizador de espectáculos", "organizador de eventos", "prospección", "relaciones con clientes", "revenue", "sales", "telemarketing", "vendedor", "venta"],
+   "marketing": ["=crm", "=sea", "=sem", "=seo", "adquisición", "atención al cliente", "brand", "comercio electrónico", "community manager", "comunicacion", "comunicador", "contenido", "content manager", "copywriter", "demand gen", "director creativo", "director de producto", "directora creativa", "directora de producto", "e-commerce", "ecommerce", "estrategia digital", "fidelización", "gestor de atención", "gestor de producto", "growth", "influencer", "jefe de producto", "marca", "marketing", "marqueting", "media planner", "mediador intercultural", "mediadora intercultural", "medios", "mercadeo", "mercadotec", "paid media", "portavoz", "prensa", "producto turístico", "productos y servicios", "publicidad", "publicista", "redactor", "redes sociales", "relaciones con clientes", "relaciones con los clientes", "relaciones institucionales", "relaciones públicas", "responsable de producto", "social media", "trafficker", "tráfico digital"],
+   "hr": ["=drh", "=hr", "=rh", "=rrhh", "bolsa de trabajo", "business partner rh", "capacitación", "capital humano", "clima laboral", "compensaciones", "cultura organizacional", "de personal", "desarrollo de personas", "desarrollo organizacional", "empresa de trabajo temporal", "experiencia del empleado", "formacion", "formador", "headhunter", "hrbp", "intermediación laboral", "nómina", "orientación profesional", "orientador", "people & culture", "people and culture", "preparador empresarial", "preparador profesional", "prevención de riesgos laborales", "reclutador", "reclutamiento", "recursos humanos", "relaciones industriales", "relaciones laborales", "remuneraciones", "selección", "talento"],
+   "finance": ["=cfo", "=daf", "actuario", "analista de crédito", "auditor nocturno", "banquero", "cobranza", "cobros", "consolidación", "contab", "contador", "control de gestión", "controller", "corredor de seguros", "cuentas por cobrar", "cuentas por pagar", "director administrativo", "economista", "económic", "facturación", "fideicomiso", "fiduciar", "financ", "finanzas", "fiscal", "gestor patrimonial", "gestoría", "impuestos", "inversor", "jefe de administración", "nóminas", "presupuest", "responsable administrativo", "riesgos", "salarios", "tenedor de libros", "tenedora de libros", "tesorer", "tributari"],
+   "operations": ["=coo", "=hse", "=planta", "=prl", "=sst", "abastecimiento", "aduana", "almacén", "bodega", "cadena de suministro", "calidad", "capataz", "comercio exterior", "comprador", "compras", "despacho", "director de operaciones", "director de planta", "directora de operaciones", "expedición", "exportación", "flota", "fábrica", "gerente de operaciones", "gerente de planta", "importación", "ingeniero industrial", "jefe de equipo", "jefe de obra", "jefe de operaciones", "jefe de planta", "jefe de taller", "licitacion", "logistic", "mantenimiento", "manufactura", "medio ambiente", "mejora continua", "operacion", "operativo", "planificación", "procesos", "producción", "proveedor", "recepción de mercancías", "seguridad industrial", "seguridad y salud", "supply chain"],
+   "legal": ["abogacía", "abogada", "abogado", "apoderado legal", "asesor legal", "asesora legal", "asuntos legales", "aviso legal", "compliance", "contencioso", "contract manager", "contratos", "forense", "gerente legal", "juez", "jurado", "jurídica", "jurídico", "legalidad", "letrada", "letrado", "magistrado", "mediador", "notario", "notaría", "oficial de cumplimiento", "paralegal", "patólogo", "procurador", "propiedad intelectual", "protección de datos", "regulatorio", "representante legal", "responsable legal", "secretaria general", "secretario del consejo", "secretario general", "tribunal"],
+   "top": ["=ceo", "=dg", "=dga", "=rector", "=socia", "=socio", "administrador", "apoderado", "autónomo", "consejera delegada", "consejero", "director de empresa", "director ejecutivo", "director general", "directora de empresa", "directora ejecutiva", "directora general", "dueña", "dueño", "founder", "fundador", "gerente", "managing director", "managing partner", "miembro del consejo", "owner", "patrón", "presidenta", "presidente", "primer ejecutivo", "primera ejecutiva", "propietari", "representante legal", "socio director"]
+  },
+  "levels": {
+   "top": ["Director General", "Directora General", "Gerente General", "Consejero Delegado", "Presidente", "Presidenta", "Fundador", "Fundadora", "Administrador Único", "Dueño", "Propietario", "CEO", "Socio Director", "Presidente Ejecutivo"],
+   "leader": ["Director", "Directora", "Director de Área", "Director Comercial", "Director de Departamento", "Gerente de Área", "Gerente (Latinoamérica)", "Subdirector", "Subdirectora", "Vicepresidente", "Vicepresidenta", "Director Regional", "Head of", "Jefe de Departamento"],
+   "manager": ["Jefe de Equipo", "Jefa de Equipo", "Jefe de Proyecto", "Jefa de Proyecto", "Responsable", "Coordinador", "Coordinadora", "Jefe de Área", "Jefe de Sección", "Supervisor", "Supervisora", "Encargado", "Encargada", "Team Leader", "Gerente de Tienda", "Jefe de Producto"],
+   "specialist": ["Técnico", "Técnica", "Analista", "Especialista", "Asistente", "Auxiliar", "Consultor", "Consultora", "Ingeniero", "Ingeniera", "Ejecutivo", "Ejecutiva", "Asesor", "Asesora", "Desarrollador", "Agente", "Oficial"]
+  },
+  "traps": [
+   "Gerente: in Latin America it is a manager of any level up to general manager (gerente general = CEO). In Spain it is usually the managing owner of a small company (SL) or a shop manager. Check the rest of the title.",
+   "Administrador / Administradora: can be the legal director of a company (administrador único, solidario) or a system or office administrator. 'Administrador de sistemas' is IT, not a leader.",
+   "Director/Directora in Spain is a department head; 'Director General' is the CEO. In Latin America 'Director' can be higher than 'Gerente' in some firms and lower in others.",
+   "Presidente / Presidenta: head of the board or of an association, not always the day-to-day CEO. Consejero delegado is the CEO; consejero is only a board member.",
+   "Socio / Socia: partner or co-owner of a firm (law, consulting, accounting). No area is named; often senior. 'Socio' in a shop can also be a member or customer.",
+   "Representante legal / Apoderado: legal signatory printed in legal notices and registers. Can be a senior leader, but the title names no area. 'Representante' alone often means a sales rep.",
+   "Jefe / Jefa: means chief or boss. 'Jefe de equipo' is a team lead and 'jefe de obra' a site foreman, not directors. 'Jefe de ventas' leads a sales team.",
+   "Ejecutivo / Ejecutiva: is not an executive leader. 'Ejecutivo de cuentas' or 'ejecutivo de ventas' is a sales rep. Mexico and Chile use it for salaried staff.",
+   "Fiscal: can mean tax (finance) or public prosecutor (legal). 'Asesor fiscal' is a tax adviser. 'Secretario' alone is a clerk or board secretary, not a leader; 'secretario general' is a top administrative leader.",
+   "Encargado / Encargada: person in charge of a shop, shift or small team, a lead level. 'Comercial' alone means a sales person in Spain, not a business area head. 'Director comercial' is a sales and marketing head."
+  ]
+ },
+ "pt": {
+  "name": "Portuguese (Brazil, Portugal)",
+  "words": {
+   "it": ["=cio", "=cto", "=dados", "=dba", "=devops", "=dpd", "=ia", "=ti", "=tic", "=tics", "administrador de banco", "analista de dados", "analista de ti", "aplicacoes", "arquiteto cloud", "arquiteto de soluções", "arquitetura de empresa", "assistencia tecnica", "automação", "back-end", "big data", "cientista de dados", "contas de tic", "continuidade de negócio", "desenvolvedor", "engenheiro de dados", "front-end", "full stack", "fullstack", "gerente de projetos ti", "help desk", "informac", "informatic", "infraestrutura", "inteligência artificial", "product owner", "programador", "recuperação de desastres", "redes", "scrum master", "service desk", "servidores", "sistemas", "software", "suporte técnico", "tecnologia", "tecnologic", "telecomunicações", "transformação digital", "web semântica", "webmaster"],
+   "security": ["=ciso", "=dpo", "=encarregado", "=lgpd", "=rgpd", "=soc", "analista de segurança", "cibersegurança", "conformidade", "cyber", "encarregado de proteção", "gdpr", "gestão de riscos", "hacking ético", "pentest", "privacidade", "proteção de dados", "responsável de segurança", "riscos de ti", "segurança cibernética", "segurança da informação", "segurança de redes", "segurança de sistemas", "segurança digital", "segurança informática"],
+   "sales": ["=bdr", "=sdr", "account executive", "account manager", "agente de seguros", "animação turística", "atividades recreativas", "business developer", "business development", "captação", "cliente", "closer", "comercial", "consultor de energia", "contratos de turismo", "contratos hoteleiros", "corretor", "customer success", "de contas", "desenvolvimento de negócios", "diversões", "entretenimento", "grandes contas", "key account", "negocio", "organizador de eventos", "parcerias", "prospecção", "receita", "revenue", "sales", "telemarketing", "venda", "vendedor"],
+   "marketing": ["=crm", "=midia", "=sea", "=sem", "=seo", "aquisição", "brand", "community manager", "comunicac", "comunicador", "comércio eletrónico", "content manager", "conteudo", "copywriter", "demand gen", "diretor criativo", "diretor de produto", "diretora criativa", "e-commerce", "ecommerce", "estratégia digital", "experiência do cliente", "fidelidade", "fidelização", "gestor de clientes", "gestor de produto", "gestor de tráfego", "gestora de produtos", "growth", "imprensa", "influenciador", "marca", "marketing", "media planner", "mediador intercultural", "mediadora intercultural", "mídias sociais", "paid media", "planejador de mídia", "produtos e serviços", "propaganda", "publicid", "publicitário", "redator", "redes sociais", "relações com clientes", "relações com os clientes", "relações institucionais", "relações públicas", "responsável de produto", "social media"],
+   "hr": ["=drh", "=gente", "=hr", "=pessoas", "=rh", "bem-estar", "business partner rh", "capacitação", "capital humano", "clima organizacional", "cultura organizacional", "de pessoal", "departamento pessoal", "desenvolvimento humano", "desenvolvimento organizacional", "experiência do colaborador", "folha de pagamento", "formador", "gestão de pessoas", "headhunter", "hrbp", "intermediação laboral", "orientador profissional", "orientador vocacional", "orientadora profissional", "orientação profissional", "people & culture", "pessoas e cultura", "processamento salarial", "recrutador", "recrutamento", "recursos humanos", "relações laborais", "relações sindicais", "relações trabalhistas", "salario", "segurança e saúde no trabalho", "seleção", "talento", "trabalho temporário"],
+   "finance": ["=cfo", "=daf", "=roc", "=toc", "analista de crédito", "analista de risco", "apoio às vendas", "atuário", "auditor interno", "banqueiro", "business angel", "cobrança", "consolidação", "consultor fiscal", "contab", "contador", "contas a pagar", "contas a receber", "controladoria", "controle de gestão", "controller", "controlo de gestão", "corretor de seguros", "diretor administrativo", "economista", "económic", "faturamento", "faturação", "fiduciár", "financ", "fortunas", "gestor de risco", "gestora de risco", "guarda-livros", "impostos", "investidor", "orcament", "património", "responsável administrativo", "revisor oficial de contas", "riscos", "salários", "tesour", "tributação", "tributário", "técnico oficial de contas", "vencimentos"],
+   "operations": ["=coo", "=hse", "=planta", "=shst", "=sst", "alfândega", "almoxarif", "aprovisionamento", "armazém", "cadeia de abastecimento", "chefe de equipa", "chefe de equipe", "chefe de oficina", "comprador", "compras", "comércio exterior", "coordenador de projetos", "coordenadora de projetos", "de stocks", "despacho", "diretor industrial", "encarregado", "engenharia industrial", "engenheiro industrial", "estoque", "expedição", "exportação", "fabrico", "frota", "fábrica", "gerente de planta", "importação", "logistic", "manufatura", "manutenc", "maquinaria", "melhoria contínua", "mestre de obras", "operacional", "operacoes", "planeamento", "planejamento", "portuário", "processos", "produção", "qualidade", "segurança do trabalho", "segurança e saúde", "supply chain", "suprimento", "técnico de engenharia"],
+   "legal": ["advoga", "assessor legal", "assuntos legais", "aviso legal", "cartório", "compliance", "contencioso", "contract manager", "contratos", "juiz", "jurado", "jurid", "juris", "legista", "magistrado", "notário", "oficial de conformidade", "oficial de justiça", "paralegal", "patologista", "procurador", "propriedade intelectual", "proteção de dados", "provedor de justiça", "regulatório", "representante legal", "responsável legal", "secretaria geral", "secretário da sociedade", "secretário geral", "solicitador", "tratamento de dados", "tribunal"],
+   "top": ["=ceo", "=dg", "=mei", "=sócia", "=sócio", "administrador", "conselheiro", "diretor executivo", "diretor geral", "diretor-geral", "diretora executiva", "diretora geral", "dona", "dono", "empresari", "founder", "fundador", "gerente", "gerência", "managing director", "managing partner", "membro do conselho", "microempreendedor", "owner", "presidente", "procurador", "proprietari", "representante legal", "sócio ", "sócio-", "vogal"]
+  },
+  "levels": {
+   "top": ["Diretor Geral", "Diretora Geral", "Diretor-Presidente", "Presidente", "CEO", "Administrador", "Gerente Geral (Brasil)", "Gerente (Portugal)", "Sócio-Gerente", "Sócio Fundador", "Fundador", "Proprietário", "Dono", "Sócio-Administrador"],
+   "leader": ["Diretor", "Diretora", "Diretor Comercial", "Diretor de Operações", "Diretor de Área", "Diretor Financeiro", "Vice-Presidente", "Superintendente (Brasil)", "Subdiretor", "Diretor Regional", "Head of", "Diretor Adjunto", "Gerente Sénior (Brasil)", "Chefe de Departamento"],
+   "manager": ["Gerente (Brasil)", "Gestor", "Gestora", "Coordenador", "Coordenadora", "Responsável", "Chefe de Equipa", "Chefe de Equipe", "Supervisor", "Supervisora", "Líder", "Líder de Equipe", "Gestor de Projeto", "Encarregado", "Team Leader"],
+   "specialist": ["Técnico", "Técnica", "Analista", "Especialista", "Assistente", "Auxiliar", "Consultor", "Consultora", "Engenheiro", "Engenheira", "Executivo", "Executiva", "Desenvolvedor", "Operador", "Agente"]
+  },
+  "traps": [
+   "Gerente: in Brazil a mid manager or department head (gerente geral = general manager); in Portugal 'gerente' is the legal manager of a Lda company, often the owner, and the key person to reach.",
+   "Sócio / Sócia: partner or co-owner of a firm (law, accounting, consulting). Names no area; often senior or owner. 'Sócio-gerente' and 'sócio-administrador' run the company.",
+   "Administrador / Administradora: board member or legal director of a company (Portugal and Brazil). Not a system or office administrator unless 'de sistemas', 'de redes', 'de banco de dados'.",
+   "Diretor / Diretora: Brazil often means a senior executive under the president; Portugal 'diretor' can be a department head. 'Diretor Geral' is the top; 'diretor-presidente' is the CEO.",
+   "Responsável técnico / Responsável Técnica: legally named technical person of a firm or site (engineer, pharmacist, doctor). It is not a manager of people. Often printed in legal notices.",
+   "Gestor / Gestora: manager in Portugal and Brazil, any level. 'Gestor de projeto' or 'gestor de conta' is a specialist-level job. It does not mean a board member.",
+   "Representante legal / Procurador: legal signatory; Procurador can also mean attorney (legal). Names no area. 'Representante comercial' is a sales rep.",
+   "Fiscal: can mean tax inspector or tax specialist (finance), or inspector in the plant (operations). 'Fiscal de obras' is a site inspector. 'Secretário' alone is a clerk or assistant, not a leader.",
+   "Contabilista / TOC in Portugal is the external or in-house accountant; 'Contador' in Brazil. A 'Diretor Administrativo' runs admin and often finance, not just paper work.",
+   "Líder / Encarregado: team lead or foreman, a manager-level job, not a director. 'Executivo' (Executivo de contas) is a sales rep, not an executive."
+  ]
+ },
+ "it": {
+  "name": "Italian",
+  "words": {
+   "it": ["=cio", "=cto", "=dati", "=dba", "=devops", "=edp", "=ia", "=ict", "=it", "=rete", "=reti", "=tic", "=web", "amministratore di rete", "amministratore di sistema", "analista dati", "architetto IT", "architetto cloud", "auditor tic", "back-end", "big data", "collaudatore", "collaudatrice", "connession", "continuità operativa", "controllo dei programmi", "controllo tic", "data engineer", "data scientist", "data warehouse", "direttore tecnico", "direttrice tecnica", "disaster recovery", "front-end", "full stack", "fullstack", "help desk", "informati", "infrastruttur", "intelligenza artificiale", "pianificatore delle risorse tic", "processi aziendali", "product owner", "programmatore", "responsabile it", "scrum master", "server", "servizio assistenza tic", "sistemi", "software", "specialista di sistema", "supporto tecnico", "sviluppator", "sviluppatric", "system specialist", "tecnologi", "telecomunicazioni", "trasformazione digitale", "webmaster"],
+   "security": ["=ciso", "=dpo", "=gdpr", "=rpd", "=soc", "analista della sicurezza", "conformità", "cyber", "penetration", "pentest", "privacy", "protezione dei dati", "responsabile sicurezza", "rischi informatici", "sicurezza applicativa", "sicurezza dei sistemi", "sicurezza delle informazioni", "sicurezza delle reti", "sicurezza digitale", "sicurezza ict", "sicurezza informatica", "sicurezza it", "sicurezza logica", "trattamento dati", "trattamento dei dati"],
+   "sales": ["=bdr", "=sdr", "account executive", "account manager", "agente assicurativo", "agente di commercio", "area manager", "business developer", "business development", "clientela", "clienti", "commercial", "consulente in energie", "customer care", "customer success", "e-commerce", "intrattenimento", "key account", "negoziatore di contratti", "negoziatrice di contratti", "organizzatore di eventi", "organizzatore di spettacoli", "partnership", "procacciatore", "promotore", "promotrice", "prospezione", "rappresentante", "rappresentanza", "revenue", "sales", "sviluppo business", "sviluppo del business", "telemarketing", "vendit"],
+   "marketing": ["=crm", "=sea", "=sem", "=seo", "acquisizione", "art director", "beni e servizi", "business developer", "campagna elettorale", "commercializz", "commercio elettronico", "community manager", "community online", "comunicatore", "comunicazion", "comunità digitale", "content manager", "copywriter", "demand gen", "direttore creativo", "e-commerce", "ecommerce", "esperienza dei clienti", "fidelizzazione", "growth", "influencer", "informazione pubblica", "marketing", "media planner", "mediatore interculturale", "mediatrice interculturale", "paid media", "pianificatore media", "product manager", "pubbliche relazioni", "pubblicit", "redattore", "redattrice", "relazioni con i clienti", "relazioni esterne", "relazioni pubbliche", "responsabile dei prodotti", "responsabile del marchio", "responsabile prodotto", "social media", "social network", "stampa", "strategia digitale", "traffic manager"],
+   "hr": ["=hr", "=hrbp", "=rru", "agenzia per il lavoro", "assunzioni", "benessere", "buste paga", "cacciatore di teste", "capitale umano", "clima aziendale", "collocamento", "compensation", "consulente del lavoro", "cultura aziendale", "formatore", "formatrice", "formazione aziendale", "headhunter", "lavoro interinale", "orientamento professionale", "paghe", "people & culture", "people and culture", "personale", "reclutamento", "recruiter", "recruiting", "relazioni industriali", "relazioni sindacali", "risorse umane", "selezion", "sviluppo organizzativo", "sviluppo risorse", "talent"],
+   "finance": ["=cfo", "amministrazione", "attuario", "banchiere", "bilancio", "broker assicurativo", "buste paga", "collegio sindacale", "commercialista", "consolidamento", "contabil", "controller", "controllo di gestione", "direttore amministrativo", "economic", "economista", "fatturazione", "fiduciari", "finanz", "fiscal", "gestore patrimoni", "imposte", "investitore", "paghe", "ragionier", "recupero crediti", "responsabile amministrativo", "revisor", "rischi", "stipendi", "tesoreria", "tesorier", "tributar", "ufficio personale"],
+   "operations": ["=coo", "=hse", "=impianto", "=rspp", "=ssl", "acquirente", "acquisti", "acquisto", "approvvigion", "buyer", "capo area", "capo cantiere", "capo officina", "capo reparto", "capo squadra", "capo turno", "capocantiere", "caporeparto", "caposquadra", "catena di fornitura", "commercio estero", "coordinatore dei servizi", "deposito", "direttore lavori", "direttrice operativa", "distribuzion", "dogana", "elettricista", "fabbrica", "flotta", "giacenz", "ingegnere industriale", "inventario", "logistic", "macchinari", "magazzin", "manifattura", "manutenzion", "miglioramento continuo", "operations", "operativo", "operazioni", "pianificazione", "porto turistico", "processi", "produzion", "qualita", "scenograf", "scorte", "servizi di porto", "sicurezza sul lavoro", "spedizione", "spedizioni", "stabiliment", "supply chain", "trasporti", "ufficiale di macchina"],
+   "legal": ["affari legali", "affari regolatori", "affari societari", "avvocata", "avvocato", "cancelliere", "consulente legale", "contenzioso", "contract manager", "contratti", "difensore civico", "direttore legale", "diritti umani", "general counsel", "giudice", "giuria", "giuridic", "giurista", "legal compliance", "legal counsel", "magistrato", "mediatore", "mediatrice", "medicina legale", "medico legale", "notaio", "paralegal", "patologo", "procuratore", "proprietà intellettuale", "protezione dei dati", "rappresentante legale", "regolatorio", "responsabile anticorruzione", "responsabile della trasparenza", "responsabile legale", "segretario del consiglio", "segretario generale", "segreteria generale", "sindaco", "trattamento dati", "trattamento dei dati", "tribunale", "ufficiale giudiziario", "ufficio legale"],
+   "top": ["=ceo", "=dg", "=dirigente di azienda", "=socia", "=socio", "a.d.", "amministratore", "amministratrice", "consigliere delegato", "consigliere di amministrazione", "direttore aziendale", "direttore esecutivo", "direttore generale", "direttrice aziendale", "direttrice esecutiva", "direttrice generale", "fondatore", "fondatrice", "founder", "legale rappresentante", "managing director", "managing partner", "owner", "presidente", "proprietaria", "proprietario", "rappresentante legale", "socio accomandatario", "socio unico", "titolare"]
+  },
+  "levels": {
+   "top": ["Amministratore Delegato", "Direttore Generale", "Presidente", "Amministratore Unico", "Titolare", "Imprenditore", "Fondatore", "Fondatrice", "CEO", "Legale Rappresentante", "Socio Fondatore", "Proprietario"],
+   "leader": ["Direttore", "Direttrice", "Dirigente", "Direttore Commerciale", "Direttore Operativo", "Direttore di Divisione", "Direttore di Area", "Direttore Finanziario", "Vice Direttore", "Vicepresidente", "Head of", "Direttore di Funzione"],
+   "manager": ["Responsabile", "Capo Reparto", "Caporeparto", "Capo Squadra", "Capo Area", "Area Manager", "Team Leader", "Project Manager", "Coordinatore", "Coordinatrice", "Capo Ufficio", "Quadro", "Supervisore", "Product Manager", "Capoturno"],
+   "specialist": ["Addetto", "Addetta", "Impiegato", "Impiegata", "Tecnico", "Tecnica", "Analista", "Specialista", "Consulente", "Assistente", "Ingegnere", "Operatore", "Collaboratore", "Sviluppatore", "Operaio", "Agente", "Referente"]
+  },
+  "traps": [
+   "Amministratore / Amministratrice: a company director or board member in Italy (amministratore unico = sole director, amministratore delegato = CEO). Not an office or system administrator unless 'di sistema' or 'di rete'.",
+   "Titolare: owner or holder of a firm or shop. Often the person who decides in small firms. Not a job in a department.",
+   "Legale rappresentante: legal signatory printed on sites and registers. Usually the owner, CEO or sole director. Not a lawyer or a legal department role.",
+   "Socio / Socia: partner or shareholder of a firm or a studio (law, accounting, consulting). Names no area. 'Socio amministratore' runs the company.",
+   "Dirigente: top-grade employee (executive class), not necessarily a director of a department. Can be in any area; the rest of the title names it. 'Quadro' is a middle manager grade, not a worker.",
+   "Responsabile: means in charge of, anywhere from team lead to department head. 'Referente' is a contact person or point of contact, not a leader.",
+   "Consigliere / Presidente del consiglio / Sindaco: board roles. 'Sindaco' on a firm page is a statutory auditor (collegio sindacale), not a mayor. 'Revisore' is an auditor (finance).",
+   "Direttore amministrativo: runs admin and finance, accounting, often HR; not general direction. 'Segretario generale' is a top administrative role; 'segretaria' is an assistant.",
+   "Commercialista: accountant and tax adviser (finance), not a sales person. 'Commerciale' is sales. 'Consulente del lavoro' is a payroll and labour adviser (HR).",
+   "Agente / Procuratore: 'agente di commercio' is a sales agent; 'procuratore' can mean a person with power of attorney (signs for the firm) or a legal role. Neither names a leader level."
+  ]
+ },
+ "nl": {
+  "name": "Dutch",
+  "words": {
+   "it": ["=cio", "=cto", "=ict", "=it", "=it-", "=sap", "applicatie", "automatisering", "chief technical", "cis-", "cloud", "computerwetenschap", "data analist", "data engineer", "data warehouse", "data-analist", "database", "datacenter", "datacentrum", "datawarehouse", "datawetenschapper", "developer", "devops", "digitalisering", "functioneel beheer", "gegevens", "helpdesk", "ict-", "implementatieconsult", "informati", "interface", "netwerk", "noc-", "ontwikkelaar", "programmeur", "semantic", "servicedesk", "software", "systeembeheer", "systeemingenieur", "usability", "web content", "webontwikkel", "website beheer"],
+   "security": ["=avg", "=bcm", "=ciso", "=dpo", "=fg", "=iso", "bedrijfscontinuïteit", "beveiliging", "crisismanagement", "cyber", "gegevensbescherming", "penetratietest", "pentest", "privacy", "risicobeheer", "risicomanager", "security officer"],
+   "sales": ["=bdr", "=sdr", "account manager", "accountmanager", "acquisitie", "adviseur", "bedrijfsontwikkeling", "binnendienst", "buitendienst", "business develop", "businessdevelopment", "commercieel", "commerciële", "consulent energie", "consultant energie", "duurzame energie", "export", "hernieuwbare energie", "klantbeleving", "klantcontact", "klantenservice", "klantmanager", "klantrelatie", "orderbehandel", "regiomanager", "reisagent", "reisbemiddel", "relatiebeheer", "relocation", "sales", "verkoop", "verkoper", "vertegenwoordig"],
+   "marketing": ["=pr", "=pr-", "=seo", "advertenti", "brand manager", "brandmanager", "campagne", "communicat", "content", "copywriter", "e-commerce", "evenement", "fondsenwerv", "fundraiser", "gastrelatie", "klantbeleving", "marketeer", "marketing", "media", "merkmanager", "ontwerper", "persrelatie", "persverantwoordelijk", "productmanager", "public relation", "public-relat", "publiciteit", "publicrelat", "reclame", "redacteur", "redactie", "reisproducten", "strateeg", "tekstschrijver", "toeristisch", "vermarkt", "voorlicht", "webshop", "woordvoerder", "woordvoerster"],
+   "hr": ["=hr", "=hr-", "=hrm", "=p&o", "arbeidsbemiddel", "arbo", "beroepsconsulent", "hr-adviseur", "human resources", "humanresource", "intern opleid", "loonadministra", "loopbaan", "medewerkersbeleid", "opleider", "opleiding", "personeel", "preventiemedewerker", "recruit", "rekruteer", "salarisadministra", "talent", "vitaliteit", "werving"],
+   "finance": ["=administratie", "=cfo", "accountant", "bedrijfseconom", "belasting", "beleggings", "boekhoud", "calculatie", "calculator", "controller", "credit manager", "crediteur", "debiteur", "economische zaken", "financ", "fiscaal", "hypotheek", "internal audit", "interne audit", "investeerder", "jaarrekening", "kosten", "loon", "marktanalist", "penningmeester", "risicobeheer", "risicokapitaal", "salaris", "treasury", "trust", "valuta", "verzekering", "wealth"],
+   "operations": ["=coo", "aankoop", "aankoper", "bedrijfsleider", "bedrijfsvoer", "chief operational", "coordinator logist", "distribut", "expeditie", "fabrieks", "facilit", "havencoördinator", "havenmeester", "hoofd onderhoud", "ingenieur", "inkoop", "inkoper", "kwaliteit", "logistiek", "magazijn", "onderhoudschef", "onderhoudsmanager", "onderhoudsmonteur", "operationeel", "operations", "ploegleider", "procesmanager", "productie", "projectcoördinator", "projectleider", "projectmanager", "supply chain", "teamleider", "technisch beheer", "technisch directeur", "technisch manager", "technische dienst", "transport", "treindienstleid", "treinverkeer", "uitvoerder", "vervoer", "voorraad", "werkleider", "werkplaats", "werkvoorbereid"],
+   "legal": ["=gc", "=mr.", "advocaat", "advocate", "bemiddelaar", "compliance", "contractmanager", "gegevensbescherming", "jurid", "jurist", "legal", "mediateur", "mensenrechten", "notaris", "octrooi", "ombuds", "rechtsbijstand", "rechtskund", "regelgeving"],
+   "top": ["=ceo", "=dga", "=md", "algemeen manager", "bedrijfseenheid", "bestuurder", "commissaris", "directeur", "eigenaar", "eigenares", "firmant", "founder", "houder", "managing", "ondernemer", "oprichter", "oprichtster", "owner", "uitbater", "vennoot", "voorzitter", "zaakvoerder"]
+  },
+  "levels": {
+   "top": ["Directeur", "Algemeen directeur", "Directeur-eigenaar", "Eigenaar", "Oprichter", "Bestuursvoorzitter", "Bestuurder", "DGA", "Zaakvoerder"],
+   "leader": ["Directeur", "Commercieel directeur", "Hoofd", "Afdelingshoofd", "Hoofd afdeling", "Manager Finance", "Divisiemanager", "Sectormanager", "Head of"],
+   "manager": ["Teamleider", "Teammanager", "Manager", "Projectmanager", "Projectleider", "Coördinator", "Ploegleider", "Afdelingsmanager", "Operations manager", "Bedrijfsleider"],
+   "specialist": ["Medewerker", "Adviseur", "Specialist", "Consultant", "Analist", "Ontwikkelaar", "Assistent", "Administratief medewerker", "Engineer", "Medewerkster", "Accountmanager"]
+  },
+  "traps": [
+   "Directeur: can be the top person (algemeen directeur, in a small BV the owner) or a department director (commercieel directeur); the plain word does not tell the level.",
+   "Bestuurder: legal board member of a company or foundation (stichting); top level. 'Bestuur' of an association can be volunteers.",
+   "Commissaris: supervisory board member (raad van commissarissen), not daily management. 'Commissaris' also = police rank.",
+   "DGA (directeur-grootaandeelhouder): owner-director of own company; top level.",
+   "Zaakvoerder / gedelegeerd bestuurder: Belgian (Flemish) managing director or owner; top level.",
+   "Vennoot / firmant: partner in a partnership (VOF, maatschap), often owner, can also be a professional partner in a firm.",
+   "Adviseur: adviser; can be any area. 'Klantadviseur' is sales or service, 'HR-adviseur' is HR specialist, not leader.",
+   "Hoofd: head of a unit; 'Hoofd inkoop' is a leader. Voorman / uitvoerder is a site or shop-floor lead, not a director.",
+   "Voorzitter: chair (board, association or council); not necessarily daily management.",
+   "Accountant: auditor or financial, not a sales 'account'. Account manager is sales."
+  ]
+ },
+ "sv": {
+  "name": "Swedish",
+  "words": {
+   "it": ["=ai", "=bi", "=cio", "=crm", "=cto", "=data", "=erp", "=ict", "=ikt", "=it", "=sap", "=ux", "affärsanalytiker", "användarstöd", "applikation", "artificiell", "automatiseringsingenjör", "backend", "dataanalytiker", "dataansvar", "databas", "datachef", "dataingenjör", "datakonsult", "dataprocess", "datasäkerhet", "datateknik", "datavet", "dator", "devops", "digitalisering", "frontend", "full stack", "fullstack", "helpdesk", "ikt-", "informationsansvar", "informationsteknik", "infrastruktur", "integrationsarkitekt", "it-ansvarig", "it-arkitekt", "it-avdelning", "it-chef", "it-konsult", "it-samordn", "it-specialist", "it-support", "it-tekniker", "itchef", "ittekniker", "lösningsarkitekt", "lösningsutveckl", "maskininlärning", "mjukvaru", "moln", "nätingenjör", "nättekniker", "nätverk", "programmer", "programprovare", "programvaru", "supporttekniker", "systemadmin", "systemanalytiker", "systemansvarig", "systemarkitekt", "systemförvalt", "systemingenjör", "systemspecialist", "systemtekniker", "systemutredare", "systemutveckl", "teknikchef", "teknisk chef", "teknologi", "testare", "tester", "testledare", "utvecklare", "verksamhetsutveckl", "webbdesign", "webbmaster", "webbutveckl"],
+   "security": ["=ciso", "=dpo", "=soc", "behörighet", "cyber", "dataskydd", "gdpr", "incidenthantering", "kontinuitet", "krisberedskap", "krishantering", "kryptering", "penetration", "personuppgift", "regelefterlevnad", "riskanalytiker", "riskansvarig", "riskchef", "riskhantering", "riskkontroll", "skyddschef", "säkerhet", "sårbarhet"],
+   "sales": ["=bdr", "=cco", "=cro", "=kam", "=sales", "=sdr", "account manager", "affärsansvarig", "affärschef", "affärsområdes", "affärsutveckl", "anbud", "appointment", "auktion", "avtalsförhandl", "bokare", "business develop", "butikschef", "customer success", "distriktschef", "förhandlare", "kanalchef", "key account", "kommersiell", "kundansvarig", "kundchef", "kundforhall", "kundframgång", "kundkonsult", "kundrelation", "kundservicechef", "kundtjänstansvarig", "kundtjänstchef", "kundtjänstmedarb", "mäklare", "nyckelkund", "offert", "områdeschef", "partneransvarig", "regionchef", "storkund", "sälj", "upphandl-"],
+   "marketing": ["=brand", "=cmo", "=pr", "=pr-", "=press", "=sem", "=seo", "annons", "community", "content", "copywriter", "digital kommunik", "evenemang", "event", "grafisk formgivare", "growth", "influencer", "informationschef", "informatör", "innehåll", "insamling", "kampanj", "kommunikat", "kundansvarig", "kundklagomål", "kundrelation", "kundupplevelse", "kundvård", "marknad", "mediachef", "opinion", "pr-konsult", "pressansvarig", "presschef", "pressekreterare", "produktchef", "produktägare", "public affairs", "redaktör", "reklam", "social media", "sociala medier", "sponsring", "tillväxt", "valstrateg", "varumärke", "webbansvarig", "webbchef", "webbkoordin"],
+   "hr": ["=chro", "=hr", "=hr-", "=lön", "arbetsgivar", "arbetsmiljö", "arbetsrätt", "bemanning", "employer brand", "friskvård", "headhunt", "hr business", "karriär", "kompetensförsörj", "kompetensutveckl", "ledarskaps", "löneadmin", "lönechef", "lönespecialist", "medarbetar", "onboarding", "organisationsutveckl", "personal", "rekryter", "talent", "utbildare", "utbildning"],
+   "finance": ["=cfo", "aktuarie", "avlöning", "bankchef", "bankman", "banktjänsteman", "bokfor", "bokslut", "budget", "controller", "ekonom", "fakturahantering", "fakturering", "finans", "fondförvalt", "förmögenhetsförvalt", "försäkring", "inkasso", "investor", "kapitalförvalt", "kassa", "kassör", "kontorschef", "kontroller", "kravin", "kravinn", "kredit", "löneadministratör", "löneansvarig", "löneassist", "lönekontor", "placering", "portföljförvalt", "redovisning", "reskontra", "revision", "revisor", "riskkapital", "skadehandläggare", "skadereglerare", "skadereglering", "skatt", "treasury"],
+   "operations": ["=coo", "=ehs", "=hse", "=qhse", "anläggningschef", "arbetschef", "arbetsledare", "bygg och anläggning", "byggchef", "byggledare", "byggprojekt", "dagbrott", "distribution", "driftansvarig", "driftchef", "driftschef", "driftsäkerhet", "entreprenad", "fabrik", "fastighet", "flottchef", "fordonschef", "forsorjningschef", "fraktspedit", "försörjningskedja", "förvaltare", "gruvchef", "hamnchef", "hamnsamordn", "hållbarhetschef", "inköp", "kvalitetsansvarig", "kvalitetschef", "kvalitetssäkr", "lager", "leveransansvarig", "leveranschef", "logistik", "materialplan", "miljöansvarig", "miljöchef", "operations", "operativ", "planeringschef", "platschef", "processingenjör", "processledare", "processutveck", "produktion", "projektansvarig", "projektchef", "projektledare", "projektsamordn", "reservdel", "servicechef", "serviceingenjör", "skiftledare", "spedition", "stenbrott", "supply chain", "terminalchef", "tillverk", "trafikchef", "trafikledare", "transportchef", "transportsamordn", "underhåll", "upphandl", "varuforsorj", "verksamhetsansvarig", "verkstad", "verkstadschef"],
+   "legal": ["=gc", "=legal", "advokat", "avtal", "bolagssekreterare", "compliance", "counsel", "dataskydd", "dataskyddsombud", "domare", "immaterial", "juridik", "juridisk", "jurist", "justitiekansler", "konkurrensrätt", "konkursförvalt", "kontraktsansvarig", "kronofogd", "lagstift", "lawyer", "medlare", "notarie", "ombudsman", "patent", "regelverk", "regulatory", "rättschef", "rättslig", "rättsombud", "rättsrådgiv", "rättssekreterare", "rättsvetare", "skiljedom", "skiljemann", "tvistlösning", "upphovsrätt", "åklagare"],
+   "top": ["=ceo", "=md", "=vd", "=vd,", "=vvd", "adm. direktör", "bolagsman", "country manager", "enskild näringsidkare", "firmatecknare", "founder", "företagsledare", "generaldirektör", "grundare", "innehavare", "kommunchef", "komplementär", "koncernchef", "koncernledning", "landschef", "managing", "regionchef", "stadsdirektör", "styrelsens ordförande", "styrelseordförande", "verkställande", "vice vd", "ägare"]
+  },
+  "levels": {
+   "top": ["VD", "Verkställande direktör", "Vice VD", "Koncernchef", "Grundare", "Medgrundare", "Ägare", "Delägare", "Egen företagare"],
+   "leader": ["Direktör", "Chef", "Försäljningschef", "Ekonomichef", "Personalchef", "Marknadschef", "Produktionschef", "Affärsområdeschef", "Avdelningschef", "Verksamhetschef", "IT-chef"],
+   "manager": ["Gruppchef", "Teamledare", "Enhetschef", "Avdelningschef", "Arbetsledare", "Projektledare", "Produktchef", "Platschef", "Teamchef", "Skiftledare", "Områdeschef"],
+   "specialist": ["Specialist", "Handläggare", "Ingenjör", "Konsult", "Rådgivare", "Utvecklare", "Säljare", "Assistent", "Koordinator", "Administratör", "Analytiker", "Ansvarig"]
+  },
+  "traps": [
+   "Styrelseledamot / Styrelsesuppleant / Ledamot: board member or deputy, printed on sites and in registers; does not run the daily work and names no department.",
+   "VD: managing director of a company; but 'vice VD' is deputy and 'VD' can also be the head of a subsidiary or small association.",
+   "Chef alone: any manager, from team to department; names no area. 'Enhetschef' (unit head) in public care is a team-level role, not a director.",
+   "Arbetsledare: foreman or team lead on the floor, not a manager.",
+   "Platschef: site or branch manager (construction, retail, plant), runs one place, not a company.",
+   "Verksamhetschef: head of a care, school or public operation; a department-level leader, not operations/COO in industry.",
+   "Förvaltare: property manager or trustee/administrator; not the same as finance 'kapitalförvaltare'.",
+   "Controller: finance business partner or accountant, not a staff supervisor.",
+   "Revisor: auditor, usually external; a board or notice role, not the finance team.",
+   "Ordförande: chair of a board, association or committee; often unpaid, not the managing director.",
+   "Ombud: legal or sales representative (agent); read the context. Kundansvarig is account manager, usually sales; in agencies it is project handling.",
+   "Bolagsman / Komplementär: partner in a partnership; owner-level, names no department."
+  ]
+ },
+ "no": {
+  "name": "Norwegian",
+  "words": {
+   "it": ["=bi", "=cio", "=cto", "=drift", "=ikt", "=it", "=it-", "=ux", "applikasjon", "backend", "brukergrensesnitt", "brukerstøtte", "dataanalytiker", "database", "dataingeniør", "datakonsulent", "datasenter", "datasjef", "dataspesialist", "datatekniker", "datateknikk", "devops", "digitalisering", "driftstekniker", "frontend", "fullstack", "helpdesk", "ikt-", "informasjonsdirektør", "infrastruktur", "integrasjon", "it-ansvarlig", "it-arkitekt", "it-konsulent", "it-leder", "it-rådgiver", "it-sjef", "it-support", "it-tekniker", "kunnskapsingeniør", "kunstig intelligens", "løsningsarkitekt", "maskinlæring", "nettutvikl", "nettverk", "programmerer", "programvare", "sjefstekniker", "skytjeneste", "systemadmin", "systemansvarlig", "systemarkitekt", "systemforvalt", "systemkonsulent", "systemspesialist", "systemtekniker", "systemutvikl", "søkemotor", "teknisk direktor", "teknologi", "telekom", "tester", "testleder", "virksomhetsarkitekt", "webutvikl"],
+   "security": ["=ciso", "=dpo", "=soc", "beredskap", "cyber", "etterlevelse", "gdpr", "hendelseshåndtering", "kontinuitet", "krisehåndtering", "kriseledelse", "kryptering", "penetrasjon", "personvern", "risiko", "sikkerhet", "sårbarhet", "tilgangsstyring"],
+   "sales": ["=bdr", "=cco", "=cro", "=kam", "=sdr", "account manager", "anbud", "bookingansvarlig", "business develop", "butikkleder", "butikkmedarbeider", "butikksjef", "customer success", "distriktssjef", "forhandler", "forretningsområde", "forretningsutvikl", "kanalsjef", "key account", "kommersiell", "kundeansvarlig", "kundebehandler", "kundebehandling", "kundekonsulent", "kunderådgiver", "kundesenter", "kundeservice", "kundesuksess", "megler", "møtebooker", "nøkkelkunde", "områdesjef", "partneransvarlig", "regionsjef", "salg", "selger", "tilbudsansvarlig", "tilbudsleder"],
+   "marketing": ["=cmo", "=pr", "=sem", "=seo", "=some", "annonse", "arrangement", "art director", "brand", "community", "content", "copywriter", "event", "forretningsutvikler", "growth", "influencer", "informasjonsrådgiver", "innhold", "innsamling", "kampanje", "kommunikasjon", "kundeopplevelse", "kunderelasjon", "marked", "merkevare", "nettfellesskap", "presseansvarlig", "pressesjef", "pressetalsperson", "produkteier", "produktsjef", "public affairs", "redaktør", "reklame", "some-", "sosiale medier", "sponsor", "tekstforfatter", "varemerke", "vekst"],
+   "hr": ["=chro", "=hr", "=hr-", "arbeidsgiver", "arbeidsmiljø", "bedriftshelse", "bemanning", "headhunt", "hms-", "hr business", "karriere", "kompetanseutvikl", "ledelsesutvikl", "lønn", "medarbeider", "onboarding", "opplæring", "organisasjonsutvikl", "people", "personal", "rekrutter", "talent", "utdanning"],
+   "finance": ["=cfo", "aktuar", "analytiker", "avgift", "bank", "bokføring", "budsjett", "controller", "faktura", "fakturering", "finans", "fondsforvalt", "formuesforvalt", "formuesrådgiver", "forsikring", "forvaltning", "inkasso", "investering", "investor", "kalkul", "kapitalforvalt", "kasse", "kontroller", "kreditor", "kreditt", "lønning", "porteføljeforvalt", "regnskap", "reskontro", "revisjon", "revisor", "risikokapital", "skadebehandler", "skatt", "treasury", "økonomi"],
+   "operations": ["=coo", "=ehs", "=hms", "=hse", "=qhse", "anlegg", "anskaffelse", "arbeidsleder", "byggeledelse", "byggeleder", "byggesjef", "byggherre", "bærekraft", "drift", "eiendom", "fabrikk", "flyttekoord", "flåte", "formann", "forsyningskjede", "forvalter", "fraktspedit", "gruvesjef", "havn", "industriingeniør", "innkjøp", "kjøretøysjef", "kvalitet", "lager", "leveranseleder", "leveransesjef", "logistikk", "miljørådgiver", "miljøsjef", "operasjonssjef", "operations", "operativ", "produksjon", "prosessingeniør", "prosessoperatør", "prosessutvikl", "prosjektansvarlig", "prosjektingeniør", "prosjektleder", "prosjektsjef", "rørledningssjef", "serviceleder", "servicesjef", "skiftleder", "spedisjon", "supply chain", "teknisk ansvarlig", "teknisk leder", "teknisk sjef", "trafikk", "transportleder", "transportsjef", "vedlikehold", "verkstedsjef", "virksomhetsleder"],
+   "legal": ["=gc", "=jus", "advokat", "bobestyrer", "compliance", "counsel", "dommer", "forliksråd", "immateriell", "juridisk", "jurist", "jury", "konkurs", "kontraktsansvarlig", "kontraktsforvalt", "kontraktsleder", "kontraktsrådgiver", "lawyer", "legal", "lovavdeling", "lovrådgiver", "megler-jus", "menneskerettighet", "namsmann", "notarius", "ombud", "patent", "personvern", "påtale", "regelverk", "regulatory", "rettsavdeling", "rettshjelp", "rettslig", "rettsmedisin", "rettssekretær", "selskapssekretær", "tvist", "varemerke"],
+   "top": ["=adm", "=ceo", "=dl", "=eier", "=md", "adm. dir", "adm.dir", "administrerende direktør", "ansvarlig deltaker", "bedriftsleder", "byraleder", "country manager", "daglig leder", "deleier", "eierleder", "enehaver", "enkeltpersonforetak", "entreprenor", "founder", "generaldirektør", "grunnlegger", "gründer", "innehaver", "komplementar", "konsernleder", "konsernsjef", "landssjef", "managing", "medeier", "næringsdrivende", "personlig eier", "president", "regionsjef", "selskapsleder", "styreformann", "styreleder", "styrets leder", "virksomhetsleder", "viseadministrerende"]
+  },
+  "levels": {
+   "top": ["Daglig leder", "Administrerende direktør", "Adm. direktør", "Konsernsjef", "Gründer", "Medgründer", "Eier", "Innehaver", "Viseadministrerende direktør"],
+   "leader": ["Direktør", "Salgsdirektør", "Økonomidirektør", "Personaldirektør", "Markedsdirektør", "Divisjonsdirektør", "Avdelingsdirektør", "Områdedirektør", "Leder for", "Sjef"],
+   "manager": ["Avdelingsleder", "Teamleder", "Gruppeleder", "Enhetsleder", "Prosjektleder", "Produktsjef", "Arbeidsleder", "Seksjonsleder", "Butikksjef", "Skiftleder", "Lagersjef"],
+   "specialist": ["Rådgiver", "Konsulent", "Spesialist", "Saksbehandler", "Ingeniør", "Utvikler", "Selger", "Analytiker", "Koordinator", "Medarbeider", "Fagansvarlig", "Førstekonsulent"]
+  },
+  "traps": [
+   "Styremedlem / Styrets leder / Varamedlem: board member, deputy or chair; printed on sites and in registers; does not run daily work. Only 'daglig leder' (and adm. direktør) runs the firm.",
+   "Daglig leder: day-to-day manager, the legal head of a small AS, equal to a managing director; also used for associations and shops.",
+   "Prokura / Signatur / Firmaets signatur: right to sign for the firm; the title names no department, often a senior leader or just a board pair.",
+   "Leder alone: any manager level, from team to company; names no area. Avdelingsleder is a department head, not a director.",
+   "Konsulent / Rådgiver: plain specialist or adviser; in public bodies it is the normal expert grade, not a senior consultant.",
+   "Formann: foreman on a site or union role, not a director; 'styreformann' is board chair.",
+   "Bas: team foreman or site supervisor in construction, not a boss of a department.",
+   "Controller: a finance specialist (budgets, reports, analysis), not a supervisor and usually not the finance leader.",
+   "Revisor: auditor, usually external; a notice role, not the finance team.",
+   "Førstekonsulent / Seniorrådgiver: senior specialist grade in public bodies, not a manager.",
+   "Partner: owner or co-owner of an advisory, law or consulting firm; it names no department.",
+   "Rådmann / Kommunedirektør: top administrator of a municipality, not a company executive."
+  ]
+ },
+ "da": {
+  "name": "Danish",
+  "words": {
+   "it": ["=bi", "=bi-", "=cio", "=cto", "=ikt", "=it", "=it-", "=pim", "=sky", "=ux", "applikation", "backend", "brugersupport", "cloud", "data engineer", "data scientist", "dataafdel", "dataanaly", "database", "databehandling", "datachef", "dataingeniør", "datakonsulent", "dataspecialist", "datateknik", "datavidenskab", "devops", "digitalisering", "driftstekniker", "frontend", "fullstack", "helpdesk", "ikt-", "infrastruktur", "integration", "it-ansvarlig", "it-arkitekt", "it-chef", "it-konsulent", "it-leder", "it-rådgiver", "it-support", "it-tekniker", "itchef", "kunstig intelligens", "løsningsarkitekt", "maskinlæring", "masterdata", "netværk", "programmør", "server", "software", "systemadmin", "systemansvarlig", "systemarkitekt", "systemforvalt", "systemkonsulent", "systemspecialist", "systemtekniker", "systemudvikl", "tech lead", "teknisk direktor", "teknisk support", "teknologi", "tester", "testleder", "udvikler", "web tech", "webudvikl"],
+   "security": ["=ciso", "=dpo", "=soc", "adgangsstyring", "beredskab", "cyber", "databeskyttelse", "dpo-", "gdpr", "hændelseshåndtering", "kontinuitet", "krisehåndtering", "krisestyring", "kryptering", "overholdelse", "penetration", "persondata", "risiko", "sikkerhed", "sårbarhed"],
+   "sales": ["=bdr", "=cco", "=cro", "=sdr", "account manager", "arrangør", "booker", "business develop", "butikschef", "butiksleder", "customer success", "distriktschef", "eventkoordinator", "eventorganisator", "forhandler", "forretningsområde", "forretningsudvikl", "handelsagent", "kanalchef", "key account", "kommerciel", "kundeansvarlig", "kundecenter", "kundechef", "kundekonsulent", "kunderådgiver", "kundeservice", "kundesucces", "kundesupport", "mægler", "nøglekunde", "områdechef", "partneransvarlig", "pre-sales", "presale", "regionschef", "repræsentant", "salg", "social selling", "sælger", "tilbudsansvarlig", "tilbudschef", "udbud", "underholdningschef"],
+   "marketing": ["=brand", "=cmo", "=event", "=pr", "=sem", "=seo", "=some", "annonce", "arrangement", "art director", "blog", "brandchef", "brandmanager", "community", "content", "copywriter", "growth", "indhold", "influencer", "informationsmedarbejder", "kampagne", "kommunikation", "kundeoplevelse", "kunderelation", "linkedin", "marked", "marketing", "motion design", "onlinefællesskab", "presseansvarlig", "pressechef", "pressemedarbejder", "produkt- og servicechef", "produktchef", "produktejer", "public affairs", "redaktør", "reklame", "social media", "sociale medier", "spindoktor", "sponsor", "storyteller", "storytelling", "tekstforfatter", "varemærke", "vækst"],
+   "hr": ["=chro", "=hr", "=hr-", "arbejdsgiver", "arbejdsmiljø", "bemanding", "employee experience", "employee success", "headhunt", "hr business", "hr-ansvarlig", "hr-chef", "hr-konsulent", "hr-medarbejder", "hr-partner", "instruktør", "karriere", "kompetenceudvikl", "kursusleder", "lederudvikl", "løn", "medarbejdertrivsel", "medarbejderudvikl", "onboarding", "organisationsudvikl", "people", "personale", "rekrutter", "sikkerhedsrepræsentant", "talent", "tillidsrepræsentant", "trainer", "uddannelse", "undervisningsansvarlig", "workforce"],
+   "finance": ["=cfo", "afgift", "aktuar", "bank", "bogføring", "bogholder", "budget", "controller", "debitor", "faktura", "fakturering", "finans", "formueforvalt", "forsikring", "forvaltning", "inkasso", "investering", "investor", "kalkul", "kapitalforvalt", "kassemedarbejder", "kassér", "kontroller", "kredit", "lønning", "regnskab", "revision", "revisor", "skadebehandler", "skat", "treasury", "økonomi"],
+   "operations": ["=coo", "=ehs", "=hse", "=proces", "=qhse", "anlægschef", "anlægsleder", "arbejdsleder", "byggeleder", "bæredygtighed", "distribution", "drift", "ejendom", "fabrik", "flåde", "formand", "forsyningskæde", "forvalter", "havn", "indkøb", "kvalitetsansvarlig", "kvalitetschef", "kvalitetsingeniør", "kvalitetsleder", "kvalitetssikring", "kvalitetsstyring", "køretøj", "lager", "levering", "logistik", "miljø", "operations", "operativ", "planlægger", "procesudvikl", "produktion", "projektansvarlig", "projektchef", "projektleder", "servicechef", "servicekoordinator", "serviceleder", "skiftleder", "spedition", "speditør", "supply chain", "teknisk ansvarlig", "teknisk chef", "teknisk leder", "trafik", "transport", "vedligehold", "virksomhedsleder", "værkfører", "værkstedschef", "værkstedsleder"],
+   "legal": ["=gc", "advokat", "anklager", "compliance", "counsel", "databeskyttelse", "dommer", "fogedret", "forligsmand", "forsvarer", "immateriel", "jura", "juridisk", "jurist", "jury", "konkurs", "kontrakt", "kurator", "lawyer", "legal", "lovrådgiver", "menneskerettighed", "notar", "ombud", "opmand", "patent", "regelsæt", "regulatory", "retlig", "retsassistent", "retshjælp", "retsmedicin", "retssekretær", "sagfører", "sagsbehandler-jur", "selskabssekretær", "tilsyn", "tvist", "voldgift"],
+   "top": ["=adm", "=ceo", "=direktør", "=ejer", "=md", "adm. dir", "adm.dir", "administrerende direktør", "bestyrelsesformand", "country manager", "daglig leder", "direktion", "enkeltmandsvirksomhed", "formand for bestyrelsen", "forretningsfører", "founder", "generaldirektør", "grundlægger", "indehaver", "komplementar", "koncernchef", "koncerndirektør", "landechef", "managing", "medejer", "president", "regionschef", "selvstændig erhvervsdrivende", "stifter", "viceadministrerende", "virksomhedsejer", "virksomhedsleder"]
+  },
+  "levels": {
+   "top": ["Administrerende direktør", "Adm. direktør", "CEO", "Koncernchef", "Direktør", "Stifter", "Grundlægger", "Ejer", "Indehaver", "Daglig leder"],
+   "leader": ["Direktør", "Salgsdirektør", "Økonomidirektør", "Personaledirektør", "Markedsdirektør", "Divisionsdirektør", "Afdelingschef", "Områdechef", "Vicedirektør", "Chef"],
+   "manager": ["Afdelingsleder", "Teamleder", "Gruppeleder", "Enhedsleder", "Projektleder", "Produktchef", "Arbejdsleder", "Butikschef", "Skiftleder", "Lagerchef", "Teamchef"],
+   "specialist": ["Specialist", "Konsulent", "Rådgiver", "Sagsbehandler", "Ingeniør", "Udvikler", "Sælger", "Analytiker", "Koordinator", "Medarbejder", "Fuldmægtig", "Assistent"]
+  },
+  "traps": [
+   "Bestyrelsesmedlem / Bestyrelsesformand / Suppleant: board member, chair or deputy; printed on sites and in registers; does not run the daily work. Only the direktør or adm. direktør runs the firm.",
+   "Direktør: in a small ApS usually the managing director (top); in a larger firm the head of one area. Read the words with it.",
+   "Direktion / Tegningsberettiget: right to sign for the firm or the executive board; names no department.",
+   "Chef alone: any manager from team to department; names no area. Afdelingsleder is a department head, not a director.",
+   "Konsulent / Rådgiver: plain specialist or adviser; in agencies and public bodies it is the normal grade, not a senior person.",
+   "Formand: board chair or union steward, or foreman on a site; not a director.",
+   "Fuldmægtig: junior or mid specialist in public bodies and law firms (advokatfuldmægtig is a trainee lawyer), not an executive.",
+   "Controller: a finance specialist (budgets, reports, analysis), not a supervisor and usually not the finance leader.",
+   "Revisor: auditor, usually external; a notice role, not the finance team.",
+   "Partner: owner or co-owner of a law, audit or consulting firm; or just a business partner; names no department.",
+   "Kommunaldirektør / Rektor / Borgmester: top roles in a municipality or a school, not company executives.",
+   "Mødebooker / Booker: books sales meetings, a junior sales support role, not a manager."
+  ]
+ },
+ "fi": {
+  "name": "Finnish",
+  "words": {
+   "it": ["=atk", "=cio", "=cto", "=ict", "=it", "=ux", "arkkitehti, ", "arkkitehtuur", "data-", "dataanaly", "datajohta", "devops", "digijohta", "digikehit", "digipaal", "digitalisaa", "hakkeri", "helpdesk", "jarjestelma", "koneoppi", "käytettävyys", "käyttöliittymä", "käyttötuki", "liiketoiminta-analy", "mikrotuki", "ohjelmakehit", "ohjelmisto", "ohjelmoi", "paakayttaj", "palvelupöytä", "pilvi", "ratkaisuarkkitehti", "sovellus", "sulautet", "tekninen tuki", "teknologia", "tekoäly", "testaaja", "tietoarkkitehti", "tietohall", "tietoinsin", "tietojenkäsit", "tietojohtaja", "tietojärjest", "tietokan", "tietokonekeskus", "tietoliik", "tietotek", "tietovarasto", "upotet", "verkkoasiantun", "verkkokehit", "verkkopaal", "verkkoprojekt", "verkkoteknik", "verkon ylläpi", "verkonkehit", "ylläpitäjä", "yritysarkkitehti"],
+   "security": ["=ciso", "=dpo", "=soc", "haavoittuvuus", "jatkuvuudenhallin", "kyberturva", "petos", "riskiasiantun", "riskienhallin", "riskipääll", "tietosuoja", "tietoturva", "turvallisuusasiantun", "turvallisuusjohtaja", "turvallisuuspääll", "vaatimustenmukai", "valmiuspääll", "varautumi"],
+   "sales": ["=bdr", "=cco", "=cro", "=sdr", "account manager", "aluepääll", "asiakasmenestys", "asiakasneuvoja", "asiakaspalvelu", "asiakaspääll", "asiakassuhde", "asiakasvastaava", "asiakkuus", "avainasiakas", "business develop", "huutokauppa", "jälleenmyy", "kanavapääll", "kaupallinen", "kauppapääll", "kauppias", "key account", "kiinteistönvälit", "kumppanuus", "liiketoiminnan kehit", "liiketoimintakehit", "maahantuo", "myyj", "myymäläpääll", "myyn", "promoottori", "sopimusneuvottel", "tarjouspääll", "uusasiakas", "viihde"],
+   "marketing": ["=cmo", "=pr", "=seo", "art director", "asiakaskokemus", "asiakassuhde", "brand", "copywriter", "digimarkkin", "growth", "hakukone", "julkisuus", "kampanja", "kasvu", "mainon", "mainos", "markkinatutk", "markkinoi", "mediasuunnit", "sisällöntuot", "sisältö", "somevastaava", "sosiaalisen median", "suhdetoim", "taiteellinen johtaja", "tapahtumakoord", "tapahtumapääll", "tiedotta", "tiedotus", "tuote- ja palvelupääll", "tuotemarkkin", "tuotemerkki", "tuotepääll", "verkkosisäl", "verkkoyhteisö", "viestin", "yhteisöpääll"],
+   "hr": ["=chro", "=hr", "=hrbp", "=ura", "henkilost", "koulutusasiantun", "koulutuspääll", "koulutussuunnit", "koutsi", "organisaatiokehit", "osaamisen kehit", "osaamiskehit", "palkan", "palkka", "perehdytys", "rekry", "suorahak", "talent", "tyohonot", "työhyvinvoin", "työnantajabrändi", "työsuhde", "työsuojelu", "työterveys", "valmennus"],
+   "finance": ["=cfo", "aktuaari", "bisnesenkeli", "budjet", "controller", "kirjanpi", "kontrolleri", "korvaus", "laskenta", "laskutus", "luotto", "pankki", "perintä", "rahastonhoit", "rahoitus", "reskontra", "sijoittaja", "sijoitus", "sisainen tarkast", "talous", "tilinpito", "tilinpäätös", "tilintark", "tilitoimisto", "vahinko", "vakuutus", "varainhoit", "veroasiantun", "verosuunnit"],
+   "operations": ["=coo", "=ehs", "=hse", "=osto", "=qhse", "ajojärjest", "hallintojohtaja", "hallintopääll", "hankepääll", "hankin", "huolto", "jatkuva parant", "kaivos", "kiinteistönhoit", "kiinteistöpääll", "konemestari", "korjaamopääll", "kuljetus", "kunnossap", "käyttöpääll", "laadu", "laatu", "laitospääll", "lentoasema", "logistii", "louhos", "operatiivi", "ostaja", "ostopaal", "ostot", "projektijohtaja", "prosessiasiantun", "prosessinkehit", "rakennusjohtaja", "rakennusmestari", "rakennuspääll", "satama", "tehdas", "tehtaan", "tekninen johtaja", "teollisuusinsin", "toimintojohtaja", "toimitusketju", "tuotan", "työmaa", "työnjohtaja", "valmistus", "varasto", "vuoropääll", "ympäristöpääll"],
+   "legal": ["=gc", "asianaj", "immateriaali", "juridi", "juris", "lakias", "lakimie", "lupa-asiat", "lupapääll", "notaari", "oikeudelli", "oikeudenkäy", "oikeus", "patentti", "pesänhoit", "sopimusasiantun", "sopimuspääll", "sovittelija", "sääntely", "tavaramerk", "tietosuoj", "ulosotto", "varatuomari", "yhtiösihteeri"],
+   "top": ["=ceo", "=md", "=tj", "ammatinharjoittaja", "country manager", "founder", "hallituksen puheenjohtaja", "konsernijohtaja", "liiketoimintajohta", "maajohtaja", "omistaj", "osakas", "perustaj", "president", "pääjohtaja", "päävastuullinen", "toiminnanjohtaja", "toimitusjohta", "yhtiökumppani", "yhtiömies", "yrittaj", "yritysjohtaja"]
+  },
+  "levels": {
+   "top": ["Toimitusjohtaja", "Konsernijohtaja", "Pääjohtaja", "Yrittäjä", "Perustaja", "Omistaja", "Yksityisyrittäjä", "Varatoimitusjohtaja"],
+   "leader": ["Johtaja", "Myyntijohtaja", "Talousjohtaja", "Henkilöstöjohtaja", "Tuotantojohtaja", "Markkinointijohtaja", "Toimialajohtaja", "Aluejohtaja", "Johtoryhmän jäsen", "Osastonjohtaja"],
+   "manager": ["Päällikkö", "Myyntipäällikkö", "Tiimipäällikkö", "Tiiminvetäjä", "Esimies", "Ryhmäpäällikkö", "Projektipäällikkö", "Aluepäällikkö", "Yksikön päällikkö", "Tuotepäällikkö"],
+   "specialist": ["Asiantuntija", "Erityisasiantuntija", "Suunnittelija", "Kehittäjä", "Konsultti", "Myyjä", "Sihteeri", "Assistentti", "Koordinaattori", "Asiakasneuvoja", "Tutkija"]
+  },
+  "traps": [
+   "Jäsen / Varajäsen / Valtuutettu / Edustajiston jäsen: member or deputy of a board, council or parish body; printed on websites, runs nothing and names no department.",
+   "Hallituksen jäsen: board member; an owner or outside person, not daily management. Only toimitusjohtaja runs the company.",
+   "Työnjohtaja / Työnjohto / Vastaava työnjohtaja: site foreman or shift supervisor, not a director.",
+   "Toiminnanjohtaja: executive head of an association or foundation, like a managing director, not an operations manager.",
+   "Johtaja alone: bare director; can be department head or just a senior expert title. Check the words after the comma.",
+   "Isännöitsijä: property or housing company manager, not a head of operations in a normal firm.",
+   "Tilintarkastaja: statutory auditor, usually external; a legal-notice role, not the finance team.",
+   "Varatuomari: lawyer title (LL.M. with court training); can be held by people who work as company directors.",
+   "Controller / Kontrolleri: a finance specialist (budgets, reports, analysis), not a supervisor and usually not the finance leader.",
+   "Päällikkö: manager at any level; read the area word before it. Toimistopäällikkö is an office manager, not a department head.",
+   "Tuottaja: producer in media and agencies (project lead), not a plant role. Tekninen johtaja can be a CTO or a technical (building or plant) head.",
+   "Asiakkuuspäällikkö / Asiakaspäällikkö: key account manager, usually sales; in agencies it is project handling."
+  ]
+ },
+ "is": {
+  "name": "Icelandic",
+  "words": {
+   "it": ["=app", "=cio", "=cto", "=it", "=ut", "devops", "fjarskipt", "forritar", "forritun", "gagnagreining", "gagnagrunn", "gagnastj", "gagnaverk", "gagnavísind", "gagnavöruhús", "gervigreind", "hakkara", "hakkari", "hugbúnað", "hönnuður greind", "kerfisfræð", "kerfisgreining", "kerfishönnu", "kerfisstjór", "netkerfi", "netstjór", "netöryggi-it", "netþjón", "notendaþjónust", "pjonastj", "prófari", "prófun", "sjálfvirkni", "skýjalaus", "snjallforrit", "taekni", "tæknistjór", "tækniþjónust", "tölvu", "upplýsinga- og", "upplýsingakerfi", "upplýsingatækn", "vefforrit", "vefhönnu", "vefstjór", "vefsíð", "vefverk", "vefþróun", "þjonastj", "þróunarstjór"],
+   "security": ["=ciso", "=dpo", "=soc", "almannavarn", "aðgangsstýr", "dulkóðun", "gdpr", "persónuvernd", "reglufylgni", "regluvarsl", "regluvörð", "samfella", "skaðsemi", "veikleik", "viðbragð", "áhætt", "öryggi"],
+   "sales": ["=bdr", "=sala", "=sdr", "account manager", "customer success", "dreifing", "endursel", "fasteignasal", "fulltrúi viðskiptavina", "hugverkaráðgjaf", "kaupmaður", "key account", "miðlari", "miðlun", "samningamaður", "samstarfsaðil", "seljandi", "skemmtana", "svæðisstjór", "sölu- og", "söludeild", "sölufulltrú", "sölufólk", "sölumaður", "söluráðgjaf", "sölust", "tilboð", "umboðs", "uppboð", "verslun", "viðsemjand", "viðskiptafulltrú", "viðskiptaráðgjaf", "viðskiptastjór", "viðskiptatengsl", "viðskiptaþróun", "útboð", "þjónustufull", "þjónusturáðgjaf", "þjónustustjór", "þjónustuver"],
+   "marketing": ["=cmo", "=pr", "=sem", "=seo", "almannatengsl", "auglýs", "brand", "community", "content", "efnishöfund", "efnisstjór", "fjölmiðl", "fréttafulltrú", "herferð", "kynning", "markaðs", "samfélagsmiðl", "samfélagsstjór", "samskipt", "skipuleggjandi", "stefnumótun", "styrktar", "tengslastjór", "textahöfund", "upplifun", "upplýsingafulltrú", "vefmiðl", "viðburð", "vörumerk", "vörustjór", "vöruþróun", "vöxtur", "ímynd"],
+   "hr": ["=chro", "=hr", "fræðslu", "heilsu", "hæfni", "launa", "mannauð", "náms- og starfsráð", "onboarding", "people", "ráðgjafi ráðn", "ráðning", "skipulagsheild", "starfsmann", "starfsráðgjaf", "starfsánægj", "starfsþróun", "stjórnendaþjálf", "talent", "vinnuumhverfi", "vinnuvernd", "þjálfari", "þjálfun"],
+   "finance": ["=cfo", "=lán", "bankamaður", "bankastjór", "banki", "bókari", "bókhald", "controller", "efnahag", "eignastýr", "endurskoð", "fjárfest", "fjárhag", "fjármál", "fjármögnun", "fjárvörslu", "gjaldkeri", "greiningar", "greiðslu", "hagfræð", "innheimta", "innheimtu", "investor", "kostnaðar", "launafull", "lánastjór", "lífeyris", "reikninga", "reikningshald", "reikningsskil", "rekstrarstjór-fjár", "sjóði", "sjóðstjór", "skatt", "tjónamat", "tjónaskoð", "treasury", "tryggingar", "tryggingastærðfræð", "uppgjör", "verðbréf", "vátrygg", "áhættustjór", "áætlana", "áætlun", "útlán"],
+   "operations": ["=coo", "=ehs", "=hse", "=qhse", "aðfangakeðj", "aðfangastjór", "aðföng", "birgða", "byggingar", "dreifingarstjór", "fasteigna", "ferlastjór", "ferli", "flota", "flugvallar", "flugvöll", "flutninga", "framleiðsl", "grjótnám", "gæða", "hafnar", "húsvörður", "innkaup", "járnbraut", "lager", "rekstrar", "rekstur", "samhæfingarstjór", "samræmingar", "starfsstöð", "stöðvarstjór", "svæðisstjór-rek", "tæknistjór", "umbætur", "umhverfis", "umsjónarmaður", "vaktstjór", "verkefnastjór", "verkefnisstjór", "verkfræðing", "verksmiðj", "verkstæð", "vinnslu", "viðhald", "vélstjór", "vélvirki", "vöruhús", "vörustjórn", "útibússtjór"],
+   "legal": ["=gc", "compliance", "dómara", "dómari", "dómritari", "einkaleyfi", "fyrirtækjaritari", "gerðardóm", "gjaldþrot", "hugverk", "kviðdóm", "lögfræð", "lögmanns", "lögmaður", "lögmenn", "lögreglu", "lögskýr", "mannréttind", "notarius", "persónuverndarfulltrúi", "reglufylgni", "regluvörð", "ritari stjórnar", "réttar", "saksókn", "samninga", "skiptastjór", "skjalavörð", "stjórnarritari", "sáttamaður", "sáttasemj", "sýslumaður", "umboðsmaður", "vörumerkja"],
+   "top": ["=ceo", "=md", "atvinnurekandi", "country manager", "eigandi", "eigendur", "einyrki", "firmað", "formaður stjórnar", "forseti", "forstjór", "founder", "framkvæmdastjór", "framkvæmdastýra", "landsstjór", "managing", "meðstjórnandi", "prókúru", "rekstraraðili", "sjálfstætt starfandi", "stjórnarformaður", "stjórnarkona", "stjórnarmaður", "stofnandi", "stofnendur", "ábyrgðarmaður"]
+  },
+  "levels": {
+   "top": ["Forstjóri", "Framkvæmdastjóri", "Framkvæmdastýra", "Stofnandi", "Eigandi", "Meðeigandi", "Varaforstjóri", "Einyrki"],
+   "leader": ["Sviðsstjóri", "Forstöðumaður", "Deildarstjóri", "Fjármálastjóri", "Markaðsstjóri", "Sölustjóri", "Rekstrarstjóri", "Mannauðsstjóri", "Framkvæmdastjóri sviðs", "Skrifstofustjóri"],
+   "manager": ["Teymisstjóri", "Verkefnastjóri", "Hópstjóri", "Verkstjóri", "Vaktstjóri", "Vörustjóri", "Umsjónarmaður", "Svæðisstjóri", "Verslunarstjóri", "Útibússtjóri"],
+   "specialist": ["Sérfræðingur", "Ráðgjafi", "Fulltrúi", "Starfsmaður", "Verkfræðingur", "Forritari", "Sölumaður", "Aðstoðarmaður", "Ritari", "Þjónustufulltrúi", "Hönnuður"]
+  },
+  "traps": [
+   "Stjórnarmaður / Stjórnarformaður / Varamaður í stjórn: board member, chair or deputy; printed on sites and in registers; the board does not run daily work. Only forstjóri or framkvæmdastjóri does.",
+   "Framkvæmdastjóri: managing director of a small company, but in a big company it is the head of a division (framkvæmdastjóri sviðs); read the words after it.",
+   "Forstöðumaður: head of an institution or a department (like a director); in a public body it is a mid-level head, not a company leader.",
+   "Prókúruhafi: holder of power of attorney, can sign for the firm; the title names no department and is often a senior leader or a spouse.",
+   "Sviðsstjóri: head of a division or department; in municipalities this is a top administrative role.",
+   "Fulltrúi: plain officer or representative (e.g. þjónustufulltrúi, sölufulltrúi); a specialist grade, not a leader.",
+   "Umsjónarmaður: supervisor or caretaker; can be a site caretaker, not a manager of people.",
+   "Verkstjóri: foreman on a site or shift, not a director. Verkefnastjóri is a project manager, not a line manager.",
+   "Sérfræðingur: specialist; the area word follows it (sérfræðingur í ...).",
+   "Endurskoðandi: auditor, usually external, a notice role, not the finance team. Gjaldkeri can be a club treasurer.",
+   "Sýslumaður / Borgarstjóri / Sveitarstjóri / Rektor: heads of public bodies, not company executives.",
+   "Ráðgjafi: adviser or consultant; names no area alone. Starfsmaður means just employee."
+  ]
+ },
+ "et": {
+  "name": "Estonian",
+  "words": {
+   "it": ["=cio", "=cto", "=ikt", "=it", "andmeaita", "andmeanalüütik", "andmebaas", "andmehaldus", "andmeinsener", "andmekeskuse", "andmekogu", "andmeteadlane", "andmeteadus", "arendaja", "arvutiteadl", "devops", "digitaliseerimine", "eetiline häkker", "ettevõttearhitekt", "haavatavuse", "iktrr", "infojuht", "infosüsteem", "infotehnoloog", "intelligentsete süsteemide", "it-arhitekt", "it-juht", "it-spetsialist", "kasutajaliide", "kasutajatoe", "kasutajatugi", "pilve", "programmeerija", "serveri", "süsteemiadministraator", "süsteemiarhitekt", "süsteemide projekteerija", "süsteemide väljatöötaja", "süsteemihaldur", "tarkvara", "teadmus", "tehisintellekt", "tehnikadirekt", "tehnikajuht", "tehnoloogia", "tugispetsialist", "veebi", "võrguadministraator", "võrguhooldus", "võrguinsener", "võrgusisu", "võrgutehnik"],
+   "security": ["=ciso", "andmekaitse", "haavatavuse", "hädaolukord", "infoturbe", "infoturve", "isikuandmete", "julgeolek", "jätkuvus", "katkestuste", "kriisi", "küber", "pääste", "riskijuht", "turvaanalüütik", "turvajuht", "turvalisus", "turvameeskond", "turvaspetsialist", "turvaülem", "tööohutus", "valvur", "varjatud"],
+   "sales": ["=sdr", "arendusjuht", "esindaja", "intellektuaalomandi", "kaubandusjuht", "kaupmees", "kliendi", "klient", "konto haldur", "kontohaldur", "läbirääkija", "läbirääkimiste", "müügi", "müüja", "müük", "oksjoni", "promootor", "taastuvenergia", "äriarendus", "ümberkolimise"],
+   "marketing": ["=pr", "=pr-", "=seo", "arendusspetsialist", "avalike suhete", "brändi", "disainer", "e-kaubandus", "graafiline", "internetikogukond", "kampaania", "kaubamärgi", "kliendikogemuse", "kliendirahulolu", "kommunikatsioon", "kujundaja", "kultuuridevahelise", "meedia", "pressiesindaja", "pressiesindus", "reklaam", "sisuhaldur", "sisuloo", "sponsor", "suhtekorraldus", "suhtlusvõrgustik", "sündmus", "teenuste ja toodete", "tekstikirjutaja", "toimetaja", "tootejuht", "turundaja", "turundus", "valimis", "veebipood"],
+   "hr": ["=hr", "=hr-", "arengujuht", "inimeste", "inimressurss", "karjääri", "koolitaja", "koolitus", "palga", "personali", "talendi", "tööjõu", "töökeskkonna", "tööohutus", "töötajate", "töövahendaja", "tööõigus", "värbaja", "värbamine", "värbamis"],
+   "finance": ["=cfo", "aastaaruanne", "audiitor", "audit", "eelarve", "finants", "investeeringu", "investor", "kalkulaator", "kindlustus", "kontroller", "kulu", "laenu", "majandus", "maksu", "palgaarvestaja", "panga", "pearaamat", "raamatupid", "rahandus", "rahastamise", "riskijuht", "riskikapitalist", "treasury", "usaldusfondi", "varahaldur", "võlgnik"],
+   "operations": ["=coo", "autojuht", "dispetšer", "ehitusjuht", "ehitusjärelevalve", "haldusjuht", "hankejuht", "hankespetsialist", "hankija", "hoolduse", "insener", "kaevanduse", "karjääri juhataja", "kinnisvarahaldur", "kolimiskorraldaja", "koordinaator", "kvaliteedi", "käitusjuht", "ladu", "laoarvestaja", "laojuht", "laotööline", "lennujaama", "liikluse", "logistika", "mehaanik", "monteerija", "montöör", "objektijuht", "operatsiooni", "ostuagent", "ostujuht", "planeerija", "projekteerija", "projekteerimis", "projektijuht", "sadama", "taastuvenergia", "tarneahel", "teenindusjuht", "tegevdirekt", "tegevusjuht", "tehase", "tehnik", "tehniline juht", "tehnoloog", "tootmis", "transpordijuht", "töödejuhataja", "töödejuht", "tööjuhataja", "tööstuskooste", "vahetuse", "varustaja", "veokorraldaja"],
+   "legal": ["advokaat", "andmekaitse", "compliance", "juriidi", "jurist", "kohtu", "lepingu", "notar", "nõunik", "patendi", "vahendaja", "vandetõlk", "vastavus", "õigus"],
+   "top": ["=ceo", "=fie", "=md", "asutaja", "eestseisus", "ettevõtja", "juhatuse", "nõukogu", "omanik", "osanik", "osaühingu", "peadirektor", "president", "tegevdirektor", "tegevjuhi", "tegevjuht", "ärijuht", "üldjuht"]
+  },
+  "levels": {
+   "top": ["Juhatuse liige", "Juhatuse esimees", "Tegevjuht", "Tegevdirektor", "Omanik", "Asutaja", "Kaasasutaja", "Üldjuht"],
+   "leader": ["Direktor", "Osakonnajuht", "Osakonna juhataja", "Valdkonnajuht", "Äriüksuse juht", "Peadirektor", "Divisjonijuht", "Tootmisjuht", "Müügijuht"],
+   "manager": ["Meeskonnajuht", "Projektijuht", "Töödejuht", "Vahetuse juht", "Grupijuht", "Meister", "Objektijuht", "Üksuse juht", "Asejuht", "Tiimijuht"],
+   "specialist": ["Spetsialist", "Peaspetsialist", "Vanemspetsialist", "Konsultant", "Nõunik", "Insener", "Assistent", "Töötaja", "Analüütik", "Arendaja"]
+  },
+  "traps": [
+   "Juhatuse liige: member of the management board (juhatus), usually a top executive; very common in the register of small OÜ firms where the owner is the only board member.",
+   "Nõukogu liige: supervisory council member, not daily management. Nõukogu esimees chairs the supervisory board.",
+   "Juht / juhataja: leader or head; the word alone names no level. 'Osakonnajuht' is department head, 'töödejuht' is site foreman, not a director.",
+   "Direktor: can be CEO in a small firm, or a school director (kooli direktor) or department director.",
+   "Nõunik: adviser; in public bodies senior official, in firms often a specialist. Not a leader.",
+   "Töödejuht: site or works foreman. Meister: foreman or master craftsman, not a senior leader.",
+   "Projektijuht: project manager (often a specialist role), not a department head. 'Elektritööde projektijuht' is a technical project lead.",
+   "Peaspetsialist / vanemspetsialist: senior specialist, not a chief of a department. Prokurist: can sign for the company, names no area.",
+   "Peaarst / pearaamatupidaja: 'pea-' means chief; pearaamatupidaja is the chief accountant (finance lead of a small firm)."
+  ]
+ },
+ "lv": {
+  "name": "Latvian",
+  "words": {
+   "it": ["=cio", "=cto", "=ikt", "=it", "atbalsta speciālist", "datorlingvistik", "datorsistēm", "datortīkl", "datorzinātnieks", "datu", "devops", "digitaliz", "godprātīgs hakeris", "iegulto sistēmu", "informacij", "it speciālist", "it vadītāj", "izstrādātāj", "kiber", "lietojumprogramm", "lietotāja saskarn", "lietotāju atbalst", "mākoņ", "mākslīgais intelekts", "programmatūr", "programmu", "programmētāj", "sistēmu administrator", "sistēmu analītiķ", "sistēmu ievainojamīb", "tehniska atbalst", "tehnologij", "testētāj", "tīkla administrator", "tīkla tehniķ", "tīklu", "tīmekļa izstrād", "tīmekļa satura", "uzņēmuma arhitekt", "vulnerab", "zināšanu inženier", "ētiskais hakeris"],
+   "security": ["=ciso", "aizsardzības", "atbilstības", "civilā aizsardzīb", "darba aizsardzīb", "datu aizsardzīb", "drošība", "informācijas drošīb", "kiberdrošīb", "krīzes", "personas datu", "riska analītiķ", "riska vadīb", "risku", "ugunsdrošīb", "ētiskais hakeris"],
+   "sales": ["=sdr", "atjaunojamo energo", "autortiesību aģent", "biznesa attīstīb", "eksport", "izsoles", "kases", "klientu", "komerc", "konsultants pārdoš", "konta pārvaldnie", "pasākumu organizat", "pasūtījumu", "preču un pakalpojumu", "produktu un pakalpojumu", "pārcelšanās", "pārdevēj", "pārdošan", "pārstāvis", "tiešsaistes kopien", "tirdzniecīb", "tirgotāj", "tūrisma produktu", "uzņēmuma attīstīb", "uzņēmējdarbības attīstīb"],
+   "marketing": ["=pr", "=seo", "e-komerc", "grafisk", "interneta veikal", "kampaņ", "komunikācij", "kopirait", "līdzekļu piesaist", "mediju", "mārketing", "pasākum", "politiskais konsultants", "preses", "produktu vadītāj", "redaktor", "reklām", "sabiedrisko attiecīb", "satura", "sponsor", "teksta autor", "tiešsaistes kopienas", "tirdzniecibas veicin", "tirgved", "zīmol"],
+   "hr": ["=hr", "algu", "atlase", "cilvēkresurs", "darba aizsardzīb", "darba devēj", "darba samaksa", "darba tiesīb", "darbinieku", "darbā iekārtošan", "karjer", "mācīb", "personāl", "rekrutē", "talant"],
+   "finance": ["=cfo", "aktīvu pārvaldīb", "apdrošināšan", "audit", "bankas", "banku", "budžet", "debitor", "ekonomik", "ekonomist", "finanš", "gada pārskat", "grāmatved", "grāmatvež", "investor", "investīcij", "izmaksu", "kalkulat", "kases", "kontrolier", "kreditor", "maksājumu", "naudas", "nodokļ", "revident", "riska kapitāl", "trasta"],
+   "operations": ["=coo", "autovadītāj", "būvdarbu", "būvvadītāj", "darbu vadītāj", "darbības", "dispečer", "iepircēj", "iepirk", "izpilddirekt", "izpildītājs", "koordinators", "kuģu", "kvalitāt", "loģistik", "maiņas", "montāžu uzraug", "noliktav", "objekta", "operatora", "operācij", "ostas", "piegad", "plānotāj", "projekta vadītāj", "projektu koordinator", "projektu vadītāj", "razos", "ražotnes", "rūpnīc", "sagad", "tehniskā", "uzturēšan", "vilcienu"],
+   "legal": ["advokāt", "atbilstīb", "compliance", "datu aizsardz", "jurid", "juriskons", "jurist", "līgum", "mediators", "notār", "ombuds", "patent", "starpnieks", "tiesas", "tiesvedīb", "tiesīb", "vidutāj", "zvērināt"],
+   "top": ["=ceo", "=direktors", "=md", "dibinātāj", "izpilddirektor", "komandītsabiedrības", "komersanta", "padomes loceklis", "padomes priekšsēdētāj", "prezident", "prokūra", "prokūrist", "uzņēmuma priekšnieks", "uzņēmuma pārvaldnieks", "uzņēmuma vadītāj", "uzņēmējs", "vadošais partner", "valdes", "zvērināts", "ģenerāldirektor", "īpašnie"]
+  },
+  "levels": {
+   "top": ["Valdes priekšsēdētājs", "Valdes priekšsēdētāja", "Valdes loceklis", "Valdes locekle", "Izpilddirektors", "Izpilddirektore", "Īpašnieks", "Īpašniece", "Dibinātājs", "Dibinātāja", "Ģenerāldirektors"],
+   "leader": ["Direktors", "Direktore", "Departamenta direktors", "Nodaļas vadītājs", "Nodaļas vadītāja", "Daļas vadītājs", "Komercdirektors", "Komercdirektore", "Pārdošanas direktors", "Head of"],
+   "manager": ["Grupas vadītājs", "Grupas vadītāja", "Komandas vadītājs", "Projekta vadītājs", "Projekta vadītāja", "Projektu vadītājs", "Projektu vadītāja", "Maiņas vadītājs", "Meistars", "Pārdošanas grupas vadītāja"],
+   "specialist": ["Speciālists", "Speciāliste", "Vecākais speciālists", "Konsultants", "Konsultante", "Inženieris", "Inženiere", "Asistents", "Asistente", "Administrators", "Administratore"]
+  },
+  "traps": [
+   "Valdes loceklis / valdes locekle: management board member (valde), usually a top executive; in small SIA firms the owner is often the only board member. Latvian titles have gender endings (-s male, -a/-e female).",
+   "Padomes loceklis: supervisory council member, not daily management.",
+   "Vadītājs / vadītāja: leader or head; the word alone names no level. 'Pārdošanas grupas vadītāja' is a team lead, 'projektu vadītājs' a project manager, not a director.",
+   "Direktors: can be CEO in a small firm or a department director; 'komercdirektors' is commercial director (sales and marketing leader).",
+   "Pārvaldnieks: manager or administrator, can mean property manager or a business owner; not always a leader of people.",
+   "Prokūrists: holds commercial power of attorney (prokūra); senior but names no area.",
+   "Biroja administrators: office administrator, not a leader. 'Administrators' is an admin role in most cases.",
+   "Datu aizsardzības speciālists: data protection officer; legal or compliance, not IT security lead.",
+   "Meistars: foreman or master craftsman, not a senior leader. 'Dalībnieks' means participant, or company member/shareholder in registers."
+  ]
+ },
+ "lt": {
+  "name": "Lithuanian",
+  "words": {
+   "it": ["=cio", "=cto", "=irt", "=it", "architekt", "debesų", "devops", "dirbtinio intelekto", "dirbtinis intelekt", "duomen", "informacijos", "informacinių sistemų", "informacinių technologijų", "interneto svetainių", "it specialist", "it vadov", "kompiuterinis įsibrovėlis", "kompiuterinių", "mašininio mokymosi", "pagalbos specialist", "pažangiųjų sistemų", "programinės įrangos", "programuotoj", "programų kūrėj", "sistemų administrator", "skaitmenin", "svetainių kūrėj", "tinkl", "vartotojų pagalb", "verslo analiz", "žaidimų kūrėj"],
+   "security": ["=ciso", "asmens duomenų", "civilinė sauga", "darbo saugos", "duomenų apsaug", "informacijos saugum", "kibernetin", "krizių", "rizikos", "saugos specialist", "saugos vadov", "saugumo", "veiklos tęstinum"],
+   "sales": ["=sdr", "atsinaujin", "atstov", "bankininkystės produktų", "derybinink", "didmen", "eksport", "intelektinės nuosavybės", "kelionių", "klient", "komercij", "kredito produktų", "mažmen", "pardavim", "pardavėj", "pramogų", "prekyb", "renginių", "sąskaitų vadybinink", "turizmo", "tvariosios energijos", "verslo plėtr"],
+   "marketing": ["=pr", "=seo", "atstovas spaud", "atstove spaud", "dizaineris", "el. komercij", "grafik", "internetinės parduotuv", "kampanij", "klientų aptarnavimo vadov", "komunikac", "kopirait", "prekės ženkl", "produkto vadov", "produkto vadybinink", "produkto ženklo", "produktų ir paslaugų", "redaktor", "reklam", "renginių", "rinkimų", "rinkodar", "rinkos plėtros", "rysiams su visuom", "ryšių su klientais", "santykių su klientais", "socialinių tinklų", "spaudos", "tekstų autor", "turinio", "verslo plėtros", "viešiesiems ryšiams", "viešųjų ryšių", "visuomeninės informacijos", "žiniasklaid"],
+   "hr": ["=hr", "atlygin", "atrank", "darbo santykių", "darbo saug", "darbo teis", "darbo užmokesč", "darbuotoj", "išmokų vadov", "kadr", "karjer", "mokym", "organizacijos vystymo", "personal", "profesinio orientavimo", "talent", "tobulėjimo konsultant", "ugdantysis", "ugdymo konsultant", "verbav", "įdarbinim", "žmogiškųjų išteklių"],
+   "finance": ["=cfo", "apskait", "bank", "biudžet", "buhalter", "debitor", "draudim", "ekonomik", "ekonomist", "finans", "investicij", "investitor", "investuotoj", "izdinink", "izdo", "kalkuliacij", "kasinink", "kontroler", "kreditor", "metinė ataskait", "mokesč", "pinigų", "rizikos kapital", "rizikos valdymo", "sąnaud", "turto valdym", "verslo angel", "vidaus audit"],
+   "operations": ["=coo", "atsargų", "darbų vadov", "dispečer", "eksploatacij", "gamyb", "gamyklos", "inžinier", "kokybės specialist", "kokybės užtikrinim", "kokybės vadov", "krovinių", "logistik", "objekto", "operacij", "pamainos", "pastatų", "pirkim", "planuotoj", "pramonės inžineri", "prekių atsarg", "priežiūros specialist", "priežiūros vadov", "projekto vadov", "projektų vadov", "sandėli", "statybos vadov", "techninis", "techninė", "tiekim", "transporto vadov", "uosto", "vairuotoj", "veiklos"],
+   "legal": ["advokat", "atitikt", "compliance", "duomenu apsaug", "juriskonsult", "notar", "patent", "prisiekusių", "sutarči", "taikintoj", "tarpinink", "teisin", "teism", "teisė", "žmogaus teisių"],
+   "top": ["=ceo", "=md", "akcininkas", "bendrovės vadov", "direktorius", "direktorė", "generalinis direktor", "imones vadov", "prezident", "savinink", "stebėtojų tarybos", "valdybos", "verslininkas", "vykdantysis", "įkūrėj"]
+  },
+  "levels": {
+   "top": ["Generalinis direktorius", "Generalinė direktorė", "Direktorius", "Direktorė", "Savininkas", "Savininkė", "Įkūrėjas", "Įkūrėja", "Valdybos pirmininkas", "Vykdantysis vadovas"],
+   "leader": ["Skyriaus vadovas", "Skyriaus vadovė", "Departamento vadovas", "Komercijos direktorius", "Pardavimų direktorius", "Pardavimų vadovas", "Pardavimų vadovė", "Direktoriaus pavaduotojas", "Direktoriaus pavaduotoja", "Head of", "Padalinio vadovas"],
+   "manager": ["Projektų vadovas", "Projektų vadovė", "Komandos vadovas", "Grupės vadovas", "Pamainos vadovas", "Meistras"],
+   "specialist": ["Specialistas", "Specialistė", "Vyresnysis specialistas", "Konsultantas", "Konsultantė", "Inžinierius", "Inžinierė", "Asistentas", "Asistentė", "Administratorius", "Treneris", "Vadybininkas", "Vadybininkė", "Pardavimų vadybininkas", "Pardavimų vadybininkė"]
+  },
+  "traps": [
+   "Vadybininkas / vadybininkė: sounds like 'manager' but usually a specialist or account handler (pardavimų vadybininkas = sales representative), not a leader of people.",
+   "Vadovas / vadovė: leader or head, also 'supervisor' or 'guide'; the word alone names no level. 'Vykdantysis vadovas' is the executive head (CEO).",
+   "Direktorius: can be the top person of a small firm (UAB) or a department director; 'direktoriaus pavaduotojas' is deputy director.",
+   "Valdybos narys: management board member, top; 'stebėtojų tarybos narys' is supervisory board, not daily management.",
+   "Projektų vadovas: project manager, often a specialist role, not a department head.",
+   "Treneris: trainer or coach (e.g. gym trainer), not a leader. Meistras: foreman or master craftsman.",
+   "Pavaduotojas: deputy; Lithuanian titles have gender endings (-as/-is male, -a/-ė female).",
+   "Savininkas / bendrasavininkis: owner; in a sole proprietorship (individuali veikla) there may be no staff.",
+   "Atstovas: representative; can be sales rep or legal representative (teisinis atstovas), not leader."
+  ]
+ },
+ "pl": {
+  "name": "Polish",
+  "words": {
+   "it": ["=ict", "=it", "=tik", "administrator systemow", "analityk systemow", "architekt systemow", "chmur", "cyfryzacji", "danych", "devops", "deweloper", "helpdesk", "informacyjn", "informaty", "programist", "programow", "projektant system", "siec", "sprzetu komputerow", "systemow it", "sztucznej inteligencji", "technologi", "teleinformat", "telekomunikac", "testerz", "transformacji cyfrowej", "wsparcia it", "zarzadzania danymi"],
+   "security": ["=ciso", "=cso", "=inspektor ochrony", "=iod", "=rodo", "audytor bezpieczenstwa", "bezpieczenstwa informacji", "bezpieczenstwa it", "bezpieczenstwa sieci", "bezpieczenstwa systemow", "bezpieczenstwa teleinformat", "cyber", "informacji niejawnych", "ochrony danych", "ochrony informacji", "pentest", "zabezpiecze"],
+   "sales": ["akwizyc", "eksport", "handel", "handlow", "handlu", "key account", "klienta", "klientem", "klientow", "kontrakt", "kupiec", "ofertowani", "pozyskiwani", "przedstawiciel", "przetarg", "rozwoj biznesu", "rozwoju biznesu", "sprzedaw", "sprzedaz", "umow"],
+   "marketing": ["=pr", "=seo", "brand", "content", "copywrit", "e-commerce", "kampanii", "komunikac", "kreatyw", "marketing", "marki", "mediach", "mediami", "mediow", "obslugi klient", "prasow", "produktow", "produktu", "promocj", "public relations", "reklam", "relacji z gosc", "relacji z klient", "rzecznik", "social media", "spolecznosci", "wizerunk", "wydarzen"],
+   "hr": ["=bhp", "=hr", "=płac", "employer branding", "kadr", "kultury organizacji", "ludzki", "onboarding", "osobowych", "personaln", "personel", "plac i", "place", "pracy tymczasowej", "rekrut", "rozwoju pracownik", "szkolen", "talent", "trener", "zasobow ludzk", "zatrudnieni", "zawodowego"],
+   "finance": ["=cfo", "audyt", "bankow", "biegly rewident", "budzet", "controll", "ekonomi", "fakturow", "finans", "fundusz", "gospodark", "inwestycj", "kontyst", "kredyt", "ksieg", "placow", "platnos", "podatk", "rachun", "rozlicz", "ryzyk", "skarbn", "ubezpiecz", "windykac", "wycen", "wynagrodz"],
+   "operations": ["=coo", "brygadzist", "budow", "dostaw", "dyspozytor", "dystrybuc", "ekspedyt", "eksploatacj", "fabryk", "flot", "inwentaryz", "jakosc", "konserwacj", "logisty", "magazyn", "maszyn", "operacji", "operacyjn", "planowani", "procesow", "produkc", "serwisow", "serwisu technicz", "spedycj", "transportow", "transportu", "utrzymani", "zaklad", "zakup", "zaopatrze", "zapasow"],
+   "legal": ["=compliance", "adwokat", "aplikant", "kancelari", "legislac", "notariusz", "ochrony danych", "odpowiedzialnosci", "prawa", "prawn", "prawo", "radcy", "regulac", "rzecznik patentowy", "sporow", "umow", "windykacj", "wlasnosci intelektualnej", "zamowien publicznych", "zgodnosci"],
+   "top": ["=ceo", "=md", "dyrektor firmy", "dyrektor generaln", "dyrektor naczeln", "dyrektor przedsieb", "dyrektor wykonawcz", "dyrektor zarzadzajac", "naczelny", "prezes", "szef firmy", "wlascicie", "wspolnik", "zalozyciel", "zarzadu", "zarzadzajacy"]
+  },
+  "levels": {
+   "top": ["Prezes Zarządu", "Prezes", "Dyrektor Generalny", "Dyrektor Zarządzający", "Dyrektor Naczelny", "Właściciel", "Założyciel", "Współzałożyciel", "Członek Zarządu", "Wiceprezes Zarządu"],
+   "leader": ["Dyrektor", "Dyrektorka", "Dyrektor ds. sprzedaży", "Dyrektor działu", "Dyrektor Finansowy", "Zastępca dyrektora", "Szef działu", "Dyrektor oddziału", "Naczelnik", "Kierownik działu"],
+   "manager": ["Kierownik", "Kierowniczka", "Kierownik zespołu", "Kierownik projektu", "Koordynator", "Koordynatorka", "Lider zespołu", "Kierownik zmiany", "Team Leader"],
+   "specialist": ["Specjalista", "Specjalistka", "Starszy specjalista", "Młodszy specjalista", "Referent", "Asystent", "Asystentka", "Inżynier", "Analityk", "Konsultant", "Inspektor"]
+  },
+  "traps": [
+   "Prokurent: can sign for the company, often a senior leader, but the title names no department.",
+   "Członek Zarządu: member of the management board, usually top level, but can be one of several and may run only one area.",
+   "Członek Rady Nadzorczej / Przewodniczący Rady Nadzorczej: supervisory board, not management; often an outside investor or relative.",
+   "Redaktor naczelny: editor-in-chief of a publication, not a company head.",
+   "Naczelnik: head of a unit, mostly public sector (office, fire service), not a CEO.",
+   "Dyrektor oddziału / Dyrektor ds. ...: branch or area director, a leader of one unit, not the company top.",
+   "Inspektor Ochrony Danych (IOD): data protection officer for privacy and law (RODO), not IT security.",
+   "Inspektor BHP / specjalista ds. bezpieczeństwa: occupational health and safety, not cyber security.",
+   "Wspólnik / Partner: partner or co-owner (law, consulting, agencies); owner level, not a department job.",
+   "Kierownik budowy / kierownik zmiany: site or shift foreman, not a department head."
+  ]
+ },
+ "cs": {
+  "name": "Czech",
+  "words": {
+   "it": ["=ict", "=ikt", "=it", "=siti", "cloud", "databaz", "datov", "devops", "digitaliz", "helpdesk", "informaci", "informacni", "informatik", "inteligentni system", "pocitac", "podnikova architekt", "podnikove architekt", "podnikovy architekt", "programator", "sitich", "sitov", "softwar", "sprava siti", "spravce siti", "spravce system", "spravy dat", "systemov", "technicka reditel", "technicky reditel", "technik it", "tester", "umela inteligenc", "vyvojar", "webov", "zpracovani dat", "zranitelnost"],
+   "security": ["=ciso", "=gdpr", "bezpecnost informac", "bezpecnosti it", "bezpecnosti sit", "bezpecnostni", "informacni bezpecnost", "kybernet", "ochrana osobnich udaju", "ochrany dat", "ochrany osobnich udaju", "penetracn", "poverenec", "utajovan", "zabezpec"],
+   "sales": ["akvizic", "exportn", "key account", "makler", "nakupci", "obchod", "odbyt", "prodav", "prodej", "tendr", "vyberov", "vyjedn", "zakazek", "zakazn", "zastupce"],
+   "marketing": ["=pr", "=seo", "copywrit", "e-shop", "komunikac", "kreativ", "manazer produkt", "marketer", "marketing", "mediach", "medialni", "mediami", "mediow", "obsah", "propag", "reklam", "social media", "socialni site", "socialnich medi", "styk se zakazn", "styku s verejnost", "tiskov", "vztahu s verejnost", "vztahy se zakazn", "zkusenost zakazn", "znack"],
+   "hr": ["=hr", "=mzd", "firemni kultur", "kadrov", "karierni", "kouc", "lidsk", "nabor", "onboarding", "personal", "rekrut", "skoleni", "skolitel", "talent", "vzdelavani", "zamestnan", "zprostredkovatel prace"],
+   "finance": ["=cfo", "audit", "bankovn", "controll", "danov", "ekonom", "fakturac", "financ", "investic", "kontroler", "mzdov", "platebn", "pojist", "pokladn", "rizik", "rozpoc", "sprava majetku", "svereneck", "ucetn", "uver"],
+   "operations": ["=coo", "dilna", "dispecer", "dodavatel", "doprav", "expedic", "flot", "jakost", "koordinator pristav", "kvalit", "logisti", "nakup", "opravar", "planov", "procesn", "provoz", "servisn", "sklad", "stavb", "supply", "udrzb", "vyrob", "zasobov", "zavod"],
+   "legal": ["=compliance", "advokat", "dodrzovani", "koncipient", "legislat", "lidska prava", "notar", "ochranu osobnich", "pravech", "pravn", "pravo", "regulat", "smluv", "soudc", "soudn", "veřejn zakazk"],
+   "top": ["=ceo", "=md", "business manaz", "generalni reditel", "jednatel", "majitel", "podnikov", "predseda", "predstavenstv", "provozovatel", "reditel firmy", "reditel spolecnosti", "reditelka spolecnosti", "spolecnik", "statutar", "vlastnik", "vykonny reditel", "zakladatel"]
+  },
+  "levels": {
+   "top": ["Generální ředitel", "Generální ředitelka", "Jednatel", "Jednatelka", "Majitel", "Zakladatel", "Předseda představenstva", "Výkonný ředitel", "CEO"],
+   "leader": ["Ředitel", "Ředitelka", "Obchodní ředitel", "Finanční ředitel", "Ředitel divize", "Vedoucí oddělení", "Vedoucí úseku", "Náměstek ředitele", "Vedoucí odboru"],
+   "manager": ["Manažer", "Manažerka", "Vedoucí týmu", "Vedoucí projektu", "Vedoucí směny", "Vedoucí prodejny", "Vedoucí skupiny", "Team leader", "Koordinátor"],
+   "specialist": ["Specialista", "Specialistka", "Referent", "Asistent", "Asistentka", "Technik", "Analytik", "Konzultant", "Inženýr", "Odborný pracovník", "Obchodník", "Operátor"]
+  },
+  "traps": [
+   "Jednatel: managing director of an s.r.o. (limited company), a legal top role printed in registers; it names no department.",
+   "Prokurista: can sign for the company, often senior, but the title names no department.",
+   "Člen představenstva / dozorčí rady: board member; the supervisory board (dozorčí rada) does not run the company.",
+   "Předseda: chair of a board, association or committee; check which body.",
+   "Vedoucí: just 'head of'; may lead a shop, shift, team or a whole department. Read the noun after it.",
+   "Mistr: foreman in a plant, not a master or a director.",
+   "Odpovědná osoba / odborný garant: legally named responsible person for a regulated activity, not a department head.",
+   "Pověřenec pro ochranu osobních údajů: data protection officer for privacy and law, not IT security.",
+   "Bezpečnostní technik / BOZP: workplace health and safety, not cyber security.",
+   "Ředitel: also head of a school or a branch; not always the company top."
+  ]
+ },
+ "sk": {
+  "name": "Slovak",
+  "words": {
+   "it": ["=ict", "=ikt", "=it", "aplikaci", "architekt podnik", "architektur podniku", "cloud", "databaz", "datov", "devops", "digitaliz", "helpdesk", "informac", "informatik", "pocitac", "podnikova architekt", "podnikovy architekt", "programator", "server", "siet", "softver", "softwer", "spravca system", "systemov", "technickej podpor", "tester", "udajov", "umela inteligenc", "vyvojar", "webov", "zranitelnost"],
+   "security": ["=ciso", "=gdpr", "bezpecnost informac", "bezpecnosti it", "bezpecnostn", "informacnej bezpecnosti", "kybernet", "ochrana dat", "ochrany dat", "osobnych udajov", "utajovan", "zabezpec", "zodpovedna osoba"],
+   "sales": ["akvizic", "export", "key account", "klient", "klucov", "obchod", "odbyt", "poradca", "predaj", "predav", "tender", "vyberov", "vyjedn", "zakazn", "zastupca", "zmluvn"],
+   "marketing": ["=mediá", "=pr", "=seo", "copywrit", "komunikac", "kreativ", "marketer", "marketing", "obsah", "propag", "reklam", "socialnych sieti", "tlacov", "verejnost", "vztahov so zakazn", "zakaznick", "znack"],
+   "hr": ["=hr", "=mzd", "firemnej kultur", "karierov", "kouc", "ludsk", "nabor", "onboarding", "personal", "rekrut", "skolen", "skolitel", "sprostredkovat", "talent", "vzdela", "zamestnan"],
+   "finance": ["=cfo", "audit", "bankov", "controll", "danov", "ekonom", "fakturac", "financ", "investic", "kontrolor", "mzdov", "platob", "poisten", "pokladn", "rizik", "rozpocet", "rozpoct", "sprava majetku", "uctaren", "uctov", "uver"],
+   "operations": ["=coo", "dispecer", "dodavate", "doprav", "expedic", "kvalit", "logisti", "majster", "nakup", "opravar", "planovan", "prevadzk", "pristav", "procesn", "servis", "sklad", "stavb", "supply", "udrzb", "vykonna riaditel", "vykonny riaditel", "vyrob", "zasobov", "zavod"],
+   "legal": ["=compliance", "advokat", "koncipient", "legislat", "ludske prava", "notar", "ochranca prav", "ochranu osobnych", "pravn", "pravo", "sudc", "sudn", "sulad", "verejne obstaravan", "zmluv"],
+   "top": ["=ceo", "=md", "biznis manaz", "generalny riaditel", "konatel", "majitel", "predseda", "predstavenstv", "prezident", "riaditel firmy", "riaditel spolocnosti", "spolocnik", "statutar", "vlastnik", "vykonny riaditel", "zakladatel"]
+  },
+  "levels": {
+   "top": ["Generálny riaditeľ", "Generálna riaditeľka", "Konateľ", "Konateľka", "Majiteľ", "Zakladateľ", "Predseda predstavenstva", "Výkonný riaditeľ", "CEO"],
+   "leader": ["Riaditeľ", "Riaditeľka", "Obchodný riaditeľ", "Finančný riaditeľ", "Vedúci oddelenia", "Vedúci odboru", "Vedúci úseku", "Námestník riaditeľa", "Riaditeľ divízie"],
+   "manager": ["Manažér", "Manažérka", "Vedúci tímu", "Vedúci projektu", "Vedúci zmeny", "Vedúci predajne", "Vedúca predajne", "Koordinátor", "Team leader"],
+   "specialist": ["Špecialista", "Špecialistka", "Referent", "Asistent", "Asistentka", "Technik", "Analytik", "Konzultant", "Inžinier", "Obchodník", "Odborný pracovník"]
+  },
+  "traps": [
+   "Konateľ: managing director of an s.r.o. (limited company), a legal top role printed in registers; names no department.",
+   "Prokurista: can sign for the company, often senior, but the title names no department.",
+   "Člen predstavenstva / dozornej rady: board member; the supervisory board (dozorná rada) does not run the company.",
+   "Štatutárny orgán / štatutár: legal representative of the company, can be the top person but names no department.",
+   "Vedúci: only 'head of'; may lead a shop, shift, team or a department. Read the noun after it.",
+   "Majster: foreman in a plant, not a master or a director.",
+   "Zodpovedná osoba / zodpovedný zástupca: legally named responsible person for a regulated activity or privacy (DPO), not IT security.",
+   "Bezpečnostný technik / BOZP: workplace health and safety, not cyber security.",
+   "Riaditeľ: also head of a school, branch or institute; not always the company top.",
+   "Obchodník: salesperson, not a merchant owner."
+  ]
+ },
+ "sl": {
+  "name": "Slovenian",
+  "words": {
+   "it": ["=ikt", "=it", "baz podatkov", "devops", "digitaliz", "informacij", "informatik", "obdelave podatkov", "oblak", "omrezij", "omrezj", "omrezn", "podatkovn", "poslovni analitik", "programer", "programja", "programsk", "racunaln", "razvijalec", "sistemsk", "softver", "spletn", "tehnolog", "tester", "umetna inteligenc", "umetne inteligenc", "uporabnik", "upravljanja podatkov"],
+   "security": ["=ciso", "=gdpr", "informacijsk", "kibern", "pooblascen", "varnost informac", "varnosti informacij", "varnosti it", "varnostne", "varnostni analitik", "varnostni inzenir", "varnostni skrbnik", "varnostni strokovnjak", "varovanje podatk", "varstvo osebnih podatkov", "varstvo podatkov", "zascit"],
+   "sales": ["akvizic", "izvoz", "key account", "komercial", "kupc", "pogajalec", "prodaj", "razpis", "razvoj poslovanja", "razvoja poslovanja", "strank", "trgovec", "trgovin", "trgovsk", "zabavnih programov", "zastopni"],
+   "marketing": ["=pr", "=seo", "blagovn", "copywrit", "druzbenih omrezij", "izdelk", "komunicir", "komunikacij", "kreativn", "marketing", "medij", "odnose z javnostmi", "odnosi z javnostmi", "oglas", "promocij", "stike z javnost", "trzenj", "trznic", "trznik", "vsebin", "znamke"],
+   "hr": ["=hr", "=plač", "clovesk", "izobrazevalec", "izobrazevanj", "kadr", "karierni", "kouc", "kultur podjetj", "obracun plac", "placn", "rekrut", "talent", "trener", "usposabljan", "zaposl"],
+   "finance": ["=cfo", "bancn", "blagajn", "controll", "davc", "ekonom", "fakturir", "financ", "investitor", "knjigovod", "kontroling", "kredit", "nalozb", "obracun", "placil", "proracun", "racunov", "revizij", "sklad", "tveganj", "vlagatelj", "zakladni", "zavarovaln"],
+   "operations": ["=coo", "delovodj", "dobav", "gradbisc", "izmen", "kakovost", "logisti", "nabav", "obrat", "operativ", "oskrbovaln", "planiranj", "prevoz", "procesn", "proizvod", "servis", "skladisc", "spediter", "tehnolog", "transport", "vzdrzevanj"],
+   "legal": ["=compliance", "advokat", "javna narocil", "javnih narocil", "notar", "odvetn", "pogodb", "pravn", "pravo", "skladnost", "sodn", "varstvo podatkov", "zagovornik", "zakonodaj"],
+   "top": ["=ceo", "=md", "direktor druzbe", "direktor podjetja", "direktorica druzbe", "direktorica podjetja", "druzbenik", "generalni direktor", "izvrsni direktor", "lastni", "poslovna direktor", "poslovni direktor", "poslovodj", "predsednik", "uprave", "upravi", "ustanovitelj", "zastopnik"]
+  },
+  "levels": {
+   "top": ["Generalni direktor", "Direktor", "Direktorica", "Predsednik uprave", "Član uprave", "Lastnik", "Ustanovitelj", "Izvršni direktor", "Poslovodja", "CEO"],
+   "leader": ["Direktor sektorja", "Direktor področja", "Vodja sektorja", "Vodja oddelka", "Vodja službe", "Pomočnik direktorja", "Komercialni direktor", "Finančni direktor"],
+   "manager": ["Vodja", "Vodja tima", "Vodja projekta", "Vodja izmene", "Vodja poslovalnice", "Vodja trgovine", "Menedžer", "Menedžerka", "Koordinator"],
+   "specialist": ["Strokovni sodelavec", "Strokovna sodelavka", "Svetovalec", "Svetovalka", "Referent", "Asistent", "Analitik", "Inženir", "Tehnik", "Komercialist", "Specialist"]
+  },
+  "traps": [
+   "Direktor: in a small d.o.o. this is usually the managing director (top), not only a department director.",
+   "Poslovodja: managing director of a company (top), but also the manager of a single shop or restaurant. Read the context.",
+   "Prokurist: can sign for the company, often senior, but the title names no department.",
+   "Član nadzornega sveta / predsednik nadzornega sveta: supervisory board, does not run the company.",
+   "Član uprave: member of the management board; top level, may run only one area.",
+   "Vodja: only 'head of'; leads a team, shop, shift or department. Read the noun after it.",
+   "Pooblaščenec za varstvo podatkov: data protection officer for privacy and law, not IT security.",
+   "Varnostnik / inženir varstva pri delu: security guard or workplace safety, not cyber security.",
+   "Ravnatelj: head of a school or institution, not a company director.",
+   "Družbenik: partner or shareholder of a d.o.o.; owner level, no department."
+  ]
+ },
+ "hr": {
+  "name": "Croatian",
+  "words": {
+   "it": ["=ict", "=ikt", "=it", "=web", "analitik", "cloud", "devops", "digitaliz", "etick", "helpdesk", "informacij", "informat", "ispitivac", "mreza", "mrezn", "oblak", "penetracijsk", "podataka", "podatk", "programer", "programsk", "racunal", "razvojnik", "sigurnost sustav", "softver", "sustava", "tehnologij", "tester"],
+   "security": ["=ciso", "=gdpr", "kibernet", "sigurnosni", "sigurnost", "sluzbenik za zastitu", "tajnost", "zastita informacij", "zastita osobnih podataka", "zastite podataka"],
+   "sales": ["akvizic", "ikt klijen", "izvoz", "key account", "klijent", "komercijal", "kupac", "kupc", "natjecaj", "organizator", "ponud", "prodaj", "prodavac", "promotor", "razvoj poslovanja", "razvoja poslovanja", "trgovac", "trgovin"],
+   "marketing": ["=pr", "=seo", "brend", "copywrit", "drustvenih mreza", "komunikac", "korisni", "kreativ", "marketin", "medij", "odnosa s javnoscu", "odnose s javnos", "odnosi s javnoscu", "oglas", "proizvod", "promocij", "publicitet", "sadrzaj"],
+   "hr": ["=hr", "=plaća", "=plaće", "edukacij", "kadrov", "kouc", "kultur tvrtke", "ljudske potencijal", "ljudske resurs", "ljudski", "obracun plac", "obrazovanj", "posredni", "regrut", "savjetnik za karijer", "talent", "trener", "zaposlenic", "zaposlenik", "zaposljavanj"],
+   "finance": ["=cfo", "banka", "blagajn", "controll", "ekonom", "fakturir", "financ", "knjigovod", "knjigovot", "kontrolin", "kredit", "likvidatur", "obracun plac", "osigura", "placanj", "porez", "proracun", "racunovod", "racunovot", "revizij", "revizor", "rizik", "riznic", "ulagac", "ulaganj"],
+   "operations": ["=coo", "dobav", "gradilist", "kvalitet", "logisti", "nabav", "odrzavanj", "operativ", "opskrb", "otprema", "planiranj", "pogon", "poslovod", "prijevoz", "procesn", "proizvodn", "servis", "skladist", "smjen", "spedicij", "strojar", "tehnolog", "transport"],
+   "legal": ["=compliance", "biljeznik", "javna nabava", "javne nabave", "miritelj", "odvjetn", "pravn", "pravo", "sudac", "sudsk", "ugovor", "uskladenost", "zakonodav", "zastitu podataka"],
+   "top": ["=ceo", "=md", "direktor drustva", "direktor poduzeca", "direktor tvrtke", "generalni direktor", "izvrsni direktor", "osnivac", "poslovanja", "predsjednik", "uprave", "upravom", "vlasni"]
+  },
+  "levels": {
+   "top": ["Direktor", "Direktorica", "Generalni direktor", "Predsjednik uprave", "Član uprave", "Vlasnik", "Osnivač", "Izvršni direktor", "CEO"],
+   "leader": ["Direktor sektora", "Rukovoditelj", "Rukovoditeljica", "Voditelj odjela", "Voditelj sektora", "Pomoćnik direktora", "Direktor prodaje", "Financijski direktor"],
+   "manager": ["Voditelj", "Voditeljica", "Voditelj tima", "Voditelj projekta", "Voditelj smjene", "Voditelj poslovnice", "Menadžer", "Menadžerica", "Koordinator"],
+   "specialist": ["Stručnjak", "Stručni suradnik", "Referent", "Asistent", "Savjetnik", "Analitičar", "Inženjer", "Tehničar", "Specijalist", "Komercijalist", "Suradnik"]
+  },
+  "traps": [
+   "Direktor: in a small firm this is usually the head of the whole company (top), not only a department director.",
+   "Prokurist: can sign for the company, often senior, but the title names no department.",
+   "Član nadzornog odbora / predsjednik nadzornog odbora: supervisory board, does not run the company.",
+   "Član uprave: member of the management board; top level, may run only one area.",
+   "Voditelj: only 'head of'; leads a team, shop, shift or department. Read the noun after it.",
+   "Rukovoditelj: head of a department or unit, a leader, not the company top.",
+   "Ravnatelj: head of a school or institution, not a company director.",
+   "Službenik za zaštitu podataka: data protection officer for privacy and law, not IT security.",
+   "Zaštita na radu / sigurnosni radnik: workplace safety or guard, not cyber security.",
+   "Poslovođa: foreman or shop manager, not a business head."
+  ]
+ },
+ "hu": {
+  "name": "Hungarian",
+  "words": {
+   "it": ["=cio", "=cto", "=ikt", "=it", "adatbázis", "adatelemző", "adatkezel", "adatmérnök", "adatraktár", "adattárház", "alkalmazás", "architekt", "automatizálási mérnök", "devops", "digitalizáci", "fejlesztő", "felhő", "hálózat", "infokommunikáci", "informaci", "informatik", "it szakért", "it vezető", "mesterséges intelligencia", "programozó", "programterv", "rendszergazda", "rendszertervező", "szerver", "szoftver", "technologi", "tesztelő", "támogatás", "webfejleszt", "ügyfélszolgálati technik", "üzemeltet", "üzleti elemző"],
+   "security": ["=ciso", "adatvédelem", "adatvédelmi", "biztonság", "kockázat", "krízis", "munkavédelem", "polgári védelem", "személyes adat", "tűzvédelem", "tűzvédelmi", "vagyonvédelem"],
+   "sales": ["=sdr", "account", "elad", "ertekes", "export", "fenntartható energetikai", "kereskedel", "kereskedő", "képviselő", "közvetítő", "megújuló", "partnerkapcsolat", "piacfejleszt", "rendezvényszervez", "turnémenedzser", "ugyfel", "utazási szerződ", "ügynök", "üzletfejleszt", "üzletkötő"],
+   "marketing": ["=pr", "=pr-", "=seo", "arculat", "dizájner", "e-kereskedelem", "employer brand", "hirdetési", "kampány", "kommunikáci", "kozkapcsolat", "kozonsegkapcs", "kreatív", "marketing", "márka", "média", "pr munkatárs", "reklám", "rendezvény", "sajtó", "szerkesztő", "szóvivő", "szövegíró", "tartalom", "termék- és szolgáltatás", "terméke", "termékmenedzser", "webshop"],
+   "hr": ["=hr", "=hr-", "bérelszámol", "bérszámfejt", "bérügy", "emberi erő", "emberi kapcsol", "fejlesztési", "felvétel", "hr szakért", "hr vezető", "hr-es", "hr-generalist", "humánerőforrás", "humánpolitikai", "karrier", "kiválasztás", "képzés", "munkaerő", "munkaközvetítő", "munkavédelmi", "munkaügyi", "oktat", "pályaválasztási", "személyzeti", "személyügyi", "tehetség", "toborz", "tréner", "vállalati coach"],
+   "finance": ["=adó", "=cfo", "adós", "adótanács", "adóügy", "audit", "bank", "befektetés", "befektető", "belso ellenor", "bérelszámoló", "bérszámfejtő", "bérügy", "fokonyv", "gazdasági", "gazdaságpolitikai", "hitelelemz", "hitelező", "kalkulátor", "kincstár", "kockázati befektet", "kockázatitőke", "kockázatkezel", "kontroll", "költség", "könyvel", "könyvvizsgáló", "magvetőtőke", "penz", "számvitel", "vagyonkezel", "éves beszámoló", "üzleti angyal"],
+   "operations": ["=coo", "anyaggazdálkodó", "beszerz", "diszpécser", "disztribuci", "díszletfelelős", "ellatasi", "felvásárló", "fuvar", "gyárigazgató", "gyárt", "gépész", "gépüzem", "ipari technológiai", "karbantart", "kellékfelelős", "keszlet", "kikötői", "közlekedésüzem", "leltáro", "logiszt", "létesítmény", "minoseg", "mérnök", "műszaki", "műszakvezet", "műveleti", "művezet", "operatív", "projektvezet", "raktár", "szállítmányoz", "termel", "építésvezet", "épület", "útitervkész", "üzemeltetés", "üzemigazgató", "üzemvezet"],
+   "legal": ["=jog", "adatved", "békéltető", "compliance", "jogi", "jogtanácsos", "jogász", "közjegyző", "megfelelés", "szabadalm", "szerződés", "választottbíró", "ügyvéd", "ügyész"],
+   "top": ["=ceo", "=md", "alapító", "board member", "csoportvezető", "cégvezet", "elnök", "felügyelő bizottság", "felügyelőbizottsági", "főigazgató", "igazgatóság", "tulajdonos", "vezető tisztségviselő", "vezetőség", "vezérigazgató", "vállalkozó", "állatkert-igazgató", "állatpark-igazgató", "általános igazgató", "ügyvezető", "üzleti egység vezet"]
+  },
+  "levels": {
+   "top": ["Ügyvezető", "Ügyvezető igazgató", "Vezérigazgató", "Tulajdonos", "Tulajdonos-ügyvezető", "Alapító", "Társalapító", "Elnök-vezérigazgató"],
+   "leader": ["Igazgató", "Osztályvezető", "Főosztályvezető", "Divízióvezető", "Területi igazgató", "Kereskedelmi igazgató", "Műszaki igazgató", "Marketingigazgató", "Vezérigazgató-helyettes", "Head of"],
+   "manager": ["Csoportvezető", "Projektvezető", "Műszakvezető", "Üzemvezető", "Csapatvezető", "Műveletvezető", "Menedzser", "Műhelyvezető", "Építésvezető", "Üzletfejlesztési vezető"],
+   "specialist": ["Szakember", "Szakértő", "Tanácsadó", "Elemző", "Mérnök", "Munkatárs", "Asszisztens", "Előadó", "Ügyintéző", "Fejlesztő"]
+  },
+  "traps": [
+   "Ügyvezető: managing director of a Kft (limited company); top level, legal representative. Often the owner too (tulajdonos-ügyvezető). 'Ügyvezető igazgató' is also top level.",
+   "Igazgatóság / igazgatósági tag: board of directors (Zrt/Nyrt); 'igazgató' alone can be a department director or a school head. Board members are not always daily managers.",
+   "Felügyelő bizottság (FB): supervisory board; not daily management. 'Elnök' is chair (of board, association or council), not always CEO.",
+   "Vezérigazgató: CEO (chief executive); 'vezérigazgató-helyettes' is deputy CEO. 'Főigazgató' is director general, common in public bodies.",
+   "Vezető: leader or head; the word alone names no level. 'Üzletfejlesztési vezető' is business development lead, not necessarily a director.",
+   "Tag: member of the company (Kft member = owner or shareholder), not just a participant.",
+   "Előadó / ügyintéző: clerk or case officer, not a speaker or leader. 'Tanácsadó' is consultant, any area.",
+   "Jogtanácsos: in-house counsel; 'vezető jogtanácsos' is chief counsel, a legal leader. Ügyvéd is a practising lawyer, often external.",
+   "Cégvezető: company head, but can be a small-firm manager without ownership. Hungarian names place family name first on sites, not a title issue."
+  ]
+ },
+ "ro": {
+  "name": "Romanian",
+  "words": {
+   "it": ["=cio", "=cto", "=date", "=dba", "=devops", "=ia", "=ict", "=it", "=tic", "administrator de sistem", "administrator it", "analist de afaceri", "analist de date", "arhitect cloud", "arhitect de soluții", "back-end", "baze de date", "big data", "calculatoare", "continuitate", "data scientist", "dezvoltator", "director it", "director tehnic", "front-end", "full stack", "fullstack", "help desk", "informatic", "infrastructur", "inginer de date", "inginer de sistem", "inteligență artificială", "manager it", "product owner", "programator", "recuperare după dezastru", "responsabil it", "retea", "rețele", "scrum master", "sisteme", "software", "suport tehnic", "tehnic director", "tehnician it", "tehnologi", "telecomunicații", "transformare digitală", "webmaster", "în domeniul tic", "șef it"],
+   "security": ["=ciso", "=dpo", "=gdpr", "=soc", "analist securitate", "confidențialitate", "conformitate", "cyber", "penetration", "pentest", "protecția datelor", "responsabil securitate", "riscuri it", "securitate aplicații", "securitate cibernetică", "securitate digitală", "securitate informat", "securitate it", "securitate sisteme", "securitatea informat", "securitatea rețelelor", "securitatea sistemelor"],
+   "sales": ["=bdr", "=sdr", "account executive", "account manager", "agent de asigurări", "agent de rezervare", "area manager", "business developer", "business development", "clienti", "comercial", "consultant energie", "consultant energii", "customer success", "dezvoltare business", "impresar", "key account", "manager de cont", "negocierea contractelor", "organizator de evenimente", "parteneriate", "promotor", "prospectare", "reprezentant", "revenue", "sales", "telemarketing", "vanzare", "vanzari", "vânzătoare", "vânzător"],
+   "marketing": ["=crm", "=ppc", "=pr", "=pr ", "=presa", "=sea", "=sem", "=seo", "achiziție", "art director", "catalog manager", "catalog produse", "comerț electronic", "community manager", "comunicare", "content manager", "copywriter", "demand gen", "director creativ", "e-commerce", "ecommerce", "experienta clientilor", "experiența oferită clienților", "fidelizare", "graphic designer", "growth", "influencer", "manager de produs", "manager produs", "marketing", "media planner", "mediator intercultural", "mediere interculturală", "paid media", "planificare media", "publicitat", "purtatoare de cuvant", "purtător de cuvânt", "redactor", "relații clienți", "relații cu clienții", "relații cu presa", "relații publice", "rețele sociale", "social media", "specialist pr", "strategie digitală", "traffic manager"],
+   "hr": ["=hr", "=hrbp", "=rru", "administrare personal", "administrator de formare", "agenție de plasare", "bunăstare", "capital uman", "coaching", "compensații", "consilier carieră", "consilier orientare", "cultura organizațională", "dezvoltare organizațională", "formare profesională", "formatoare", "formator", "forță de muncă", "head hunter", "headhunter", "inspector hr", "instruire", "manager de formare", "muncă temporară", "orientare profesională", "people & culture", "people and culture", "pontat", "recruiter", "recrut", "referent resurse", "relații de muncă", "relații industriale", "resurse umane", "salari", "selecție", "specialist hr", "stat de plată", "talent"],
+   "finance": ["=cfo", "actuar", "bancher", "bilanț", "broker de asigurări", "buget", "cenzor", "consolidare", "contab", "control de gestiune", "controller", "creanțe", "director administrativ", "economic", "economist", "facturare", "fiduciar", "financiar", "finanțe", "fiscal", "furnizori", "investitor", "investiții", "normare", "pontator", "responsabil administrativ", "revizor", "risc", "salarii", "salarizare", "trezor"],
+   "operations": ["=coo", "=ssm", "=sssm", "achiziti", "activități portuare", "aprovizion", "buyer", "calitat", "comerț exterior", "cumpărător", "depozit", "diriginte", "dispecer", "distribut", "expediție", "expediții", "exploatare autovehicule", "fabrică", "flotă", "gestionar", "inginer industrial", "inventar", "logistic", "magazioner", "maistru", "mentenant", "operations", "operațional", "operațiuni", "planificare", "procese", "producție", "recuziter", "responsabil exploatare", "revizor tehnic", "securitate și sănătate în muncă", "securitatea muncii", "stocuri", "supply chain", "tehnolog", "terminal portuar", "utilaje", "uzină", "vamă", "îmbunătățire continuă", "șantier", "șef de echipă", "șef de secție", "șef de tură"],
+   "legal": ["afaceri reglementare", "anatomopatolog", "avocat", "contencios", "contract manager", "contracte", "drept", "general counsel", "grefier", "instanță", "judecător", "juridic", "jurisconsult", "jurist", "juriu", "legal counsel", "legist", "litigii", "magistrat", "mediator", "mentiuni legale", "notar", "paralegal", "procurator", "proprietate intelectuală", "protecția datelor", "reprezentant legal", "responsabil conformitate", "secretar general", "tribunal"],
+   "top": ["=ceo", "=dg", "administrator general", "administrator unic", "administratorul unic", "asociat", "consiliul de administrație", "directoare generală", "director executiv", "director general", "director societate", "fondatoare", "fondator", "founder", "general manager", "intreprinzator", "manager general", "managing director", "managing partner", "membru în consiliul", "owner", "patron", "președinte", "proprietar", "reprezentant legal"]
+  },
+  "levels": {
+   "top": ["Director General", "Administrator", "Administrator Unic", "Președinte", "Fondator", "Fondatoare", "Asociat Unic", "Proprietar", "CEO", "Manager General", "Asociat Fondator", "Director Executiv"],
+   "leader": ["Director", "Director Comercial", "Director de Operațiuni", "Director Financiar", "Director de Departament", "Director Adjunct", "Vicepreședinte", "Director Regional", "Head of", "Director de Divizie", "Director de Producție", "Șef de Departament"],
+   "manager": ["Manager", "Șef de Birou", "Șef de Echipă", "Șef de Secție", "Șef de Serviciu", "Coordonator", "Coordonatoare", "Responsabil", "Team Leader", "Project Manager", "Supervizor", "Șef de Tură", "Șef Depozit"],
+   "specialist": ["Specialist", "Referent", "Consultant", "Inginer", "Analist", "Tehnician", "Expert", "Asistent", "Consilier", "Inspector", "Operator", "Dezvoltator", "Agent", "Economist", "Contabil"]
+  },
+  "traps": [
+   "Administrator: in Romanian SRLs this is the legal manager and often the owner (administrator unic = sole manager), the key person to reach. Not a system or office administrator unless 'de sistem' or 'de rețea'.",
+   "Asociat / Asociat unic: shareholder or sole owner of an SRL. Names no area; often the owner and decision maker. Not a junior associate.",
+   "Director: department head or top executive; 'Director General' is the top. 'Manager' alone is a looser word, often a team or branch lead, and sometimes used for the owner of a small firm.",
+   "Reprezentant legal: legal signatory printed in registers and legal notices. Usually the administrator or director general. Not a lawyer. 'Reprezentant' alone often means a sales rep.",
+   "Contabil șef / Șef contabil: chief accountant, a senior finance role, not the same as 'Director financiar'. 'Economist' is a finance or business specialist, not an economist scholar.",
+   "Referent: clerk or specialist (referent resurse umane), not a leader. 'Inspector' (inspector HR, inspector SSM) is a specialist job, not a controller from outside.",
+   "Consilier juridic / Jurisconsult: in-house lawyer, a specialist. 'Consilier' alone is an adviser; 'consilier' in a board (consiliul de administrație) is a board member.",
+   "Președinte: chair of a board, association or chamber, not always the day-to-day CEO. 'Membru în consiliu' is a board member only. 'Cenzor' is an internal auditor (finance).",
+   "Șef / Șefă: means boss. 'Șef de echipă', 'șef de tură', 'șef de șantier' are team or site leads, not directors. 'Șef departament' is a department head.",
+   "Manager de cont, Manager de proiect, Manager de produs: specialist-level jobs with 'manager' in the name. 'Dirigintele de șantier' is a site inspector, not a school head."
+  ]
+ },
+ "bg": {
+  "name": "Bulgarian",
+  "words": {
+   "it": ["=икт", "=ит", "devops", "автоматизац", "архитектура на предпр", "данни", "изкуствен интелект", "интелигентни", "информатик", "информаци", "машинно обучение", "мрежи", "мрежов", "облачн", "приложения", "програмист", "разработчик", "системен администратор", "системи", "системни администратор", "софтуер", "сървър", "тестер", "техническа поддръжка", "технолог", "уеб"],
+   "security": ["=ciso", "=gdpr", "длъжностно лице по защита", "защита на данни", "кибер", "личните данни", "сигурност"],
+   "sales": ["key account", "агент", "акаунт", "бизнес развитие", "дистрибут", "дистрибуц", "износ", "клиент", "консултант по възобновяема", "оферт", "продавач", "продажб", "развитие на бизнеса", "тръжн", "търговец", "търговск"],
+   "marketing": ["=pr", "=seo", "бранд", "връзки с обществ", "комуникац", "копирайт", "марка", "маркетинг", "медии", "пресата", "пресе", "пресконсулт", "пресс", "продукт", "промоци", "реклам", "социални мрежи", "съдържани", "творч"],
+   "hr": ["=hr", "ведомост", "заплат", "кадр", "коуч", "култура", "обучени", "обучител", "персонал", "подбор", "посредник", "развитие на работната сила", "развитие на уменията", "рекрут", "служители", "таланти", "човешки ресурси", "човешките ресурси"],
+   "finance": ["=cfo", "банк", "бюджет", "данъ", "доверителн", "застрахов", "икономист", "инвеститор", "инвестиц", "каса", "контролинг", "контрольо", "кредит", "одит", "платежни ведомости", "плащани", "риск", "счетовод", "фактур", "финанс", "фонд"],
+   "operations": ["=coo", "доставк", "експедиц", "завод", "закупуван", "качеств", "контрол на производ", "логистик", "майстор", "обекти", "оперативен", "оперативн", "планиране", "поддръжк", "производств", "промишлен", "процес", "сервиз", "склад", "снабдяв", "строителств", "техническо обслужване", "технолог", "транспорт", "цех"],
+   "legal": ["=compliance", "адвокат", "договор", "законодател", "защита на данните", "медиатор", "нотариус", "обществени поръчки", "омбудсман", "права на човека", "правен", "правна", "правни", "право", "съдебен", "съдебн", "съответствие", "юридическ", "юрисконсулт", "юрист"],
+   "top": ["=ceo", "=md", "генерален директор", "главен изпълнителен", "директор на фирма", "изпълнителен директор", "основател", "председател", "представляващ", "собственик", "съвета на директорите", "съдружник", "управител"]
+  },
+  "levels": {
+   "top": ["Изпълнителен директор", "Генерален директор", "Управител", "Собственик", "Основател", "Съосновател", "Председател на управителния съвет", "CEO"],
+   "leader": ["Директор", "Директор на дирекция", "Заместник-директор", "Търговски директор", "Финансов директор", "Началник отдел", "Ръководител на отдел", "Началник управление"],
+   "manager": ["Мениджър", "Ръководител екип", "Ръководител на екип", "Ръководител проект", "Ръководител смяна", "Управител на магазин", "Старши мениджър", "Координатор", "Team leader"],
+   "specialist": ["Специалист", "Старши специалист", "Експерт", "Консултант", "Асистент", "Технически сътрудник", "Служител", "Аналитик", "Инженер", "Търговски представител"]
+  },
+  "traps": [
+   "Управител: managing director of an ООД (small limited company), a top legal role in registers; also the manager of one shop or restaurant (управител на магазин).",
+   "Изпълнителен директор: CEO-level in a company; a different job from a plain director.",
+   "Директор: can be head of the company or only of one department; read the words after it.",
+   "Прокурист: can sign for the company, often senior, but the title names no department.",
+   "Член на съвета на директорите / надзорен съвет: board member; does not run daily work.",
+   "Председател: chair of a board, association or committee; check which body.",
+   "Съдружник: partner or co-owner of a firm; owner level, no department.",
+   "Главен счетоводител: chief accountant, finance leader, not a company head.",
+   "Началник / ръководител: head of a unit or team, only 'head of'; read the noun.",
+   "Длъжностно лице по защита на данните: data protection officer for privacy and law, not IT security."
+  ]
+ },
+ "el": {
+  "name": "Greek",
+  "words": {
+   "it": ["=cio", "=cto", "=it", "=τπ", "cloud", "devops", "help desk", "web developer", "έξυπνου συστήμ", "ανάπτυξη εφαρμογών", "ανάπτυξης συστημ", "αρχιτεκτονικ", "δεδομεν", "διαχειριστής συστημάτων", "δικτύ", "ευφυούς συστήμ", "ευφυών συστημ", "η/υ", "ιστοσελίδ", "ιστοχώρ", "κυβερνο", "λογισμικ", "νέφος", "πληροφοριακ", "πληροφορικ", "προγραμματισ", "τεχνητή νοημοσύνη", "τεχνικός υποστήριξης", "τεχνολογι", "τπε", "υπολογιστ", "υποστήριξη χρηστών"],
+   "security": ["=ciso", "=dpo", "ασφάλεια δεδομένων", "ασφάλεια και υγεία", "ασφάλεια πληροφορ", "ασφάλεια συστημ", "ασφάλειας πληροφοριών", "διαχείριση κινδύν", "διαχείρισης κινδύν", "διαχειριστής κινδύν", "κρίσεων", "κυβερνοασφάλεια", "πολιτική προστασία", "προστασία δεδομένων", "προστασία προσωπικών", "προστασίας δεδομένων", "υπεύθυνος ασφάλειας", "υπεύθυνος προστασίας"],
+   "sales": ["=sdr", "account manager", "key account", "ανάπτυξη επιχειρήσεων", "ανανεώσιμων πηγών", "αντιπρόσωπος", "διανοητικής ιδιοκτησίας", "διαπραγμ", "διαχειριστής λογαριασμών", "διοργανωτ", "εκδηλώσεων", "εμπορευματ", "εμπορικ", "εμποριου", "εξαγωγ", "επιχειρηματική ανάπτυξη", "λιανική", "πελατ", "περιοδείας", "πνευματικής ιδιοκτησίας", "προώθησης", "πωλ", "χονδρική"],
+   "marketing": ["=pr", "=seo", "brand", "copywriter", "creative", "e-shop", "social media", "γραφίστ", "δημιουργικ", "δημοσιες σχεσ", "δημοσιων σχεσε", "διαπολιτισμικ", "διαφημισ", "διαχείρισης επωνυμίας", "διευθυντής προϊόντος", "εκδηλώσ", "εμπορικής επωνυμίας", "επικοινωνι", "ηλεκτρονικού εμπορίου", "ηλεκτρονικό εμπόριο", "ηλεκτρονικό κατάστημα", "ιστοσελίδων", "καμπάνι", "κειμενογράφ", "κοινωνικά δίκτυα", "κοινωνικής δικτύωσης", "μάρκα", "μάρκετινγκ", "πελατειακής εμπειρίας", "περιεχόμεν", "προωθησ", "προϊόντων και υπηρεσιών", "συντάκτης", "τουριστικού προϊόντος", "τύπου"],
+   "hr": ["=hr", "head hunter", "recruit", "trainer", "ανθρωπινου δυναμικου", "ανθρώπινο δυναμικό", "ανθρώπινων πόρων", "ασφάλεια και υγεία", "γραφείου εξεύρεσης", "γραφείου εύρεσης", "εκπαιδευσ", "εκπαιδευτής", "επαγγελματικού προσανατολισμού", "επιχειρησιακών στελεχών", "εργασιακ", "εταιρική εκπαιδεύτρια", "καθοδηγ", "κατάρτιση", "μισθοδοσία", "προσωπικ", "πρόσληψ", "σταδιοδρομία", "στελέχωση", "ταλέντ"],
+   "finance": ["=cfo", "controller", "έλεγχος", "απολογισμ", "ασφαλιστ", "διαχείριση χρήματ", "ελεγκτ", "εμπιστευματ", "επενδυτ", "επενδύσε", "καταπιστευμα", "κεφαλαίων επιχειρηματικ", "κοστολόγ", "λογιστ", "μισθοδοσ", "οικονομικ", "οικονομολόγ", "ορκωτός", "πιστωτ", "προϋπολογισμ", "ταμία", "ταμεί", "τράπεζα", "τραπεζικ", "φορολογ", "χρεώστ", "χρηματοδότ"],
+   "operations": ["=coo", "logistics", "έργων", "αγοραστ", "αγορων", "αποθήκ", "βάρδια", "διαχείριση έργου", "διευθυντής έργου", "διευθυντης εργασι", "εγκαταστάσε", "επιχειρησιακ", "εργοδηγ", "εργοστάσι", "εργοταξ", "εφοδιασμ", "εφοδιαστικ", "κατασκευ", "κτίρι", "λειτουργ", "λιμέν", "μεταφορ", "μηχανημάτων", "παραγωγ", "ποιοτ", "προγραμματισμός", "προμήθει", "προμηθευτ", "συναρμολογ", "συντήρηση", "ταξί", "τεχνική", "τεχνικός ασφαλείας", "τεχνικός διευθυντής", "τροφοδοσι", "υπεύθυνος έργου"],
+   "legal": ["compliance", "ανθρώπινων δικαιωμάτων", "δίκαιο", "δικαστικ", "δικηγόρ", "ενόρκων", "εργατολόγ", "ιατροδικαστ", "μεσολαβ", "νομικ", "πατέντ", "προστασιας δεδομενων", "συμβολαιογράφ", "συμμόρφωση", "συνήγορος", "σύμβασ"],
+   "top": ["=ceo", "=md", "co-owner", "αναπληρωτής διευθύνων", "γενική διευθύντρια", "γενικός διευθυντής", "διαχειριστής εταιρ", "διευθυντης επιχειρησ", "διευθυντρια επιχειρησ", "διευθύνουσα σύμβουλος", "διευθύνων σύμβ", "διοικητικό συμβούλιο", "εκτελεστικός", "επιχειρηματίας", "εταίρος", "ιδιοκτητ", "ιδρυτής", "ιδρύτρια", "μέτοχος", "νόμιμος εκπρόσωπος", "πρόεδρος", "υπεύθυνη διαχείρησης", "υπεύθυνος διαχείρησης"]
+  },
+  "levels": {
+   "top": ["Διευθύνων Σύμβουλος", "Γενικός Διευθυντής", "Ιδιοκτήτης", "Ιδιοκτήτρια", "Ιδρυτής", "Ιδρύτρια", "Πρόεδρος", "Διαχειριστής", "Διευθύνων Εταίρος"],
+   "leader": ["Διευθυντής", "Διευθύντρια", "Διευθυντής Τμήματος", "Προϊστάμενος", "Προϊσταμένη", "Εμπορικός Διευθυντής", "Οικονομικός Διευθυντής", "Τεχνικός Διευθυντής", "Head of", "Υποδιευθυντής"],
+   "manager": ["Υπεύθυνος", "Υπεύθυνη", "Υπεύθυνος Τμήματος", "Υπεύθυνος Έργου", "Επικεφαλής Ομάδας", "Εργοδηγός", "Manager", "Συντονιστής", "Συντονίστρια", "Προϊστάμενος Βάρδιας"],
+   "specialist": ["Ειδικός", "Στέλεχος", "Σύμβουλος", "Αναλυτής", "Μηχανικός", "Τεχνικός", "Βοηθός", "Υπάλληλος", "Βοηθός Διευθυντή", "Συνεργάτης"]
+  },
+  "traps": [
+   "Διευθύνων Σύμβουλος (Δ.Σ.): CEO / managing director, top level. 'Διοικητικό Συμβούλιο (ΔΣ)' is the board; the abbreviation ΔΣ means both, so read the full words.",
+   "Διαχειριστής: manager or administrator; in an ΕΠΕ/ΙΚΕ company it is the legal manager (top level), but in IT it means system administrator.",
+   "Σύμβουλος: means adviser or consultant, and also board member (σύμβουλος διοικητικού συμβουλίου) or 'Managing Director' (Διευθύνων Σύμβουλος); the word alone is not a leader.",
+   "Υπεύθυνος: person in charge of an area (e.g. Υπεύθυνος Προστασίας Δεδομένων = DPO, Υπεύθυνος Πωλήσεων = sales lead); can be a team lead or a specialist, not always a director.",
+   "Προϊστάμενος: supervisor or head of a unit, in public bodies a section head; not a director.",
+   "Εταίρος: partner or shareholder in a company (OE, EE, EPE); often an owner. Πρόεδρος: chair of the board or an association, not always daily management.",
+   "Στέλεχος: executive staff member (officer); vague, often a specialist or middle role.",
+   "Μηχανικός: engineer (any field); 'Μηχανικός Η/Υ' is computer engineer. Τεχνικός is technician, not director.",
+   "Δικηγόρος: practising lawyer, often external; 'Νομικός Σύμβουλος' is legal adviser."
+  ]
+ },
+ "ru": {
+  "name": "Russian",
+  "words": {
+   "it": ["=it", "=ит", "devops", "автоматизац", "веб", "данных", "информационн", "искусственн", "облачн", "программист", "программн", "разработк", "разработчик", "сетев", "системн администратор", "системный администратор", "тестировщик", "техническая поддержка", "технический директор", "цифров"],
+   "security": ["=ciso", "=gdpr", "безопасности ит", "защит данных", "защита информации", "защите информации", "инфобез", "информационная безопасность", "информационной безопасности", "информационную безопасность", "кибербезопасн", "киберзащит", "персональных данных", "сетевой безопасности"],
+   "sales": ["key account", "дистрибу", "дистрибь", "закупок", "клиент", "коммерческ", "новому бизнес", "пресейл", "продавец", "продаж", "развитие бизнеса", "развитию бизнеса", "сбыт", "тендер", "торговой", "торговый", "экспорт"],
+   "marketing": ["=pr", "=pr-", "=seo", "бренд", "коммуникац", "контент", "копирайт", "креатив", "маркетинг", "медиа", "пиар", "продакт", "продвижен", "продукт", "реклам", "связям с общественностью", "социальных сетей", "соцсет"],
+   "hr": ["=hr", "=hr-", "зарплат", "кадр", "культур", "обучени", "оплаты труда", "персонал", "подбор", "рекрут", "сотрудник", "талант", "человеческ"],
+   "finance": ["=cfo", "аудит", "банк", "бухгалтер", "бюджет", "инвестиц", "казначей", "контролл", "кредит", "налог", "платеж", "риск", "страхов", "учету", "финанс", "фонд", "экономист"],
+   "operations": ["=coo", "завод", "закупк", "качеств", "логистик", "мастер", "операционн", "планирован", "поставк", "производств", "процесс", "ремонт", "сервис", "склад", "снабжен", "строительств", "технолог", "транспорт", "цепочк", "цех", "эксплуатац"],
+   "legal": ["адвокат", "договор", "законодат", "комплаенс", "нотариус", "персональных данных", "правов", "соответств", "судебн", "тендерн", "юридическ", "юрисконсульт", "юрист"],
+   "top": ["=ceo", "=md", "владелец", "генерального директор", "генеральный директор", "генеральный управляющий", "глава компании", "главного управляющего", "директор компании", "директор предприятия", "исполнительного директор", "исполнительный директор", "основатель", "правлени", "председатель", "президент", "руководитель компании", "собственник", "управляющего директор", "управляющий директор", "управляющий партнер", "учредитель"]
+  },
+  "levels": {
+   "top": ["Генеральный директор", "Исполнительный директор", "Председатель правления", "Президент", "Владелец", "Основатель", "Управляющий директор", "Управляющий партнер"],
+   "leader": ["Директор", "Директор по маркетингу", "Директор по продажам", "Финансовый директор", "Заместитель генерального директора", "Начальник управления", "Руководитель департамента", "Руководитель направления"],
+   "manager": ["Руководитель отдела", "Начальник отдела", "Руководитель группы", "Руководитель проекта", "Тимлид", "Руководитель смены"],
+   "specialist": ["Специалист", "Ведущий специалист", "Старший специалист", "Помощник", "Инженер", "Аналитик", "Консультант", "Эксперт", "Администратор", "Менеджер", "Старший менеджер"]
+  },
+  "traps": [
+   "Руководитель: generic 'head of'; can lead a team, a department or a whole company. Read the words after it.",
+   "Директор: can head the whole company (small firms) or one area (Директор по маркетингу). Check the words after it.",
+   "Исполнительный директор: CEO in some firms, but a deputy or operations head in others.",
+   "Заместитель (генерального директора): deputy; senior, but not the top person.",
+   "Главный (главный бухгалтер, главный инженер): chief of one profession, not a company head.",
+   "Начальник: head of a unit (отдел, управление), not the company head.",
+   "Управляющий: manager of a shop or branch; but Управляющий партнер is top.",
+   "Менеджер: very often a salesperson (менеджер по продажам), not a leader.",
+   "Совет директоров / Наблюдательный совет: board, does not run the company daily.",
+   "Учредитель: founder or shareholder, may not work in the company."
+  ]
+ },
+ "uk": {
+  "name": "Ukrainian",
+  "words": {
+   "it": ["=it", "=іт", "devops", "автоматизац", "веб", "даних", "мереж", "програмн", "програміст", "розробк", "розробник", "системн адміністратор", "системний адміністратор", "тестувальник", "технічна підтримка", "технічний директор", "хмарн", "цифров", "штучний інтелект", "інформаційн"],
+   "security": ["=ciso", "=gdpr", "безпеки іт", "захист даних", "захист інформац", "захисту даних", "кібербезпек", "кіберзахист", "мережевої безпеки", "персональних даних", "інформаційна безпека", "інформаційної безпеки", "інформаційну безпеку"],
+   "sales": ["key account", "дистриб", "експорт", "закупів", "збут", "клієнт", "комерційн", "продавець", "продаж", "розвитку бізнесу", "розвиток бізнесу", "тендер", "торгов"],
+   "marketing": ["=pr", "=seo", "бренд", "зв'язк", "комунікац", "контент", "копірайт", "креатив", "маркетинг", "маркетолог", "медіа", "продукт", "просуван", "піар", "реклам", "соцмереж", "соціальних мереж"],
+   "hr": ["=hr", "=hr-", "заробітн", "зарплат", "кадр", "культур", "людськ", "навчанн", "персонал", "підбір", "рекрут", "співробітник", "талант"],
+   "finance": ["=cfo", "аудит", "банк", "бухгалтер", "бюджет", "економіст", "казначей", "контролер", "кредит", "облік", "платіж", "податк", "ризик", "страхов", "фонд", "фінанс", "інвестиц"],
+   "operations": ["=coo", "будівництв", "виробництв", "експлуатац", "завод", "закупів", "ланцюг", "логістик", "майстер", "операційн", "планування", "поставк", "постачан", "процес", "ремонт", "сервіс", "склад", "технолог", "транспорт", "цех", "якост"],
+   "legal": ["адвокат", "відповідност", "договір", "законодав", "комплаєнс", "нотаріус", "персональних даних", "правов", "судов", "тендерн", "юридичн", "юрисконсульт", "юрист"],
+   "top": ["=ceo", "=md", "виконавчий директор", "виконавчого директор", "власник", "власниця", "генеральна директорка", "генеральний директор", "генерального директор", "голова", "директор компанії", "директор підприємства", "директор тов", "засновни", "керуючий директор", "керуючий партнер", "керівник компанії", "правлінн", "президент"]
+  },
+  "levels": {
+   "top": ["Генеральний директор", "Виконавчий директор", "Голова правління", "Президент", "Власник", "Засновник", "Засновниця", "Керуючий партнер"],
+   "leader": ["Директор", "Директор з маркетингу", "Директор з продажу", "Фінансовий директор", "Заступник генерального директора", "Начальник управління", "Керівник департаменту", "Керівник напряму"],
+   "manager": ["Керівник відділу", "Начальник відділу", "Керівник групи", "Керівник проєкту", "Тімлід", "Керівник зміни"],
+   "specialist": ["Спеціаліст", "Провідний спеціаліст", "Старший спеціаліст", "Помічник", "Інженер", "Аналітик", "Консультант", "Експерт", "Адміністратор", "Менеджер", "Старший менеджер"]
+  },
+  "traps": [
+   "Керівник: generic 'head of'; can lead a team, a department or a whole company. Read the words after it.",
+   "Директор: can head the whole company (small firms, ТОВ) or one area (Директор з маркетингу). Check the words after it.",
+   "Виконавчий директор: CEO in some firms, but a deputy or operations head in others.",
+   "Заступник (генерального директора): deputy; senior, but not the top person.",
+   "Головний (головний бухгалтер, головний інженер): chief of one profession, not a company head.",
+   "Начальник: head of a unit (відділ, управління), not the company head.",
+   "Керуючий: manager of a shop or branch; but Керуючий партнер is top.",
+   "Менеджер: very often a salesperson (менеджер з продажу), not a leader.",
+   "Наглядова рада / Рада директорів: board, does not run the company daily.",
+   "Засновник / Власник: may be only a shareholder, not working in the company."
+  ]
+ },
+ "tr": {
+  "name": "Turkish",
+  "words": {
+   "it": ["=bilgi", "=bt", "=cio", "=cto", "=it", "ağ yönetici", "bilgi işlem", "bilgi teknolojileri", "bilişim", "bulut", "devops", "dijital", "dönüşüm", "network", "programci", "programcı", "sistem mühendis", "sistem uzman", "sistem yönetici", "teknik destek", "uygulama geliştir", "veri analiz", "veri bilim", "veri tabanı", "veritabanı", "web geliştir", "yapay zeka", "yazilim", "yazılım"],
+   "security": ["=bgys", "=ciso", "=soc", "ağ güvenliği", "bilgi güvenlik", "bilgi güvenliği", "güvenlik operasyon", "siber", "sizma testi", "sızma testi", "veri güvenliği"],
+   "sales": ["=bdr", "=sdr", "bayi", "dis ticaret", "dış ticaret", "hesap yönetici", "ihracat", "ithalat", "iş geliştirme", "iş ortakları", "müşteri ilişkileri", "müşteri temsilcisi", "müşteri yönetici", "pazar geliştirme", "perakende", "satis", "satış", "ticari"],
+   "marketing": ["=pr", "=seo", "halkla ilişkiler", "iletişim", "içerik", "kampanya", "marka", "medya", "pazarlama", "reklam", "tanitim", "tanıtım"],
+   "hr": ["=hr", "=ik", "bordro", "calisan", "eğitim ve gelişim", "idari işler", "insan kaynak", "işe alim", "işe alım", "işveren markası", "personel", "yetenek", "çalışan deneyimi", "özlük"],
+   "finance": ["=cfo", "bütçe", "denetim", "denetçi", "finans", "hazine", "kredi", "malî", "muhasebe", "muhasip", "tahsilat", "vergi", "yatirim", "yatırım"],
+   "operations": ["=coo", "=isg", "ambar", "bakim", "bakım", "dagitim", "dağıtım", "depo", "fabrika", "imalat", "is sagligi", "iş sağlığı", "işletme müdür", "kalite", "lojistik", "makine", "onarım", "operasyon", "planlama", "satinalma", "satın al", "sevkiyat", "tedarik", "tesis", "vardiya", "üretim", "şantiye"],
+   "legal": ["=gc", "avukat", "hukuk", "kvkk", "mevzuat", "müşavir", "noter", "sözleşme", "uyum", "yasal"],
+   "top": ["=ceo", "=md", "genel koordinatör", "genel müdür", "icra başkan", "icra kurulu", "kurucu", "murahhas", "patron", "sahibi", "yönetici ortak", "yönetici ortağ", "yönetim kurulu başkan"]
+  },
+  "levels": {
+   "top": ["Genel Müdür", "Kurucu", "Kurucu Ortak", "İcra Kurulu Başkanı", "CEO", "Şirket Sahibi", "Murahhas Üye", "Yönetici Ortak"],
+   "leader": ["Direktör", "Genel Müdür Yardımcısı", "Başkan Yardımcısı", "Müdür", "Bölge Müdürü", "Departman Müdürü", "Grup Başkanı", "Koordinatör", "Daire Başkanı"],
+   "manager": ["Takım Lideri", "Şef", "Yönetici", "Takım Yöneticisi", "Birim Sorumlusu", "Müdür Yardımcısı", "Proje Yöneticisi", "Sorumlusu", "Supervisor", "Mağaza Müdürü", "Ekip Lideri"],
+   "specialist": ["Uzman", "Uzman Yardımcısı", "Mühendis", "Asistan", "Danışman", "Temsilcisi", "Analist", "Geliştirici", "Memur", "Teknisyen", "Stajyer"]
+  },
+  "traps": [
+   "Müdür: manager or director at any level (branch, school, small team); the word alone does not give the rank.",
+   "Genel Müdür is top (general manager), but Genel Müdür Yardımcısı is a deputy GM and a leader, not the top.",
+   "Yönetim Kurulu Üyesi: board member, not a manager. Yönetim Kurulu Başkanı: chair, often the owner, may not run daily work.",
+   "Yönetici Ortak / Managing Partner: partner who manages; often top in small firms. Ortak alone may be a silent partner.",
+   "Satın Alma: purchasing (operations), not sales. Satış is sales.",
+   "Şef: team head or section chief, also chef or foreman (Aşçıbaşı is chef). Not a director.",
+   "Başkan: chair, president or head; Belediye Başkanı is a mayor. Başkan Yardımcısı is a deputy.",
+   "Mali Müşavir (YMM, SMMM): certified accountant, often an outside adviser, not the finance head. Müşavir also means adviser, Hukuk Müşaviri is legal counsel.",
+   "İK means HR; Bilgi İşlem means IT; Mali İşler means finance; İşletme means business or operations.",
+   "Uzman Yardımcısı: junior specialist. Sorumlu: officer in charge, not a leader. Temsilci: representative, often customer or sales rep."
+  ]
+ },
+ "ar": {
+  "name": "Arabic",
+  "words": {
+   "it": ["=cio", "=cto", "=it", "الاتصالات السلكية", "التقنية", "الحاسب", "الحوسبة", "الدعم التقني", "الدعم الفني", "الذكاء الاصطناعي", "النظم المدمجة", "برمج", "بيانات", "تحسين محركات", "تحليل النظم", "تطبيقات", "تكنولوجيا", "حاسوب", "حواسيب", "دعم فني", "سحابي", "شبكات", "محلل نظم", "مخترق", "مدير تقنية", "مطور", "معلومات", "مهندس المعرفة", "مهندس معماري للشركات", "واجهة المستخدم", "ويب"],
+   "security": ["=ciso", "=soc", "أمن البيانات", "أمن الشبكات", "أمن المعلومات", "اختبار الاختراق", "الأمن الرقمي", "امن معلوماتي", "حماية البيانات", "حماية المعلومات", "سلامة المعلومات", "سيبراني"],
+   "sales": ["الضيافة", "العملاء", "بائع", "بيع", "تجاري", "تجزئة", "ترفيه", "تطوير اعمال", "تطوير الأعمال", "صرافة", "عقارات", "مدير حساب", "مروج", "مسوق", "مفاوض", "مندوب", "وسيط"],
+   "marketing": ["=seo", "إعلامي", "إعلان", "الإعلام", "الاتصال المؤسسي", "الاتصالات", "التواصل الاجتماعي", "الحملة", "العلاقات العامة", "العلامات التجارية", "العلامة التجارية", "المجتمع عبر الإنترنت", "المنتج", "تجربة العملاء", "تحسين محركات", "ترويج", "تسويق", "جمع التبرعات", "دعاية", "سوشيال", "علاقات العملاء", "علاقات عامة", "علامة تجارية", "محتوى", "مروج", "مسوق", "وسائل التواصل"],
+   "hr": ["=hr", "استقطاب", "التطوير المؤسسي", "التطوير الوظيفي", "التوجيه المهني", "الرواتب", "الشؤون الإدارية", "العاملين", "القوى العاملة", "الكوادر", "الموارد البشرية", "الموظفين", "تدريب", "توظيف", "شؤون إدارية", "شئون ادارية", "مدرب", "موارد بشرية"],
+   "finance": ["=cfo", "ائتمان", "استثمار", "اقتصاد", "الرواتب", "الزكاة", "تدقيق", "تمويل", "حسابات", "خزينة", "دعم المبيعات", "رأس المال", "صراف", "صندوق", "ضرائب", "ضريبة", "مالي", "محاسب", "مخاطر", "مراجع", "مصرفي", "ميزانية"],
+   "operations": ["=coo", "إنتاج", "الإمداد", "الإنشاءات", "التجميع", "السلامة", "المحجر", "المشاريع", "المشروع", "المطار", "المناجم", "الموانئ", "النقل الجوي", "تشغيل", "تصنيع", "توريد", "جودة", "خط الأنابيب", "شحن", "صناعي", "صيانة", "عمليات", "لوجست", "مخازن", "مخزون", "مستودع", "مشتري", "مصنع", "مقاول", "ميناء", "ورشة"],
+   "legal": ["=gc", "الالتزام", "الامتثال", "التراخيص", "التوثيق", "الشرعي", "العقود", "المحلفين", "المظالم", "الملكية الفكرية", "حقوق", "قانوني", "قضايا", "كاتب عدل", "محاماة", "محامي", "موثق", "وسيط"],
+   "top": ["=ceo", "=md", "=المؤسس", "=المالك", "=صاحب", "=مؤسس", "=مالك", "=ومؤسس", "الرئيس", "العضو المنتدب", "المدير التنفيذي", "المدير العام", "المدير المفوض", "رئيس الشركة", "رئيس المجموعة", "رئيس تنفيذي", "رئيس مجلس", "شريك", "مدير أعمال", "مدير الشركة", "مدير تنفيذي", "مدير عام"]
+  },
+  "levels": {
+   "top": ["الرئيس التنفيذي", "المدير العام", "العضو المنتدب", "المؤسس", "المالك", "مدير الشركة", "المدير المفوض"],
+   "leader": ["مدير إدارة", "مدير الإدارة", "مدير تنفيذي", "نائب المدير العام", "نائب الرئيس", "مدير دائرة", "مدير القسم", "مدير عام الإدارة", "مدير مجموعة"],
+   "manager": ["رئيس قسم", "رئيس فريق", "مشرف", "مدير فرع", "مدير مشروع", "قائد فريق", "مدير مبيعات", "رئيس الوحدة", "مسؤول"],
+   "specialist": ["مهندس", "محاسب", "أخصائي", "اخصائي", "موظف", "مطور", "محلل", "مستشار", "فني", "منسق", "مساعد", "كاتب"]
+  },
+  "traps": [
+   "مدير (mudir): means manager OR director at any level, so the word alone does not tell if the person leads a company, a department or a small team.",
+   "المدير التنفيذي: often CEO, but in NGOs, banks and public bodies it is the executive director, and in some firms a department head.",
+   "رئيس مجلس الإدارة: chair of the board; can be a non-executive owner, not the daily manager. Real manager is المدير العام or الرئيس التنفيذي.",
+   "مدير عام: general manager, but in government and large groups it can mean a head of one general directorate, not the company head.",
+   "عضو مجلس الإدارة: board member, not a manager. شريك: partner, may be a silent investor.",
+   "مسؤول / مشرف: officer or supervisor, low to mid level; not a director, even though it can sound like one.",
+   "وكيل: agent or deputy; in firms it can mean a sales agent or a government under-secretary. مستشار: consultant or adviser, not a line manager.",
+   "كفيل / صاحب العمل: sponsor or employer on Gulf sites; the legal owner, may not run the business.",
+   "أمين الصندوق: cashier or treasurer, not finance director. أمين السر: secretary of the board.",
+   "حاسب means computer (IT), but the same letters stand inside محاسب (accountant) and حسابات (accounts). Read the whole word."
+  ]
+ },
+ "he": {
+  "name": "Hebrew",
+  "words": {
+   "it": ["=cio", "=cto", "=it", "=מפתח", "=מפתחים", "=מפתחת", "=מתכנת", "=מתכנתת", "אוטומציה", "אפליקציות", "בינה מלאכותית", "דאטה", "דבאופס", "הלפדסק", "טכנולוגיה", "טכנולוגיות", "מחשבים", "מחשוב", "מנהל מערכות", "מערכות מידע", "נתונים", "סיסטם", "ענן", "פולסטאק", "רשתות תקשורת", "תוכנה", "תמיכה טכנית", "תשתיות"],
+   "security": ["=ciso", "=soc", "אבטחת מחשבים", "אבטחת מידע", "אבטחת מערכות", "אבטחת רשת", "בדיקות חדירות", "ביטחון מידע", "הגנת הפרטיות", "הגנת מידע", "סייבר"],
+   "sales": ["=ae", "=bdr", "=sdr", "טלמרקטינג", "לקוחות", "מכירה", "מכירות", "מכירתי", "סוכן", "סוכנת", "פיתוח עסקי", "קמעונאות", "קמעונאי", "שותפויות"],
+   "marketing": ["=ppc", "=pr", "=seo", "ארט דיר", "ארטדיר", "דוברות", "דיגיטל", "יחסי ציבור", "מדיה", "מיתוג", "סושיאל", "פרסום", "קופירייטר", "קמפיין", "קמפיינים", "קריאטיב", "קריאייטיב", "רשתות חברתיות", "שיווק", "תוכן"],
+   "hr": ["=hr", "=people", "גיוס", "הדרכה", "הכשרה", "טאלנט", "כוח אדם", "מגייס", "משאבי אנוש", "עובדים", "פיתוח ארגוני", "שכר"],
+   "finance": ["=cfo", "=חשב", "=חשבת", "אשראי", "בקר", "גבייה", "גזבר", "הנהלת חשבונות", "השקעות", "חיובים", "חשבונאות", "חשבונאי", "כלכלה", "כלכלן", "כספי", "מימון", "מיסוי", "מיסים", "מנהל חשבונות", "מנהלת חשבונות", "פיננס", "רואה חשבון", "רואת חשבון", "תקציב"],
+   "operations": ["=coo", "אחזקה", "איכות", "אספקה", "בטיחות", "הנדסה", "הפעלה", "הפצה", "יבוא", "ייצור", "יצוא", "לוגיסטיקה", "מחסן", "מחסנאי", "מנהל עבודה", "מפעל", "פרויקטים", "קבלן", "רכש", "שטח", "שינוע", "תחזוקה", "תפעול"],
+   "legal": ["=gc", "=היועמ\"ש", "=היועמ״ש", "=היועמ”ש", "=יועמ\"ש", "=יועמ״ש", "=יועמ”ש", "=עו\"ד", "=עוה\"ד", "=עוה״ד", "=עוה”ד", "=עו״ד", "=עו”ד", "חוזים", "משפט", "נוטריון", "עורך דין", "עורכת דין", "פרטיות", "ציות", "רגולציה"],
+   "top": ["=ceo", "=md", "=בעלי", "=בעלים", "=ובעלים", "=ויו\"ר", "=ויו״ר", "=ויו”ר", "=ומנכ\"ל", "=ומנכ\"לית", "=ומנכל", "=ומנכ״ל", "=ומנכ״לית", "=ומנכ”ל", "=ומנכ”לית", "=ונשיא", "=יו\"ר", "=יו״ר", "=יו”ר", "=מנכ\"ל", "=מנכ\"לית", "=מנכל", "=מנכלית", "=מנכ״ל", "=מנכ״לית", "=מנכ”ל", "=מנכ”לית", "=נשיא", "בעל החברה", "בעלת החברה", "יושב ראש", "יושב-ראש", "יושבת ראש", "מייסד", "מנהל החברה", "מנהל העסק", "מנהל כללי", "מנהל ראשי", "מנהלת כללית", "שותף מנהל", "שותפה מנהלת"]
+  },
+  "levels": {
+   "top": ["מנכ\"ל", "מנכ\"לית", "מנהל כללי", "מנהלת כללית", "מייסד", "מייסדת", "בעלים", "נשיא", "שותף מנהל"],
+   "leader": ["סמנכ\"ל", "סמנכ\"לית", "מנהל אגף", "מנהלת אגף", "ראש אגף", "מנהל מחלקה", "מנהלת מחלקה", "ראש מחלקה", "מנהל חטיבה", "סגן מנכ\"ל"],
+   "manager": ["מנהל צוות", "מנהלת צוות", "ראש צוות", "ראשת צוות", "מנהל פרויקטים", "מנהלת פרויקטים", "ראש קבוצה", "מנהל סניף", "אחראי משמרת"],
+   "specialist": ["מומחה", "מומחית", "מפתח", "מפתחת", "אנליסט", "אנליסטית", "יועץ", "יועצת", "רכז", "רכזת", "מעצב", "מעצבת", "נציג", "נציגה", "מתכנת", "מהנדס", "מהנדסת", "מנהל קמפיינים"]
+  },
+  "traps": [
+   "מנהלת חשבונות: bookkeeper, not a manager (the word \"manager\" is misleading).",
+   "סמנכ\"ל: VP, a department head or deputy, not the CEO, though the text contains מנכ\"ל.",
+   "מנהל: manager or director at any level; מנהל כללי is general manager (top), but סגן מנהל כללי is deputy.",
+   "דירקטור: board member (also external director), not a department leader; ארט דירקטור is art director, a creative lead.",
+   "מנהל לקוחות / מנהל קמפיינים: account or campaign manager, working level, not a leader.",
+   "שותף: partner; may be an owner, a silent investor or a law-firm partner. שותף מנהל is managing partner (top).",
+   "יו\"ר: chair of the board or association, often non-executive. נשיא: president, also of associations and courts.",
+   "ממונה: appointed officer (security, safety, privacy); not necessarily senior. אחראי: person in charge, not a director.",
+   "מנהל עבודה: site foreman, not a director. עורך: editor, but עורך דין is a lawyer.",
+   "רכז/ת: coordinator, junior. פיתוח עסקי: business development (sales), not software development."
+  ]
+ },
+ "ja": {
+  "name": "Japanese",
+  "words": {
+   "it": ["アプリ", "インフラ", "ウェブ", "エンジニア", "クラウド", "システム", "ソフトウェア", "テクノロジー", "デジタル", "データ", "ネットワーク", "プログラマ", "情シス", "情報技術", "情報管理", "情報部", "技術本部", "開発本部", "ＡＩ", "ＤＸ", "ＩＴ"],
+   "security": ["サイバー", "セキュリティ", "プライバシー", "情報保護", "情報管理", "脆弱性", "ＣＩＳＯ"],
+   "sales": ["アカウント", "アライアンス", "カスタマーサクセス", "セールス", "テレマーケティング", "ビジネス開発", "リレーションシップ", "事業開発", "代理店", "営業", "外商", "小売", "渉外", "販促", "販売", "顧客"],
+   "marketing": ["クリエイティブ", "コミュニケーション", "コンテンツ", "デジタルマーケ", "ブランド", "プロモーション", "マーケティング", "メディア", "宣伝", "広告", "広報", "販売促進", "ＰＲ"],
+   "hr": ["タレント", "ピープル", "人事", "人材", "人財", "労務", "採用", "教育", "研修", "社労士", "福利厚生", "管理部", "組織開発", "総務", "ＣＨＲＯ"],
+   "finance": ["ファイナンス", "与信", "予算", "会計", "内部監査", "投資", "決済", "監査室", "監査法人", "監査部", "税務", "税理士", "管理部", "経営管理", "経理", "融資", "財務", "財経", "資金", "金融", "ＣＦＯ"],
+   "operations": ["オペレーション", "サプライチェーン", "ロジスティクス", "保守", "倉庫", "品質", "在庫", "安全", "工事", "工務", "工場", "店長", "施工", "業務", "物流", "現場", "生産", "製造", "設備", "調達", "資材", "購買", "運営", "運用", "運行", "配送", "ＣＯＯ"],
+   "legal": ["コンプライアンス", "リーガル", "個人情報", "内部統制", "司法書士", "契約", "弁理士", "弁護士", "法務", "法律", "法規", "特許", "知的財産", "行政書士"],
+   "top": ["オーナー", "代表取締役", "代表理事", "代表社員", "代表者", "会長", "創業者", "創設者", "学長", "店主", "最高経営責任者", "理事長", "社長", "経営者", "院長", "頭取", "ＣＥＯ"]
+  },
+  "levels": {
+   "top": ["代表取締役社長", "代表取締役", "社長", "代表取締役会長", "会長", "創業者", "代表理事", "理事長", "オーナー"],
+   "leader": ["取締役", "執行役員", "常務執行役員", "専務執行役員", "常務取締役", "専務取締役", "副社長", "本部長", "事業部長", "部長", "統括部長", "センター長"],
+   "manager": ["課長", "次長", "マネージャー", "マネジャー", "チームリーダー", "リーダー", "係長", "店長", "支店長", "グループ長", "室長", "所長"],
+   "specialist": ["担当", "担当者", "エンジニア", "スペシャリスト", "コンサルタント", "アナリスト", "専門職", "主任", "社員", "研究員", "アシスタント"]
+  },
+  "traps": [
+   "社長: president, usually the top; but 副社長 is vice president and 専務/常務 are senior and managing executives below the president.",
+   "代表取締役: representative director, can bind the company; usually the CEO or president. 取締役 alone is a board member, not always the top.",
+   "執行役員: executive officer who runs a function; not a board member (取締役) and not the top.",
+   "監査役 (and 社外監査役): statutory auditor on the board; not a manager and not an accountant. 監査 (audit) is not finance management.",
+   "会長: chairman, often the retired or senior founder, not the daily head. 相談役 / 顧問 / 参与: adviser, no line authority.",
+   "部長: department head (leader); 課長: section chief (manager); 係長/主任: junior lead. 担当 is only a person in charge.",
+   "支配人 / 店長 / 所長: manager of a hotel, store or office, not a company director. 院長: head of a clinic or school, often the owner.",
+   "総務: general affairs, covers admin, facilities and sometimes HR or legal, not only HR. 管理部: back office, mixes accounting, HR and admin.",
+   "業務: general work or operations; 業務部 can be an operations or admin department. 営業 is sales, not operations.",
+   "社外取締役: outside board director, no daily role. 理事: board member of a non-profit, school or hospital."
+  ]
+ },
+ "zh": {
+  "name": "Chinese (Simplified and Traditional)",
+  "words": {
+   "it": ["=cio", "=cto", "=it", "云计算", "人工智慧", "人工智能", "信息", "前端", "后端", "开发", "後端", "技术", "技術", "数字", "数据", "數位", "數據", "架构", "架構", "测试", "測試", "研发", "研發", "程序员", "程式", "算法", "系統", "系统", "網絡", "網路", "网络", "資料", "資訊", "軟件", "軟體", "软件", "运维", "運維", "開發", "雲端", "雲計算"],
+   "security": ["安全", "数据保护", "渗透", "滲透", "網安", "网安", "資安", "資料保護", "隐私", "隱私"],
+   "sales": ["业务", "代理", "商务", "商務", "外貿", "外贸", "客戶", "客户", "拓展", "招商", "業務", "渠道", "營銷", "电销", "营销", "銷售", "销售", "門市", "门市", "门店", "零售", "電銷"],
+   "marketing": ["內容", "公关", "公關", "内容", "品牌", "增長", "增长", "媒体", "媒體", "宣传", "宣傳", "市场", "市場", "广告", "廣告", "推广", "推廣", "營銷", "电商", "策划", "策劃", "营销", "行銷", "行销", "运营", "運營", "電商"],
+   "hr": ["=hr", "人事", "人力資源", "人力资源", "人才", "员工", "員工", "培訓", "培训", "招募", "招聘", "猎头", "獵頭", "組織發展", "績效", "组织发展", "绩效", "薪酬", "行政"],
+   "finance": ["=cfo", "会计", "出納", "出纳", "基金", "审计", "審計", "成本", "投資", "投资", "會計", "核算", "理財", "理财", "稅務", "税", "結算", "结算", "融資", "融资", "證券", "证券", "財務", "財會", "資產", "資金", "财会", "财务", "资产", "资金", "金融", "銀行", "银行", "預算", "预算", "風控", "风控"],
+   "operations": ["=coo", "交付", "仓储", "仓库", "供应链", "供應鏈", "倉儲", "倉庫", "制造", "厂长", "后勤", "品管", "品質", "專案", "工厂", "工廠", "工程", "廠長", "後勤", "总务", "採購", "施工", "營運", "物流", "生产", "生產", "維修", "維護", "總務", "维修", "维护", "製造", "設備", "調度", "设备", "调度", "質量", "质检", "质量", "車間", "车间", "运营", "运输", "運營", "運輸", "采购", "項目", "项目"],
+   "legal": ["专利", "个人信息", "公證", "公证", "合同", "合約", "合規", "合规", "專利", "律师", "律師", "智慧財產", "法务", "法務", "法律", "法規", "法规", "知識產權", "知识产权", "訴訟", "诉讼"],
+   "top": ["=ceo", "主席", "会长", "创办人", "创始人", "創始人", "創辦人", "合伙人", "合夥人", "執行長", "店主", "总经理", "总裁", "所有者", "执行长", "會長", "校長", "校长", "法人", "法定代表人", "理事長", "理事长", "總經理", "總裁", "老板", "老闆", "联合创始", "聯合創始", "董事長", "董事长", "負責人", "负责人", "院長", "院长", "首席執行官", "首席执行官"]
+  },
+  "levels": {
+   "top": ["总经理", "總經理", "董事长", "董事長", "总裁", "總裁", "首席执行官", "執行長", "创始人", "創辦人", "法定代表人", "负责人", "老板"],
+   "leader": ["总监", "總監", "副总裁", "副總裁", "副总经理", "副總經理", "副总", "副總", "部长", "部長", "事业部总经理", "主任", "总工程师", "總工程師", "厂长", "廠長"],
+   "manager": ["经理", "經理", "主管", "组长", "組長", "项目经理", "專案經理", "店长", "店長", "领班", "領班", "科长", "科長", "课长", "課長"],
+   "specialist": ["专员", "專員", "工程师", "工程師", "助理", "顾问", "顧問", "分析师", "分析師", "设计师", "設計師", "文员", "文員", "职员", "職員", "专家", "專家", "代表"]
+  },
+  "traps": [
+   "总经理 / 總經理: general manager, usually the top; 副总经理 / 副總 is a deputy and 经理 alone is mid-level.",
+   "董事长 / 董事長: chairman, often the owner and legal representative, not always the daily head. 董事: board member, may be non-executive.",
+   "法定代表人 / 負責人: legal representative or person in charge printed on registers and footers; can be a figurehead or a small-team lead.",
+   "总监 / 總監: department director (leader), below the general manager; not a board role.",
+   "监事 / 監事: supervisor on the supervisory board, a statutory check, not a manager.",
+   "主任: head or director of an office or section (also a doctor grade); not always senior. 秘书 / 助理: secretary or assistant, junior; 董事会秘书 is a senior board secretary.",
+   "运营 / 運營: in China often means marketing, content or e-commerce operations, not plant operations. 營運 is the Taiwan form.",
+   "业务 / 業務: in Taiwan means sales; in mainland texts it is general business or work. 行政: administration or office staff, not government or executive.",
+   "合伙人 / 合夥人: partner; may be an owner or a junior equity partner. 顾问 / 顧問: adviser, not a line manager.",
+   "总裁 / 總裁: president or CEO-level; 副总裁 is vice president. 理事长: chair of an association or hospital board."
+  ]
+ },
+ "ko": {
+  "name": "Korean",
+  "words": {
+   "it": ["개발", "네트워크", "데이터", "디지털", "서버", "소프트웨어", "시스템", "엔지니어", "웹", "인공지능", "인프라", "전산", "정보기술", "정보통신", "정보화", "클라우드", "프로그래머"],
+   "security": ["개인정보", "관제", "보안", "사이버", "정보보호", "침해", "해킹"],
+   "sales": ["거래처", "고객", "대리점", "리테일", "비즈니스 개발", "사업개발", "세일즈", "어카운트", "영업", "제휴", "채널", "판매"],
+   "marketing": ["광고", "그로스", "기획", "마케팅", "미디어", "브랜드", "브랜딩", "소셜", "커뮤니케이션", "콘텐츠", "퍼포먼스", "프로모션", "홍보"],
+   "hr": ["경영지원", "교육", "급여", "노무", "복리후생", "인력", "인사", "인재", "인적자원", "조직문화", "채용", "총무", "피플"],
+   "finance": ["감사실", "감사팀", "결제", "경리", "경영지원", "금융", "내부감사", "세무", "예산", "원가", "자금", "재경", "재무", "정산", "투자", "회계"],
+   "operations": ["공급망", "공장", "공정", "구매", "납품", "물류", "배송", "사업장", "생산", "설비", "시공", "안전", "오퍼레이션", "운영", "유지보수", "자재", "정비", "제조", "조달", "창고", "품질", "현장", "환경"],
+   "legal": ["개인정보", "계약", "규제", "법률", "법무", "변리사", "변호사", "소송", "준법", "지식재산", "컴플라이언스", "특허"],
+   "top": ["대표", "사장", "설립자", "오너", "원장", "창업자", "최고경영자", "회장"]
+  },
+  "levels": {
+   "top": ["대표이사", "대표", "회장", "사장", "창업자", "공동창업자", "이사장", "원장"],
+   "leader": ["부사장", "전무", "상무", "이사", "본부장", "실장", "부문장", "센터장", "총괄", "사업부장"],
+   "manager": ["부장", "차장", "팀장", "과장", "파트장", "매니저", "리더", "그룹장", "지점장", "점장"],
+   "specialist": ["대리", "사원", "주임", "책임", "선임", "전문가", "연구원", "엔지니어", "담당자", "컨설턴트", "어시스턴트"]
+  },
+  "traps": [
+   "팀장 / 파트장: team or part lead (manager level), not a director. 담당자: person in charge, a specialist, not a leader.",
+   "책임 / 선임 (책임연구원): senior grades of a specialist, not 'responsible head'. 대리: assistant manager grade, junior, despite meaning proxy.",
+   "대표 / 대표이사: CEO. 이사 alone: executive or board director, may be mid-level; 상무 and 전무 are executives below 사장.",
+   "사장: president, can be below 회장 (chairman, often the owner or group head). 부사장: vice president.",
+   "실장: head of an office or unit. In a large company a department head; in a clinic, studio or small firm the person who runs the floor or the desk.",
+   "원장 / 소장: head of a clinic, academy or lab; 원장 is often the owner.",
+   "감사: statutory auditor (board role) or audit work; not a finance manager.",
+   "개인정보 보호 책임자 / 정보보호 최고책임자: legally required privacy or security officer printed on sites; may be a senior executive with another main job.",
+   "경영지원: management support, mixes finance, HR and admin. 총무: general affairs, not only HR.",
+   "고문 / 자문: adviser, no line authority. 이사장: chair of a foundation, school or association."
+  ]
+ }
+}
