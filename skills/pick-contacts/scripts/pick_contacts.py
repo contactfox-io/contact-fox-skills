@@ -248,7 +248,7 @@ def build(a):
     work = Path(a.work)
     data = json.loads((work / "people.json").read_text(encoding="utf-8"))
     picks = read_picks(work, data["roles"])
-    by, maybe, n = defaultdict(list), [], Counter()
+    by, maybe, more, n = defaultdict(list), [], [], Counter()
     for p in data["people"]:
         if p["role"] not in picks:
             n["not chosen"] += 1
@@ -260,6 +260,7 @@ def build(a):
             maybe.append(p)
         elif not {"none": True, "email": found, "phone": p["phone"], "any": found or p["phone"]}[a.need]:
             n["chosen role, but no " + {"any": "email or phone"}.get(a.need, a.need)] += 1
+            more.append(p)
         else:
             by[(p["company"], p["website"])].append(p)
     out = []
@@ -270,6 +271,7 @@ def build(a):
         keep = ps[:a.max_per_company] if a.max_per_company else ps
         n["over the limit per company"] += len(ps) - len(keep)
         out += keep
+        more += ps[len(keep):]
     assert len(out) + sum(n.values()) == len(data["people"]), "people lost in build"
     have = {(p["company"], p["website"]) for p in out}
     unsure = {(p["company"], p["website"]) for p in maybe}
@@ -277,6 +279,7 @@ def build(a):
             for c, w in map(tuple, data["companies"]) if (c, w) not in have]
     write(work / "shortlist.csv", COLS, out)
     write(work / "maybe.csv", COLS, maybe)
+    write(work / "more.csv", COLS, more)
     write(work / "companies_without_pick.csv", ["company", "website", "has_maybe"], none)
     print(f"people {len(data['people'])} = shortlist {len(out)}" + "".join(f" + {k} {v}" for k, v in n.items() if v))
     print(f"companies {len(data['companies'])} = with a pick {len(have)} + without {len(none)}")

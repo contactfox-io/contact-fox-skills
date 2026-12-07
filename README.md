@@ -14,7 +14,7 @@ Your agent then:
 2. asks up to 4 short questions (IT only or cyber security too? managers and above, or specialists too? ...),
 3. shows a few hard cases and lets you decide,
 4. reads every title and role description,
-5. gives you a shortlist with a reason for each person, a "maybe" list, and the companies with no match.
+5. gives you a shortlist with a reason for each person, a "maybe" list, the people over your limit, and the companies with no match.
 
 It works for any area: IT, security, sales, marketing, HR, finance, operations, legal, owners. It has title guides for 32
 languages. Input: [Contact Fox](https://contactfox.io) results (NDJSON or JSON), or any CSV with a company and a title column.

@@ -31,7 +31,7 @@ else ("sustainability", "facility") use `--words "REGULAR EXPRESSION"` with word
 The net is wide on purpose: some hits are wrong. It finds examples and never decides who is in.
 
 `guide` shows the title levels and the traps of a language. Run it for every language in the list, English (`en`) too,
-at most 4 languages in one call (long output can be cut).
+at most 4 languages in one call (long output can be cut). To see the languages, read some lines of each role file.
 "Manager" is a leader in one country and a salesperson in another.
 
 Use the real titles as the examples in your questions. Never offer a choice that has no people in the list without
@@ -51,10 +51,10 @@ recommended one first. Skip what the user already told you. Simple words, real t
 The user named an area ("IT"): go straight to these questions, do not ask what they sell. No area ("decision makers"):
 first ask only "What do you sell?", then these questions with the 2 or 3 areas that buy it.
 
-Example for "give me the IT decision makers" (numbers come from `look`):
+Example for "give me the IT decision makers" (N = the count from `look`):
 
-> 1. Which people? **a) IT and cyber security (recommended)** b) IT only c) cyber security only d) also CTOs who build the product (17)
-> 2. Which level? **a) managers and above: CIO, Head of IT, IT Manager (recommended)** b) top leader only c) also specialists: IT Specialist, IT Support (8)
+> 1. Which people? **a) IT and cyber security (recommended)** b) IT only c) cyber security only d) also CTOs who build the product (N)
+> 2. Which level? **a) managers and above: CIO, Head of IT, IT Manager (recommended)** b) top leader only c) also specialists: IT Specialist, IT Support (N)
 > 3. No IT person in a company? **a) leave it out (recommended)** b) take the CEO or owner
 > 4. How many per company? **a) best 3 (recommended)** b) best 1 c) best 3, only with an email or phone d) everyone who fits
 >
@@ -105,7 +105,8 @@ DONE 250
 - Use the `guide` of each language for the level of a title. A title in a language without a guide: use what you know.
 - Judge by reading. Do not write code or use a word search to decide.
 - Read the description too. "Operations Manager" with "responsible for IT purchasing" is an IT buyer.
-- The role must be at this company, now. Out: former, retired, founder of another company, board member, adviser,
+- The role must be at this company, now. Another company name in the title ("CTO (Acme)") often means a former job or a
+  client who gave a quote: out. Also out: former, retired, founder of another company, board member, adviser,
   investor, assistant to a leader, intern. Change this only if the brief says so.
 - A person who does the work for clients is not the buyer inside the company. An "IT consultant" at an IT firm sells IT.
 - "Manager" does not always mean leader. A project, account, product or store manager leads no department.
@@ -127,6 +128,8 @@ If one belongs in, add `--only "MORE WORDS"` and run it again with a new folder.
 
 ## Step 5. Export and check
 
+Over the limit, the lowest group number wins, then a found email, then a phone.
+
 ```bash
 python3 SKILL_DIR/scripts/pick_contacts.py build --work WORK_DIR --max-per-company 3 --need any
 ```
@@ -136,13 +139,14 @@ The script stops if a role file was not read in full. It writes into `WORK_DIR`:
 
 - `shortlist.csv`: the picks with group, reason, contact details and source link.
 - `maybe.csv`: the `?` people.
+- `more.csv`: chosen people who are not in the shortlist: over the limit per company, or without the needed email or phone.
 - `companies_without_pick.csv`: companies in the results with nobody chosen.
 
 Read 20 random shortlist rows against the brief. Fix the picks files and build again if one is wrong.
 
 ## Step 6. Report
 
-Short: people in the list, people picked, companies with and without a pick, how many `?`. Show 5 example rows. Then
+Short: people in the list, people with no title or description (nobody can judge them), people picked, companies with and without a pick, how many `?`. Show 5 example rows. Then
 offer one next step: look at the `?` people, or widen the level for companies with no pick.
 
 Say what is true: a title does not prove buying power, emails are not verified, and guessed emails are marked. No pick
