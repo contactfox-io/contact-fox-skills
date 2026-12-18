@@ -112,11 +112,16 @@ DONE 250
   interim head (t.f., vt., a.i., interim) and a board member who holds the area ("Vorstand IT", "取締役 管理担当").
   **2** leads a named part of the area (IT: infrastructure, applications, ERP, IT security; finance: accounting,
   controlling, treasury, tax: Head of Accounting, Controller, Leiterin Buchhaltung, Contador Chefe), or is the head's
-  deputy (DSI adjoint, stellvertretender IT-Leiter, 課長), or an officer who owns a topic (rule 5).
-  **3** a team lead or supervisor of the area (Teamleiter IT, Coordinador de TI when he leads a team, Encarregada
+  deputy (DSI adjoint, stellvertretender IT-Leiter, 課長), or an officer who owns a topic (rule 5). A lead of a named
+  part is group 2 whatever the lead word is (team lead, Teamleiter, 파트장); "Group" or "Global" before the part
+  ("VP, Group IT Infrastructure") does not make it the whole area.
+  **3** a team lead or supervisor inside the area who names no part (a lead of a named part is group 2) (Teamleiter IT, Coordinador de TI when he leads a team, Encarregada
   Administrativa, 係長, Assistant IT Manager), or a person whose title is another area and whose description gives the
   asked area as one of several duties. A coordinator, administrator or contact person with no description that says
-  they lead people or own the area is a specialist: out ("IT-koordinaattori", "IT Coordinator", "Správca IT").
+  they lead people or own the area is a specialist: out ("IT-koordinaattori", "IT Coordinator", "Správca IT"). So is
+  an officer, executive or senior specialist ("IT Officer", "IT Executive", "Senior Systems Engineer", مسؤول تقنية
+  المعلومات), also when they look like the only IT person of a small firm: in only when the description says they run
+  or own IT (rule 1).
   A title from another area (Office Manager, Practice Manager, 管理部長) with a description that lists only duties of
   the asked area is group 2; group 1 when the description says they lead all of the area for the firm (the IT
   department, the IT budget, IT strategy). A head of IT security or cyber security is group 1 when no other IT or
@@ -127,6 +132,7 @@ DONE 250
   1 to 9 pick. A person with two roles ("CEO / CTO") gets the best group that one of the roles fits.
 - Use the `guide` of each language for the level of a title. A title in a language without a guide: use what you know.
   Degrees and honorifics are not titles: ignore Dr., Ing., Ir., DI, Dipl.-Ing., Mag., Lic., Me., Er., ing.
+  Certificates after a name are not titles either: CISSP, CISM, CISA, PMP, CPA, CA, CFA, CFP, ACCA, ITIL.
 - Judge by reading. Do not write code or use a word search to decide.
 
 Decide in this order. The first rule that fits wins.
@@ -148,11 +154,13 @@ Decide in this order. The first rule that fits wins.
    runs that area for the firm itself is a buyer ("Internal IT Manager" at an IT firm, "Firm Administrator" who runs an
    accounting firm's own finances).
 4. **Several areas.** A leader of finance and IT, a "Secrétaire Général" or "Director of Corporate Services" over
-   finance, legal and IT: in, group 3 (group 2 if the asked area is the main duty).
+   finance, legal and IT: in, group 3 (group 2 if the asked area is the main duty). When the areas are equal, or you
+   cannot tell which is main, group 3. The order in which they are named is not enough.
 5. **Officers who own a topic.** Information Security Officer, ISO, ISB (Informationssicherheitsbeauftragter), RSSI,
    CSIRT責任者: the firm's named owner of security, group 2 (group 1 when the title says head or chief of security).
    A data protection officer (DPO) is privacy and legal: in only if the brief takes privacy. Technology risk, IT audit
-   and IT compliance staff in a risk, audit or compliance department check IT, they do not buy it: out. A security
+   and IT compliance staff in a risk, audit or compliance department check IT, they do not buy it: out. A title that
+   leads security or cyber ("Head of Cybersecurity & Risk", CISO) stays in also in a risk team. A security
    chief at a guard or alarm firm, or a "sécurité et sûreté" manager of a site, is physical security: out, unless the
    title or description names IT or cyber.
 6. **CTO by firm type.** A CTO at a firm that does not sell software or IT is its technology leader: IT, group 1. A CTO, VP or Head of Engineering at a software, SaaS or IT firm
@@ -160,10 +168,10 @@ Decide in this order. The first rule that fits wins.
    Geschäftsführer, directeur technique, 技術部長) at a maker or builder leads engineering or production, not IT: out,
    unless the team or description names IT.
 7. **Near areas.** Head of Digital, Digital Transformation, digitalisation, numérique, DX推進, innovation and
-   technology: IT, group 2, unless the title, team or description also names marketing, e-commerce, omnichannel or
+   technology: IT, group 2 ("Digital & Technology" or "Digital and IT" names the whole IT area: group 1), unless the title, team or description also names marketing, e-commerce, omnichannel or
    online sales (then it is marketing, not IT). Information management (Informatiemanager, Förvaltningsledare IT) is IT.
    Data, analytics and BI leaders are a near area: out, unless the brief takes them. An IT project manager leads a
-   project, not the area: out.
+   project, not the area: out, unless the description says they choose the IT suppliers or own IT (rule 1 wins).
 8. **Words that mislead.** "Manager" does not always mean leader: a project, account, product or store manager leads no
    department. "Product Owner" is not an owner, "HR Business Partner" is not a partner, "quality systems" is not IT,
    "CRO" can be conversion rate.
