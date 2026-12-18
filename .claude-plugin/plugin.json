@@ -1,7 +1,7 @@
 {
   "name": "contact-fox",
-  "version": "1.0.2",
-  "description": "Pick the right people from a long contact list: guided questions, then a shortlist with reasons.",
+  "version": "1.1.0",
+  "description": "Pick the right people from a long contact list, and find what each person is responsible for and decides on.",
   "author": { "name": "Contact Fox" },
   "license": "MIT"
 }

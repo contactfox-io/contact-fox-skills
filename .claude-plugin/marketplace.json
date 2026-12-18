@@ -6,7 +6,7 @@
     {
       "name": "contact-fox",
       "source": "./",
-      "description": "Pick the right people from a long contact list: guided questions, then a shortlist with reasons."
+      "description": "Pick the right people from a long contact list, and find what each person is responsible for and decides on."
     }
   ]
 }
